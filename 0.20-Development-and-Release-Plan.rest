@@ -1,5 +1,3 @@
- ====== 0.20 Development and Release Plan ======
-\\ \\
 This page is for managing short and middle term development planning.\\
 Features on this page are considered major or significant improvements. General bugfixing does not need to go here although major bugs could end up in a "tasks for completion" section once we near a release.\\
 Features are divided into sections based on their stage of completion or planning.\\
