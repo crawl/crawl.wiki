@@ -1,4 +1,4 @@
-Features which might be considered for future versions but are not realistic targets for the next release. Features from here can be moved to [[0.18_plan |0.18 plans]] if interest is shown by devs or after further discussion/planning.
+Features which might be considered for future versions but are not realistic targets for the next release. Features from here can be moved to development plans if interest is shown by devs or after further discussion/planning.
 
 ==== Monsters ====
   * //Immobile monster redesign//: Deal with out-of-LOS attacks / completely safe attrition / completely ignoring almost all uses
@@ -11,7 +11,7 @@ Features which might be considered for future versions but are not realistic tar
   * //New Poison school spells//: https://crawl.develz.org/tavern/viewtopic.php?f=8&t=8006&p=109900
 
 ==== Branches ====
-  * //Labyrinths// need to be more dangerous and less tedious (something has happened here for 0.14 --- //[[user:dpeg]] 2014-03-19 14:23//)
+  * //Labyrinths// need to be more dangerous and less tedious (something has happened here for 0.14 --- //dpeg 2014-03-19 14:23//)
   * //Smoothen excessively sharp difficulty jumps between branches and their ends// (Shoals, Elf, other branches?)
   * //Differentiate D and Vaults monster sets// more
   * //Ziggurat variety//: 
@@ -34,8 +34,7 @@ Features which might be considered for future versions but are not realistic tar
   * //Remove <del>abyss</del>, pan tags// and make DEPTH: actually work instead, for inter-branch coding consistency.
   * //Adjust vault placement code and level transparency// to reduce <del>loading time and</del> levels/given vaults veto'd due to placement code rather than vault design.
   * //Full all-vaults review//
-  * //[[dcss:brainstorm:variants:sprint#sprint_wishlist|Sprint improvements]]//: several Lua / mapdef features which would enable more interesting Sprint scenarios
-
+ 
 ==== Permanent and temporary allies ====
 See //[[dcss:brainstorm:interface:ally_management|ally management interface brainstorming]]//.
   * Smarter handling of missiles.
