@@ -15,7 +15,7 @@ These changes make whirlwind essentially useless as a spammable ability, since y
 * Wall jump deals a normal amount of damage, accounting for attack speed adjustments as is usual for WJC; no direct modifier. However, considering that you spent twice as many AUTs, attack damage grows proportionally.
 * Wall jump gives you a *non-stacking* EV boost per enemy hit (e.g. 2 EV per enemy hit, fixed duration).
  
-It has been my opinion for a while that wall jumping just doesn't work with the enemy restriction, and it wouldn't quite work either with cooldowns. It's a very haptic, fun ability that you'd really want to use freely to traverse lava pits and move organically without worrying about the interface. However, I fully understand now the problems with both speed, as it trivializes kiting and game count speedrunning, and combat effectiveness, because nobody wants to feel forced to use Wall Jump in every fight.
+It has been my opinion for a while that wall jumping just doesn't work with the enemy restriction, and it wouldn't quite work either with cooldowns. It's a very haptic, fun ability that you'd really want to use freely to traverse lava pits and move organically without worrying about the interface. However, I fully understand now the problems with both speed, as it trivializes kiting and turn count speedrunning, and combat effectiveness, because nobody wants to feel forced to use Wall Jump in every fight.
  
 I think making Wall Jump give an EV boost is interesting for a few reasons. First, it offers a real risk-reward tradeoff. By asking the player to jump into a group of enemies and essentially frontloading two turns of damage, you are also demanding them to suffer two consecutive turns of damage from that group of enemies. This creates an interesting dynamic where Wall Jump is good when you can expect to alpha strike a group of small enemies and enjoy the EV boost for the extended fight, but not a brainless ability for every conflict. Making the boost non-stacking is essential so you don't have an incentive to keep wall jumping in a fight. Finally, it indirectly enhances Serpent's Lash by enforcing synergy: Serpent's Lash allows you powerful Wall Jump attacks without being hit back, and also allows you to position yourself perfectly for a big EV boost.
 
@@ -35,7 +35,7 @@ This is useful as long as Whirlwind and Wall Jump are useful, which changes prop
 ### Lowered Cost and Earlier Unlocking (SteelNeuron)
 Making this ability more available can help make opportunities to use the other three movement-attacks.
 
-### Clarification on "free moves"
+### Clarification on "free moves" (SteelNeuron)
 Before, Serpent's Lash used to give the player two "free moves". If the changes to Wall Jump speed are implemented, this should be clarified to read instead "free spaces". This way, using Serpent's Lash would allow 2 normal moves or 1 wall jump. In case the player casts Serpent's Lash, moves one space, and then wall jumps, only half of the wall jump time would be refunded (so in total, only two spaces have been covered for free).
 
 ## Heaven on Earth
