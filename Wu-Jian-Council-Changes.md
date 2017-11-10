@@ -35,5 +35,8 @@ This is useful as long as Whirlwind and Wall Jump are useful, which changes prop
 ### Lowered Cost and Earlier Unlocking (SteelNeuron)
 Making this ability more available can help make opportunities to use the other three movement-attacks.
 
+## Clarification on "free moves"
+Before, Serpent's Lash used to give the player two "free moves". If the changes to Wall Jump speed are implemented, this should be clarified to read instead "free spaces". This way, using Serpent's Lash would allow 2 normal moves or 1 wall jump. In case the player casts Serpent's Lash, moves one space, and then wall jumps, only half of the wall jump time would be refunded (so in total, only two spaces have been covered for free).
+
 ## Heaven on Earth
 Current plans leave this unchanged.
