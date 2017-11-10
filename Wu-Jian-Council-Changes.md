@@ -26,7 +26,7 @@ I think making Wall Jump give an EV boost is interesting for a few reasons. Firs
  
 I chose the damage number precisely to make sure that constantly alternating between whirlwind and lunge is no better than tabbing. This is important to discourage the disliked "forced" movement combat. By being above the curve however Lunge remains viable as an initiator and as a stabbing tool, as well as part of max damage combos with Serpent's Lash.
 
-## If all else fails: Remove WJC, moving the abilities we like elsewhere
+## Last Resort: Remove WJC, moving the abilities we like elsewhere
 If a good redesign for WJC can't be implemented, we can remove the god and take two of the abilities that showed more promise, adapting them for other places in the game. 
 
 Heaven on Earth could become a 6* ability for Usk, giving the player an option for spending built-up piety on something other than grand finale. It would be implemented like "fog + increasing slaying bonus", where activating it would increase Usk's piety decay so that piety gain from combat would be necessary to keep the status going.
