@@ -1,4 +1,4 @@
-Writeup of proposed changes for the Wu Jian Council (WJC) god. The initial description of changes from SteelNeuron are taken directly from his writeup [here](https://pastebin.com/7piyxwNK).
+Writeup of proposed changes for the Wu Jian Council (WJC) god. The description of changes attributed to SteelNeuron are taken directly from his writeup [here](https://pastebin.com/7piyxwNK).
 
 ## Whirlwind 
 
