@@ -19,7 +19,7 @@ It has been my opinion for a while that wall jumping just doesn't work with the 
  
 I think making Wall Jump give an EV boost is interesting for a few reasons. First, it offers a real risk-reward tradeoff. By asking the player to jump into a group of enemies and essentially frontloading two turns of damage, you are also demanding them to suffer two consecutive turns of damage from that group of enemies. This creates an interesting dynamic where Wall Jump is good when you can expect to alpha strike a group of small enemies and enjoy the EV boost for the extended fight, but not a brainless ability for every conflict. Making the boost non-stacking is essential so you don't have an incentive to keep wall jumping in a fight. Finally, it indirectly enhances Serpent's Lash by enforcing synergy: Serpent's Lash allows you powerful Wall Jump attacks without being hit back, and also allows you to position yourself perfectly for a big EV boost.
 
-### Counterpoint about the EV bonus
+#### Counterpoint about the EV bonus
 The EV boost on wall jump may not even be necessary. Just wall jumping at normal walk speed + front loading should be still niche useful. This would go with a big decrease on Serpent's Lash cost (and making it first to unlock probably) so you can make all three moves get that extra boost more frequently
 
 ## Lunge
@@ -30,10 +30,10 @@ The EV boost on wall jump may not even be necessary. Just wall jumping at normal
 I chose the damage number precisely to make sure that constantly alternating between whirlwind and lunge is no better than tabbing. This is important to discourage the disliked "forced" movement combat. By being above the curve however Lunge remains viable as an initiator and as a stabbing tool, as well as part of max damage combos with Serpent's Lash.
 
 ## Serpent's Lash
-This is useful as long as Whirlwind and Wall Jump are useful, which changes proposed above will hopefully address. 
+This is useful as long as Whirlwind and Wall Jump are useful, which changes proposed above can eventually address. 
 
 ### Lowered Cost and Earlier Unlocking (SteelNeuron)
-Per 
+Making this ability more available can help make opportunities to use the other three movement-attacks.
 
 ## Heaven on Earth
 Current plans leave this unchanged.
