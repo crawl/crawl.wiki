@@ -25,10 +25,3 @@ I think making Wall Jump give an EV boost is interesting for a few reasons. Firs
 * Lunge does slightly higher damage than a normal attack (120%) with number of attacks compensated by attack speed, and has no other effects.
  
 I chose the damage number precisely to make sure that constantly alternating between whirlwind and lunge is no better than tabbing. This is important to discourage the disliked "forced" movement combat. By being above the curve however Lunge remains viable as an initiator and as a stabbing tool, as well as part of max damage combos with Serpent's Lash.
-
-## Last Resort: Remove WJC, moving the abilities we like elsewhere
-If a good redesign for WJC can't be implemented, we can remove the god and take two of the abilities that showed more promise, adapting them for other places in the game. 
-
-Heaven on Earth could become a 6* ability for Usk, giving the player an option for spending built-up piety on something other than grand finale. It would be implemented like "fog + increasing slaying bonus", where activating it would increase Usk's piety decay so that piety gain from combat would be necessary to keep the status going.
-
-Lunge might work in a variety of places, like on an unrand or on a different god. To make setting up usage less fiddly, we could simply require moving from non-adjacent to adjacent to a monster, but then are target monster has to be selected somehow, and cleave would probably have to be disabled for lunge attacks.
