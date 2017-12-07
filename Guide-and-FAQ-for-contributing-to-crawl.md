@@ -2,6 +2,8 @@
 
 # Submitting a pull request
 
+The normal mode of contributing to crawl is to submit a Pull Request (PR) on github. The technical parts of this process are fairly standard for any github-hosted project.  We also will accept patches uploaded to mantis (for small changes, at least).
+
 *Setting expectations*.  We welcome community contributions to crawl, and github pull requests are the preferred form.  However, since crawl is an entirely volunteer project, and the development team's available time fluctuates, the speed of the process may vary.  In addition, some PRs may not be accepted.  See **Hints** and **A note on major contributions** below.
 
 ## A typical example of the process
