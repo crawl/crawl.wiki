@@ -1,6 +1,6 @@
 # Choice points in designing a mutation roulette effect
 
-Premise: it might be desirable to add back some kind of mutation roulette option that is more balanced than purple chunks.  This page lays out the main choice points in designing such an effect as I see them.
+Premise: it might be desirable to add back some kind of random mutation option that is more balanced than purple chunks.  This page lays out the main choice points in designing such an effect as I see them. Most of the following ideas are assuming 1 random mutation as a result of the effect (which doesn't need to be set in stone, but it's a convenient starting assumption).
 
 1. Item
     1. Non-permanent item
@@ -20,6 +20,6 @@ Premise: it might be desirable to add back some kind of mutation roulette option
         * cons: if it doesn't fade, promotes rather boring backtracking. May be a better fit for something with no upstairs, i.e. hellcrawl.
     3. Cloud type, generated on killing a purple monster (idea from SA poster "pathetic little tramp")
         * pros: basically same as chunks but without the item/food-related issues (this is why I think it's interesting).
-        * cons: same balance issues as chunks.  Weird interaction with current mutation clouds (would need a new type), feels kind of nethacky.
+        * cons: same balance issues as chunks.  Weird interaction with current mutation clouds (would need a new type), feels kind of nethacky. Would have to think about the result of standing in them for a while. Potential weird interactions with monster pathing.
 3. Jiyva reform?
     * May be interesting, but it's not clear if anyone wants to take this on right now, and it wouldn't be quick or easy.
