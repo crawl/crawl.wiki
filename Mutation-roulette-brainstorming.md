@@ -1,4 +1,4 @@
-#Choice points in designing a mutation roulette effect
+# Choice points in designing a mutation roulette effect
 
 Premise: it might be desirable to add back some kind of mutation roulette option that is more balanced than purple chunks.  This page lays out the main choice points in designing such an effect as I see them.
 
