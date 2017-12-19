@@ -4,7 +4,7 @@ Premise: it might be desirable to add back some kind of mutation roulette option
 
 1. Item
     1. Non-permanent item
-        * basically the chunk model - crawl doesn't have any other decaying items
+        * basically the chunk model - crawl doesn't have any other decaying items. (Though I suppose one could be created.)
         * pros: limited time to make a decision, no backtracking/hoarding problem for chunks themselves, doesn't really take up an inventory slot.
         * cons: basically impossible to balance (if actual chunks), bad interaction with distribution of purple monsters (i.e. they get extremely common past a certain point, so just adjusting drop rates doesn't work very well). Makes it "optimal" (maybe) to farm/hoard purple monsters. If actual chunks, part of a system that is probably on its way out.
     2. Permanent item
