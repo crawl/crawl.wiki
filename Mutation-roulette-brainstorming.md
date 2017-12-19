@@ -11,7 +11,7 @@ Premise: it might be desirable to add back some kind of random mutation option t
         * potion of random mutation or orb of mutation or whatever
         * pros: easy to directly balance with drop rates. very simple / clean to implement, especially if it's a potion.
         * cons: takes up an inventory slot (or promotes backtracking), a bit boring(?).  (What would be optimal behavior with such an item?)
-        * Minor option: build it in to an existing item.  One idea that has come up is acquirement, but this is a bad fit for acquirement for various reasons.
+        * Other options: (i) build it in to an existing item.  One idea that has come up is acquirement, but this is a bad fit for acquirement for various reasons.  (ii) It's also possible to try to produce complex items that mutate but do other things (Implojin has one such proposal).
 2. Dungeon feature
     1. Fountain-type feature
         * pros: easy-ish to balance with generation rates, could be cute in some vaults
