@@ -1,6 +1,6 @@
 Premise: It may be worth considering an adjustment/rework of Sif Muna. Sif's current form has high points, but could stand to be slightly stronger and more mechanically distinct from the laser-focused and all-passive Vehumet.
 
-In particular, Sif's piety gain needs further work. Reaching 6* is a challenge and several 0.22 tournament players reported that without a particular effort to get 6* piety it did not happen in a 3-rune game.
+In particular, Sif's piety gain needs further work. Reaching 6* is perceived as a challenge and several 0.22 tournament players reported that without a particular effort to get 6* piety it did not happen in a 3-rune game. However, Sequell data indicates that 80% of Sif games reach 6* piety at XL<=20, so the problem might be perceptual.
 
 ## Goals
 
