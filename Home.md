@@ -15,5 +15,3 @@ This wiki is not for general chatter; the following other options exist:
   * **[DCSS Mailing List](https://lists.sourceforge.net/lists/listinfo/crawl-ref-discuss)** : ask developers questions directly
   * **##crawl on Freenode** : you can also find developers on **##crawl-dev**
   * Your favorite gaming forum! Start a new thread if necessary. :-)    
-
-** Enjoy your stay! **
