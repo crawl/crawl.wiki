@@ -16,6 +16,7 @@ This is a list of tasks that generally need to be completed for any release to h
   * **Handle PRs Promptly** There are a lot of stale PRs that are uncommented on. While ##crawl-dev is the preferred discussion point, we should aim to invite community contributors to ##crawl-dev to discuss their changes there, and make a point of including a summary of ##crawl-dev discussion in comments.
 
 ## Tasks for completion 
+These are features not yet int trunk which have which should have a simple path to implementation and where there isn't any known disagreement of the benefits. If any of these turn out to be more complicated or warrant more discussion, they can be moved to the Under Consideration section.
 
 ## Testing and feedback 
 These are features which have been implemented in some fashion and are in trunk builds for testing / feedback / polishing. They are likely to be included in the release if they are ready by that stage.
