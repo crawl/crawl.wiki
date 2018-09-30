@@ -1,0 +1,38 @@
+## Goals
+
+- Ensure that each unrand is *good* or *interesting*.
+  - Specifically, a good unrand is one that at the very least a player already somewhat skilled to use it will prefer or give serious consideration to using. Some are so good that they might even tempt a player to re-skill to use them. This is ok, but we should be careful not to go too far in this direction.
+  - An interesting unrand is one that has drawbacks but in such a way that its use requires a change in play style  to fit the item. This change might or might not be desired by a given player, but at least some play styles should be interested or tempted by the unrand.
+  - Unambiguously bad items aren't interesting, and at best serve as newbie traps.
+
+- Ensure that each unrand is *unique*.
+  - Ideally this would mean mechanical uniqueness.
+  - If an unrand is to be a "flavor" unrand, then it should probably be good and have a distinctive set of stats to accompany its flavor.
+  - Make sure that we don't have so many flavor unrands that they get lost and become bland. I think crawl is in a good place for this right now, but it's something to watch out for.
+
+## Completed Changes
+
+### In 0.22
+
+- *Vampire's Tooth*: From a +4 dagger to a +12 quick blade, keeping the same 100% vampiric mechanic.
+- *Mace of Variability*: Removed the variable plus gimmick, made it fixed enchant +7 and gave it chain of chaos on hit occasionally.
+- *Thermic Engine*: Removed rF- and rC-.
+
+### In Trunk
+
+- *Spriggan's Knife*: Loses Dex+4 and MR+ to de-stat-stick it some. Converts all stabs to sleep stabs.
+- *Singing Sword*: Gains vorpal brand, sonic damage effect is on hit with the damage formula buffed and simplified
+
+## Under Consideration
+
+- *Morg*:
+  - (ebering/mikee): Give it effective 1.5*Necro for its pain brand, and Harm. Remove the Int+5 and MR+. This is more in the 'interesting' direction than the 'good' direction, and considering the extent to which players dislike harm might even be bad.
+  - (gammafunk): Give it either miasma cloud on hit or a chance to summon a scarab on kill. This is more decisively good, (depending on the scarab chance could easily become too good). Sticks out slightly less as there are other cloud and summon unrands.
+  - other ideas: drain + pain (meh), something wacky with lichform, +Cats (such flavor)
+
+- *Robe of Misfortune*:
+  - (ebering): Remove
+
+## To look at
+
+skin of Zhor, salamander hide armour, robe of Clouds, Finisher, Scepter of Torment
