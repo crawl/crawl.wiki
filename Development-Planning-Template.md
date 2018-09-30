@@ -11,9 +11,6 @@ See the [[Future Version Ideas]] page and [[Old Release Plans]] pages for ideas,
 This is a list of tasks that generally need to be completed for any release to happen.
   * **Release schedule**
   * **Mantis administration** - closing and/or fixing hundreds of old bugs and FRs
-  * **Migrate live pages from docu wiki to here** Brannock made an effort to resurrect the docu wiki for 0.20, but the "kudzu" nature is I (ebering) think a detriment. 0.21 was wiki'd on GitHub, and 0.22 skipped (oops).
-  * **Better leverage GitHub tools** PRs have already worked much better than mantis for patch management. The GH wiki and projects features are mostly unused, but could be helpful in de-kudzuing development.
-  * **Handle PRs Promptly** There are a lot of stale PRs that are uncommented on. While ##crawl-dev is the preferred discussion point, we should aim to invite community contributors to ##crawl-dev to discuss their changes there, and make a point of including a summary of ##crawl-dev discussion in comments.
 
 ## Tasks for completion 
 These are features not yet int trunk which have which should have a simple path to implementation and where there isn't any known disagreement of the benefits. If any of these turn out to be more complicated or warrant more discussion, they can be moved to the Under Consideration section.
