@@ -5,12 +5,15 @@ Features on this page are considered major or significant improvements. General 
 Features are divided into sections based on their stage of completion or planning.
 Each feature should have the names of any devs who are actively working on, planning, or responsible for the feature and who realistically think they'll be able to finish it in time for the release date.
 
-See the [[Future Versions]] page and previous stable release planning pages for ideas, moving entries here as necessary.
+See the [[Future Version Ideas]] page and [[Old Release Plans]] pages for ideas, moving entries here as necessary.
 
 ## General TODO
 This is a list of tasks that generally need to be completed for any release to happen.
   * **Release schedule**
   * **Mantis administration** - closing and/or fixing hundreds of old bugs and FRs
+  * **Migrate live pages from docu wiki to here** Brannock made an effort to resurrect the docu wiki for 0.20, but the "kudzu" nature is I (ebering) think a detriment. 0.21 was wiki'd on GitHub, and 0.22 skipped (oops).
+  * **Better leverage GitHub tools** PRs have already worked much better than mantis for patch management. The GH wiki and projects features are mostly unused, but could be helpful in de-kudzuing development.
+  * **Handle PRs Promptly** There are a lot of stale PRs that are uncommented on. While ##crawl-dev is the preferred discussion point, we should aim to invite community contributors to ##crawl-dev to discuss their changes there, and make a point of including a summary of ##crawl-dev discussion in comments.
 
 ## Tasks for completion 
 
