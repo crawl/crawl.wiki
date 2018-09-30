@@ -1,0 +1,4 @@
+Historic release plans are on the [dcss docuwiki](https://crawl.develz.org/wiki/doku.php?id=dcss:planning:start)
+
+- [[0.20 Development and Release Plan]]
+- [[0.21 Development and Release Plan]]
