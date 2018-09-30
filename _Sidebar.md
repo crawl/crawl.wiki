@@ -1,3 +1,4 @@
+- [[Home]]
 - [[Guide and FAQ for contributing to crawl]]
 
 ### Development Plans ###
