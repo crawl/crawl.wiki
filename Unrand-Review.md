@@ -35,4 +35,4 @@
 
 ## To look at
 
-skin of Zhor, salamander hide armour, robe of Clouds, Finisher, Scepter of Torment, amulet of Vitality
+skin of Zhor, salamander hide armour, robe of Clouds, Finisher, Scepter of Torment, amulet of Vitality, Finisher
