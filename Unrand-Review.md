@@ -32,6 +32,7 @@
 
 - *Robe of Misfortune*:
   - (ebering): Remove
+  - (gammafunk): Remove the id component. Something on the theme of misfortune with some nice plusses (both AC and EV), plus Drain, Contam, Slow, and Corrode.
 
 ## To look at
 
