@@ -33,8 +33,8 @@
 
 - *Finisher*:
   - (ebering): chop + speed. Haven't run the numbers, might still be bad.
- - (ebering): double speed. Same as above.
- - (ebering): hd/N chance to instakill. Tweak other stats as needed.
+  - (ebering): double speed. Same as above.
+  - (ebering): hd/N chance to instakill. Tweak other stats as needed.
 
 - *robe of Clouds*:
   - (ebering): +Twstr or +Thunderstorm, cloud immunity.
