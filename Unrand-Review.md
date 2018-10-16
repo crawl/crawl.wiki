@@ -21,7 +21,8 @@
 ### In Trunk
 
 - *Spriggan's Knife*: Loses Dex+4 and MR+ to de-stat-stick it some. Converts all stabs to sleep stabs.
-- *Singing Sword*: Gains vorpal brand, sonic damage effect is on hit with the damage formula buffed and simplified
+- *Singing Sword*: Gains vorpal brand, sonic damage effect is on hit with the damage formula buffed and simplified.
+- *Robe of Misfortune*: Now a +5 with {*Corrode *Contam *Drain *Slow Harm EV+5}
 
 ## Under Consideration
 
@@ -30,9 +31,7 @@
   - (gammafunk): Give it either miasma cloud on hit or a chance to summon a scarab on kill. This is more decisively good, (depending on the scarab chance could easily become too good). Sticks out slightly less as there are other cloud and summon unrands.
   - other ideas: drain + pain (meh), something wacky with lichform, +Cats (such flavor)
 
-- *Robe of Misfortune*:
-  - (ebering): Remove
-  - (gammafunk): Remove the id component. Something on the theme of misfortune with some nice plusses (both AC and EV), plus Drain, Contam, Slow, and Corrode.
+
 
 ## To look at
 
