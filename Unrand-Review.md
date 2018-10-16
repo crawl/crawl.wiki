@@ -31,8 +31,18 @@
   - (gammafunk): Give it either miasma cloud on hit or a chance to summon a scarab on kill. This is more decisively good, (depending on the scarab chance could easily become too good). Sticks out slightly less as there are other cloud and summon unrands.
   - other ideas: drain + pain (meh), something wacky with lichform, +Cats (such flavor)
 
+- *Finisher*:
+ - (ebering): chop + speed. Haven't run the numbers, might still be bad.
+ - (ebering): double speed. Same as above.
+ - (ebering): hd/N chance to instakill. Tweak other stats as needed.
 
+- *robe of Clouds*:
+ - (ebering): +Twstr or +Thunderstorm, cloud immunity.
+
+- *scepter of Torment*:
+ - (various): Agony on hit.
+ - (various): Remove self torment or add rTorm
 
 ## To look at
 
-skin of Zhor, salamander hide armour, robe of Clouds, Finisher, Scepter of Torment, amulet of Vitality
+skin of Zhor, salamander hide armour, amulet of Vitality
