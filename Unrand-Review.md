@@ -32,16 +32,16 @@
   - other ideas: drain + pain (meh), something wacky with lichform, +Cats (such flavor)
 
 - *Finisher*:
- - (ebering): chop + speed. Haven't run the numbers, might still be bad.
+  - (ebering): chop + speed. Haven't run the numbers, might still be bad.
  - (ebering): double speed. Same as above.
  - (ebering): hd/N chance to instakill. Tweak other stats as needed.
 
 - *robe of Clouds*:
- - (ebering): +Twstr or +Thunderstorm, cloud immunity.
+  - (ebering): +Twstr or +Thunderstorm, cloud immunity.
 
 - *scepter of Torment*:
- - (various): Agony on hit.
- - (various): Remove self torment or add rTorm
+  - (various): Agony on hit.
+  - (various): Remove self torment or add rTorm
 
 ## To look at
 
