@@ -10,15 +10,21 @@
   - If an unrand is to be a "flavor" unrand, then it should probably be good and have a distinctive set of stats to accompany its flavor.
   - Make sure that we don't have so many flavor unrands that they get lost and become bland. I think crawl is in a good place for this right now, but it's something to watch out for.
 
-## Completed Changes
+- Fix technical and balance issues with existing unrands. 
+  - Several unrands lack proper prompting for harming allies due to their spell effects.
+  - Some don't trigger Okawaru penance when they should.
+  - At least one needs the above and rebalancing, but there may be others that are too strong presently.
 
-### In 0.22
+## Reworks
+For unrands that need a rework of their central ideas due to being uninteresting or too weak.
+
+### Completed in 0.22
 
 - *Vampire's Tooth*: From a +4 dagger to a +12 quick blade, keeping the same 100% vampiric mechanic.
 - *Mace of Variability*: Removed the variable plus gimmick, made it fixed enchant +7 and gave it chain of chaos on hit occasionally.
 - *Thermic Engine*: Removed rF- and rC-.
 
-### In Trunk
+### Completed in Trunk
 
 - *Spriggan's Knife*: Loses Dex+4 and MR+ to de-stat-stick it some. Converts all stabs to sleep stabs.
 - *Singing Sword*: Gains vorpal brand, sonic damage effect is on hit with the damage formula buffed and simplified.
@@ -40,6 +46,23 @@
 - *robe of Clouds*:
   - (ebering): +Twstr or +Thunderstorm, cloud immunity.
 
+
 ## To look at
 
-skin of Zhor, salamander hide armour, amulet of Vitality
+  - skin of Zhor
+  - salamander hide armour
+  - amulet of Vitality
+
+## Fixes and Rebalancing
+These have a fine basic idea but may be too strong or have technical issues. 
+
+### Under Consideration
+- *Arc Blade*:
+  - (minmay): The way that this unrand partially copies the static discharge effect makes it pretty nuts. It targets the victim 1 to 11 times, depending on randomized spellpower, and each of these is potentially recursive. Maybe it should simply use chain lightning with a lot less spellpower.
+
+- Unrands without proper warning for harming allies/penance. For the most part these need a simple los check.
+  - Scepter of torment
+  - Singing Sword
+  - Mace of variability
+  - Arc Blade
+  - Spellbinder
