@@ -23,6 +23,7 @@
 - *Spriggan's Knife*: Loses Dex+4 and MR+ to de-stat-stick it some. Converts all stabs to sleep stabs.
 - *Singing Sword*: Gains vorpal brand, sonic damage effect is on hit with the damage formula buffed and simplified.
 - *Robe of Misfortune*: Now a +5 with {*Corrode *Contam *Drain *Slow Harm EV+5}
+- *Sceptre of Torment*: Now a +7 eveningstar of pain that casts torment in 1 in 5 hits but spares the wielder.
 
 ## Under Consideration
 
@@ -38,10 +39,6 @@
 
 - *robe of Clouds*:
   - (ebering): +Twstr or +Thunderstorm, cloud immunity.
-
-- *scepter of Torment*:
-  - (various): Agony on hit.
-  - (various): Remove self torment or add rTorm
 
 ## To look at
 
