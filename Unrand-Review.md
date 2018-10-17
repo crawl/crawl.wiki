@@ -31,7 +31,7 @@ For unrands that need a rework of their central ideas due to being uninteresting
 - *Robe of Misfortune*: Now a +5 with {*Corrode *Contam *Drain *Slow Harm EV+5}
 - *Sceptre of Torment*: Now a +7 eveningstar of pain that casts torment in 1 in 5 hits but spares the wielder.
 
-## Under Consideration
+### Under Consideration
 
 - *Morg*:
   - (ebering/mikee): Give it effective 1.5*Necro for its pain brand, and Harm. Remove the Int+5 and MR+. This is more in the 'interesting' direction than the 'good' direction, and considering the extent to which players dislike harm might even be bad.
@@ -47,11 +47,12 @@ For unrands that need a rework of their central ideas due to being uninteresting
   - (ebering): +Twstr or +Thunderstorm, cloud immunity.
 
 
-## To look at
+### To Be Looked At
+We don't have any specific ideas for these yet.
 
-  - skin of Zhor
-  - salamander hide armour
-  - amulet of Vitality
+- skin of Zhor
+- salamander hide armour
+- amulet of Vitality
 
 ## Fixes and Rebalancing
 These have a fine basic idea but may be too strong or have technical issues. 
@@ -60,7 +61,7 @@ These have a fine basic idea but may be too strong or have technical issues.
 - *Arc Blade*:
   - (minmay): The way that this unrand partially copies the static discharge effect makes it pretty nuts. It targets the victim 1 to 11 times, depending on randomized spellpower, and each of these is potentially recursive. Maybe it should simply use chain lightning with a lot less spellpower.
 
-- Unrands without proper warning for harming allies/penance. For the most part these need a simple los check.
+- Unrands without proper warning for harming allies/penance. For the most part these just need a simple los check for allies.
   - Scepter of torment
   - Singing Sword
   - Mace of variability
