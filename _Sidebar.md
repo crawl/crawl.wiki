@@ -1,5 +1,5 @@
 - [[Home]]
-- [[Guide and FAQ for contributing to crawl]]
+- [Guide and FAQ for contributing to crawl](https://github.com/crawl/crawl/blob/master/crawl-ref/docs/develop/contribution-process.md)
 
 ### Development Plans ###
   - [[Old Release Plans]]
