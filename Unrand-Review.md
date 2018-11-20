@@ -30,13 +30,18 @@ For unrands that need a rework of their central ideas due to being uninteresting
 - *Singing Sword*: Gains vorpal brand, sonic damage effect is on hit with the damage formula buffed and simplified.
 - *Robe of Misfortune*: Now a +5 with {*Corrode *Contam *Drain *Slow Harm EV+5}
 - *Sceptre of Torment*: Now a +7 eveningstar of pain that casts torment in 1 in 5 hits but spares the wielder.
+- *Arc Blade*: Fix the bug pointed out by minmay, include proper handling of penance.
 
 ### Under Consideration
 
 - *Morg*:
   - (ebering/mikee): Give it effective 1.5*Necro for its pain brand, and Harm. Remove the Int+5 and MR+. This is more in the 'interesting' direction than the 'good' direction, and considering the extent to which players dislike harm might even be bad.
   - (gammafunk): Give it either miasma cloud on hit or a chance to summon a scarab on kill. This is more decisively good, (depending on the scarab chance could easily become too good). Sticks out slightly less as there are other cloud and summon unrands.
-  - other ideas: drain + pain (meh), something wacky with lichform, +Cats (such flavor)
+  - (boris): *Something wacky with lichform. Specifically, when wielded it gives you uncancellable untransformable lichform. Nothing happens to undead. The unwield penalty for living characters is severe (no penalty for undead). Three possibilities are:
+    - Never unwield. This probably introduces all sorts of weird bugs, or is maybe too severe.
+    - Fragile. Not clear if a fragile unrand is a good idea or not, but is an elegant solution to the previous.
+    - Borg's permanent HP cost. Lose ~10% of MHP (maybe modulated by necro skill) on unwield.
+  - other ideas: drain + pain (meh), +Cats (such flavor)
 
 - *Finisher*:
   - (ebering): chop + speed. Haven't run the numbers, might still be bad.
@@ -58,12 +63,3 @@ We don't have any specific ideas for these yet.
 These have a fine basic idea but may be too strong or have technical issues. 
 
 ### Under Consideration
-- *Arc Blade*:
-  - (minmay): The way that this unrand partially copies the static discharge effect makes it pretty nuts. It targets the victim 1 to 11 times, depending on randomized spellpower, and each of these is potentially recursive. Maybe it should simply use chain lightning with a lot less spellpower.
-
-- Unrands without proper warning for harming allies/penance. For the most part these just need a simple los check for allies.
-  - Scepter of torment
-  - Singing Sword
-  - Mace of variability
-  - Arc Blade
-  - Spellbinder
