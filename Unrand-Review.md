@@ -62,4 +62,4 @@ We don't have any specific ideas for these yet.
 ## Fixes and Rebalancing
 These have a fine basic idea but may be too strong or have technical issues. 
 
-### Under Consideration
+
