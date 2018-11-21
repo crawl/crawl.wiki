@@ -31,6 +31,7 @@ For unrands that need a rework of their central ideas due to being uninteresting
 - *Robe of Misfortune*: Now a +5 with {*Corrode *Contam *Drain *Slow Harm EV+5}
 - *Sceptre of Torment*: Now a +7 eveningstar of pain that casts torment in 1 in 5 hits but spares the wielder.
 - *Arc Blade*: Fix the bug pointed out by minmay, include proper handling of penance.
+- *Finisher*: (50-hd)/200 chance to instakill. Tweak other stats as needed.
 
 ### Under Consideration
 
@@ -43,14 +44,8 @@ For unrands that need a rework of their central ideas due to being uninteresting
     - Borg's permanent HP cost. Lose ~10% of MHP (maybe modulated by necro skill) on unwield.
   - other ideas: drain + pain (meh), +Cats (such flavor)
 
-- *Finisher*:
-  - (ebering): chop + speed. Haven't run the numbers, might still be bad.
-  - (ebering): double speed. Same as above.
-  - (ebering): hd/N chance to instakill. Tweak other stats as needed.
-
 - *robe of Clouds*:
   - (ebering): +Twstr or +Thunderstorm, cloud immunity.
-
 
 ### To Be Looked At
 We don't have any specific ideas for these yet.
@@ -61,5 +56,4 @@ We don't have any specific ideas for these yet.
 
 ## Fixes and Rebalancing
 These have a fine basic idea but may be too strong or have technical issues. 
-
 
