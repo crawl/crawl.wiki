@@ -45,7 +45,7 @@ For unrands that need a rework of their central ideas due to being uninteresting
   - other ideas: drain + pain (meh), +Cats (such flavor)
 
 - *robe of Clouds*:
-  - (ebering): +Twstr or +Thunderstorm, cloud immunity.
+  - (ebering): +3 robe of Clouds {rElec +Thunder cloud immunity}. Lose the mist gimmick in favor of evocable storm clouds (cost tbd, scaling with invo for duration and number (1-8 in a ring around the player).
 
 ### To Be Looked At
 We don't have any specific ideas for these yet.
@@ -56,4 +56,3 @@ We don't have any specific ideas for these yet.
 
 ## Fixes and Rebalancing
 These have a fine basic idea but may be too strong or have technical issues. 
-
