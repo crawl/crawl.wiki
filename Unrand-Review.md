@@ -30,7 +30,6 @@ For unrands that need a rework of their central ideas due to being uninteresting
 - *Singing Sword*: Gains vorpal brand, sonic damage effect is on hit with the damage formula buffed and simplified.
 - *Robe of Misfortune*: Now a +5 with {*Corrode *Contam *Drain *Slow Harm EV+5}
 - *Sceptre of Torment*: Now a +7 eveningstar of pain that casts torment in 1 in 5 hits but spares the wielder.
-- *Arc Blade*: Fix the bug pointed out by minmay, include proper handling of penance.
 - *Finisher*: (50-hd)/200 chance to instakill. Tweak other stats as needed.
 
 ### Under Consideration
@@ -56,3 +55,8 @@ We don't have any specific ideas for these yet.
 
 ## Fixes and Rebalancing
 These have a fine basic idea but may be too strong or have technical issues. 
+
+### Completed in Trunk
+
+- *Arc Blade*: Fix the bug pointed out by minmay, include proper handling of penance.
+- Some god conduct application and ally prompt work.
