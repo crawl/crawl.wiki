@@ -30,7 +30,8 @@ For unrands that need a rework of their central ideas due to being uninteresting
 - *Singing Sword*: Gains vorpal brand, sonic damage effect is on hit with the damage formula buffed and simplified.
 - *Robe of Misfortune*: Now a +5 with {*Corrode *Contam *Drain *Slow Harm EV+5}
 - *Sceptre of Torment*: Now a +7 eveningstar of pain that casts torment in 1 in 5 hits but spares the wielder.
-- *Finisher*: (50-hd)/200 chance to instakill. Tweak other stats as needed.
+- *Finisher*: (50-hd)/200 chance to instakill. Loses Str+3.
+- *robe of Clouds*: +3 robe of Clouds {+Thunder rCloud rElec}. Lose the mist gimmick and flight in favor of cloud immunity and evocable storm clouds (5 MP, radius 2 flood fill lasting 8+r2a(8,2) turns).
 
 ### Under Consideration
 
@@ -42,9 +43,6 @@ For unrands that need a rework of their central ideas due to being uninteresting
     - Fragile. Not clear if a fragile unrand is a good idea or not, but is an elegant solution to the previous.
     - Borg's permanent HP cost. Lose ~10% of MHP (maybe modulated by necro skill) on unwield.
   - other ideas: drain + pain (meh), +Cats (such flavor)
-
-- *robe of Clouds*:
-  - (ebering): +3 robe of Clouds {rElec rCloud +Thunder}. Lose the mist gimmick in favor of evocable storm clouds (cost tbd, scaling with evo for duration, radius 2 ring around the player).
 
 ### To Be Looked At
 We don't have any specific ideas for these yet.
@@ -60,3 +58,4 @@ These have a fine basic idea but may be too strong or have technical issues.
 
 - *Arc Blade*: Fix the bug pointed out by minmay, include proper handling of penance.
 - Some god conduct application and ally prompt work.
+- *storm bow*: Remove its flavour clouds.
