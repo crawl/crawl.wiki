@@ -6,8 +6,7 @@ Features which might be considered for future versions but are not realistic tar
 ## Spells ##
   - **Spellpower for charms**: Make spellpower influence the effectiveness of charm spells, not only the duration. For some spells (dmsl for example), make charms only affect duration and the secondary school affect effectiveness, like ozocubu's armour.
   - **Make hexes more usable** by temporarily reducing MR (monster only or also on the player?).
-    - Monster-to-player hexes struggle with certain effects being so undesirable (paralysis, banishment) that more regular hexes get overshadowed with piled-on MR. Possibly try to make hexes more indirect in lethality, and possibly have some side effects for changing 
-    - Perma-buffs? Alternatively, add more innate downsides to all buffs.
+    - Monster-to-player hexes struggle with certain effects being so undesirable (paralysis, banishment) that more regular hexes get overshadowed with piled-on MR. Possibly try to make hexes more indirect in lethality, and possibly have some side effects for changing.
   - **New Poison school spells?**: Very old tavern thread https://crawl.develz.org/tavern/viewtopic.php?f=8&t=8006&p=109900
 
 ## Branches ##
