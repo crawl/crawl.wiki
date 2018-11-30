@@ -2,7 +2,7 @@
 
 Un- and partially- implemented ideas being looked at actively.
 
-- [[Sif Muna Rework Brainstorm]]
+- [[Sif Muna Brainstorm]]
 - [[Unrand Review]]
 
 ## Done Pages ##
