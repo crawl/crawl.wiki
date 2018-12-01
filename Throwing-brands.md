@@ -22,8 +22,8 @@ The existence of a *launcher* under throwing skill is a lingering wart from earl
 
 ### Brand consolidation
 
-Keep poison, curare, and frenzy. Add a new disabling needle to replace all of (sleep, paralysis, confusion, slow). To differentiate from hexes, make it blind for a duration depending on skill (compared to dazzling spray's 4-8 turns, or invisibility affecting all non-see-invis monsters at once).
+Keep poison, curare, and frenzy. Add a new disabling needle to replace all of (sleep, paralysis, confusion, slow). To differentiate from hexes, make it blind for a duration depending on skill (compared to dazzling spray's 4-8 turns, or invisibility affecting all non-see-invis monsters at once). Reduce the proportion of poison needles relative to the other brands somewhat, and the overall generation rate of needles.
 
 ### Remove blowguns, needles become darts
 
-More to say here later.
+To keep the ability of needles to affect high HD targets, at a strategic cost, replace `(throwing + enchant)` with  `(2/3)*(throwing+stealth)` in the chance-to affect and duration formulas.
