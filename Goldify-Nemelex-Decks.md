@@ -37,4 +37,4 @@ Players will know how many cards they have available in each deck.
 
 ### Stack Five
 
-The player selects a quantity of cards to pick from each of the three decks, totaling 5. These cards are then shown to the player and can be set in order. Once in order, they form a fourth deck, presented to the player in the Draw One and Deal Four menus along side the god given decks. If the player wishes to stack five again, the current stack is discarded.
+The player selects a quantity of cards to pick from each of the three decks, totaling 5. These cards are then shown to the player and can be set in order. Once in order, they form a fourth deck, presented to the player in the Draw One menu along side the god given decks. If the player wishes to stack five again, the current stack is discarded.
