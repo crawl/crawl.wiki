@@ -1,18 +1,20 @@
 "Goldify" is perhaps not the correct name. Abilify is better. Nemelex's decks create an inventory management nightmare. This plan replaces them with three god abilities, and adjust's Nemelex's other abilities as appropriate.
 
+Currently a prototype is available in [#916](../pull/916).
+
 ## New Abilities
 
-**Either**
+**~Either~**
 
-* Draw Destruction
-* Draw Summoning
-* Draw Escape
+* ~Draw Destruction~
+* ~Draw Summoning~
+* ~Draw Escape~
 
-**or**
+**~or~**
 
 * Draw One
 
-These replace drawing from decks of the appropriate type. Learning towards "draw one" but that might be a lot of button presses. Going with separate abilities makes communicating cards in a deck a bit trickier but oh well.
+This replaces drawing from decks of the appropriate type. Deck interactions now happen in a sub-menu common to the abilities, which displays the current card count for each deck.
 
 ## Card Changes
 
@@ -26,7 +28,7 @@ This formula could be simplified further, since power is
 
 ## Gift Changes
 
-Instead of gifting decks, Nem will occasionally add new cards to a player's decks, up to a maximum of `MAX_DECK` cards each, using the same distribution of decks as for old deck gifts, and the ornate card distribution within each deck.
+Nem will occasionally add new cards to a player's decks, up to a maximum of `MAX_DECK = 13` cards each, using the same distribution of decks as for old deck gifts, and the ornate card distribution within each deck.
 
 Players will know how many cards they have available in each deck.
 
@@ -37,4 +39,4 @@ Players will know how many cards they have available in each deck.
 
 ### Stack Five
 
-The player selects a quantity of cards to pick from each of the three decks, totaling 5. These cards are then shown to the player and can be set in order. Once in order, they form a fourth deck, presented to the player in the Draw One menu along side the god given decks. If the player wishes to stack five again, the current stack is discarded.
+The player is prompted five times to draw from a deck, saving the cards. These cards are then shown to the player and can be set in order. Once in order, they form a fourth deck, presented to the player in the Draw One menu along side the god-given decks. If the player wishes to stack five again, the current stack is discarded. Stacking with fewer than five cards is permitted, but if the player has sufficient cards then they're required to stack five. This is a bit wonky, might be better to require five cards for stacking in this new regime.
