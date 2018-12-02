@@ -20,11 +20,13 @@ This replaces drawing from decks of the appropriate type. Deck interactions now 
 
 With decks reduced to abilities, the plain/ornate/legendary modifiers disappear. Normalize to determine card level entirely from invocations and piety:
 
-```card_level = x_chance_in_y(power, 700) + x_chance_in_y(power, 1500)```
+```card_level = x_chance_in_y(power, 900) + x_chance_in_y(power, 2700)```
 
-This formula could be simplified further, since power is
+Where power is determined 
 
-```(invocations * 9) + (piety * (invocations + 25)) / 27 + 150```
+```power = (invocations * 9) + (piety * (invocations + 25)) / 27```
+
+Based on generation and old card power rates, this results in the following differences in rates of availability of cards of powers zero one and two as functions of piety and invocations. Note, however, that the comparison is imperfect. Under the normalized scheme, the player has no choice to guarantee a higher power.
 
 ## Gift Changes
 
