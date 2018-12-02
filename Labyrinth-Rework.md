@@ -85,7 +85,7 @@ I think the new portal works better when the paths are fully revealed to the pla
 
 The current arena subvaults have a 9x9 square inner area that gives a nice amount of room for variation. However this size requires granting visual access for each arena from two or three sides to see all the way into the vault. The vaults could be reduced to 7x7 and be structured so that they can be fully revealed to the player using only one side. This would more limit what you can do inside the arenas and require a bit of restructuring and use of transparent stone inside the existing arenas. The benefit would be that we could more compactly chain vaults together. This could help enable a more "mazey" feel to the layout, if we're sticking with the labyrinth theme.
 
-## Idea: "Spectator" Flavor Monsters
+### Idea: "Spectator" Flavor Monsters
 
 An idea from regret-index's own "Gauntlet" portal design. Have monsters contained in transparent walled as "spectator boxes" observing the arena combat. These monsters could be neutral alignment or just normal hostiles, but unless they are something like durable summons they should be something like player species monsters that are easy to differentiate when looking at e.g. objstat monster output. There could be special monster speech messages for this portal, and there could be messages triggered e.g. when the player enters the portal or even when the player kills all monsters in an arena (using monster death markers). If teleport remains enabled for the new portal, the spectator areas would be `no_tele_into`.
 
