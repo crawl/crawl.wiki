@@ -39,7 +39,7 @@ This function is very sensitive to affine shifts in power. Giving it a +150 bonu
 
 | Power zero (new% - old%) | Power one (new% - old%) | Power two (new% - old%) |
 | ------------------------ | ----------------------- | ----------------------- |
-| [[[/images/nemelex/difference_zero_rate_boost.png]]](https://raw.githubusercontent.com/wiki/crawl/crawl/images/nemelex/difference_zero_rate_boost.png) | [ [[/images/nemelex/difference_one_rate_boost.png]] ](https://raw.githubusercontent.com/wiki/crawl/crawl/images/nemelex/difference_one_rate_boost.png) | [ [[/images/nemelex/difference_two_rate_boost.png]] ]((https://raw.githubusercontent.com/wiki/crawl/crawl/images/nemelex/difference_two_rate_boost.png))|
+| [[[/images/nemelex/difference_zero_rate_boost.png]]](https://raw.githubusercontent.com/wiki/crawl/crawl/images/nemelex/difference_zero_rate_boost.png) | [ [[/images/nemelex/difference_one_rate_boost.png]] ](https://raw.githubusercontent.com/wiki/crawl/crawl/images/nemelex/difference_one_rate_boost.png) | [ [[/images/nemelex/difference_two_rate_boost.png]] ](https://raw.githubusercontent.com/wiki/crawl/crawl/images/nemelex/difference_two_rate_boost.png)|
 
 ## Gift Changes
 
