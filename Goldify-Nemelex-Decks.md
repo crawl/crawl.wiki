@@ -28,6 +28,19 @@ Where power is determined
 
 Based on generation and old card power rates, this results in the following differences in rates of availability of cards of powers zero one and two as functions of piety and invocations. Note, however, that the comparison is imperfect. Under the normalized scheme, the player has no choice to guarantee a higher power.
 
+| Power zero (new% - old%) | Power one (new% - old%) | Power two (new% - old%) |
+| ------------------------ | ----------------------- | ----------------------- |
+| [[/images/nemelex/difference_zero_rate.png]] | [[/images/nemelex/difference_one_rate.png]] | [[/images/nemelex/difference_two_rate.png]] |
+
+***
+
+This function is very sensitive to affine shifts in power. Giving it a +150 bonus to power results in sigificantly higher rates of power two cards. Note the larger scales. This is good to keep in mind if the rate of legendary effects in the new scheme feels too low.
+
+
+| Power zero (new% - old%) | Power one (new% - old%) | Power two (new% - old%) |
+| ------------------------ | ----------------------- | ----------------------- |
+| [[/images/nemelex/difference_zero_rate_boost.png]] | [[/images/nemelex/difference_one_rate_boost.png]] | [[/images/nemelex/difference_two_rate_boost.png]] |
+
 ## Gift Changes
 
 Nem will occasionally add new cards to a player's decks, up to a maximum of `MAX_DECK = 13` cards each, using the same distribution of decks as for old deck gifts, and the ornate card distribution within each deck.
