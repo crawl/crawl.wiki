@@ -44,11 +44,13 @@ For unrands that need a rework of their central ideas due to being uninteresting
     - Borg's permanent HP cost. Lose ~10% of MHP (maybe modulated by necro skill) on unwield.
   - (Lasty): Borg's Vile Clutch (full area like Devastator) on hit, but short duration.
   - other ideas: drain + pain (meh), +Cats (such flavor)
+- *skin of Zhor*:
+  - (Lasty) casts Ozo's when you take damage, still with the break-on-move effect. 
+  - (Lasty) Has a chance to cast Ozo's Refridge or Metabolic Englaciation on taking damage.
 
 ### To Be Looked At
 We don't have any specific ideas for these yet.
 
-- skin of Zhor
 - salamander hide armour
 - amulet of Vitality
 
