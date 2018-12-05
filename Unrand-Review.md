@@ -38,10 +38,11 @@ For unrands that need a rework of their central ideas due to being uninteresting
 - *Morg*:
   - (ebering/mikee): Give it effective 1.5*Necro for its pain brand, and Harm. Remove the Int+5 and MR+. This is more in the 'interesting' direction than the 'good' direction, and considering the extent to which players dislike harm might even be bad.
   - (gammafunk): Give it either miasma cloud on hit or a chance to summon a scarab on kill. This is more decisively good, (depending on the scarab chance could easily become too good). Sticks out slightly less as there are other cloud and summon unrands.
-  - (boris): *Something wacky with lichform. Specifically, when wielded it gives you uncancellable untransformable lichform. Nothing happens to undead. The unwield penalty for living characters is severe (no penalty for undead). Three possibilities are:
+  - (boris): Something wacky with lichform. Specifically, when wielded it gives you uncancellable untransformable lichform. Nothing happens to undead. The unwield penalty for living characters is severe (no penalty for undead). Three possibilities are:
     - Never unwield. This probably introduces all sorts of weird bugs, or is maybe too severe.
     - Fragile. Not clear if a fragile unrand is a good idea or not, but is an elegant solution to the previous.
     - Borg's permanent HP cost. Lose ~10% of MHP (maybe modulated by necro skill) on unwield.
+  - (Lasty): Borg's Vile Clutch (full area like Devastator) on hit, but short duration.
   - other ideas: drain + pain (meh), +Cats (such flavor)
 
 ### To Be Looked At
