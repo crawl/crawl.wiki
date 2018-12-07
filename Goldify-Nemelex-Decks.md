@@ -6,15 +6,17 @@ Currently a prototype is available in [#916](../pull/916).
 
 **~Either~**
 
-* ~Draw Destruction~
-* ~Draw Summoning~
-* ~Draw Escape~
+* Draw Destruction
+* Draw Summoning
+* Draw Escape
 
 **~or~**
 
-* Draw One
+* ~Draw One~
 
-This replaces drawing from decks of the appropriate type. Deck interactions now happen in a sub-menu common to the abilities, which displays the current card count for each deck.
+This replaces drawing from decks of the appropriate type. Deck interactions other than drawing now happen in a sub-menu common to the abilities, which displays the current card count for each deck. The ability menu and ability descriptions give information about the deck (cards remaining, cards it may contain).
+
+Drawing abilities are permitted while silenced.
 
 ## Card Changes
 
