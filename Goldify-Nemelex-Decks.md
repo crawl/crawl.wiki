@@ -46,6 +46,8 @@ differences and absolute rates.
 | *Old* | [ [[/images/nemelex/old_zero_rate.png]] ](https://raw.githubusercontent.com/wiki/crawl/crawl/images/nemelex/old_zero_rate.png)| [ [[/images/nemelex/old_one_rate.png]] ](https://raw.githubusercontent.com/wiki/crawl/crawl/images/nemelex/old_one_rate.png) | [ [[/images/nemelex/old_two_rate.png]] ](https://raw.githubusercontent.com/wiki/crawl/crawl/images/nemelex/old_two_rate.png) |
 | *Difference* | [ [[/images/nemelex/diff_zero_new_v_old_v2.png]] ](https://raw.githubusercontent.com/wiki/crawl/crawl/images/nemelex/diff_zero_new_v_old_v2.png)| [ [[/images/nemelex/diff_one_new_v_old_v2.png]] ](https://raw.githubusercontent.com/wiki/crawl/crawl/images/nemelex/diff_one_new_v_old_v2.png) | [ [[/images/nemelex/diff_two_new_v_old_v2.png]] ](https://raw.githubusercontent.com/wiki/crawl/crawl/images/nemelex/diff_two_new_v_old_v2.png) |
 
+The loss of the ability to avoid level 0 cards means that some of the less pleasant level 0 effects should be looked at. In particular, *Velocity* needs revision.
+
 ## Gift Changes
 
 Nem will occasionally add new cards to a player's decks, up to a maximum of `MAX_DECK = 13` cards each, using the same distribution of decks as for old deck gifts, and the ornate card distribution within each deck.
