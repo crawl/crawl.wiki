@@ -40,11 +40,11 @@ also meant that a low invocations Nemelexite had better chances of getting
 level 2 effects, just by focusing on legendary decks. The chart below shows
 differences and absolute rates.
 
-| Power zero | Power one  | Power two  |
-| ------------------------ | ----------------------- | ----------------------- |
-| [ [[/images/nemelex/new_zero_rate.png]] ](https://raw.githubusercontent.com/wiki/crawl/crawl/images/nemelex/new_zero_rate.png)| [ [[/images/nemelex/new_one_rate.png]] ](https://raw.githubusercontent.com/wiki/crawl/crawl/images/nemelex/new_one_rate.png) | [ [[/images/nemelex/new_two_rate.png]] ](https://raw.githubusercontent.com/wiki/crawl/crawl/images/nemelex/new_two_rate.png) |
-| [ [[/images/nemelex/old_zero_rate.png]] ](https://raw.githubusercontent.com/wiki/crawl/crawl/images/nemelex/old_zero_rate.png)| [ [[/images/nemelex/old_one_rate.png]] ](https://raw.githubusercontent.com/wiki/crawl/crawl/images/nemelex/old_one_rate.png) | [ [[/images/nemelex/old_two_rate.png]] ](https://raw.githubusercontent.com/wiki/crawl/crawl/images/nemelex/old_two_rate.png) |
-| [ [[/images/nemelex/diff_zero_new_v_old_v2.png]] ](https://raw.githubusercontent.com/wiki/crawl/crawl/images/nemelex/diff_zero_new_v_old_v2.png)| [ [[/images/nemelex/diff_one_new_v_old_v2.png]] ](https://raw.githubusercontent.com/wiki/crawl/crawl/images/nemelex/diff_one_new_v_old_v2.png) | [ [[/images/nemelex/diff_two_new_v_old_v2.png]] ](https://raw.githubusercontent.com/wiki/crawl/crawl/images/nemelex/diff_two_new_v_old_v2.png) |
+|  | Power zero | Power one  | Power two  |
+|  | ------------------------ | ----------------------- | ----------------------- |
+| *New* | [ [[/images/nemelex/new_zero_rate.png]] ](https://raw.githubusercontent.com/wiki/crawl/crawl/images/nemelex/new_zero_rate.png)| [ [[/images/nemelex/new_one_rate.png]] ](https://raw.githubusercontent.com/wiki/crawl/crawl/images/nemelex/new_one_rate.png) | [ [[/images/nemelex/new_two_rate.png]] ](https://raw.githubusercontent.com/wiki/crawl/crawl/images/nemelex/new_two_rate.png) |
+| *Old* | [ [[/images/nemelex/old_zero_rate.png]] ](https://raw.githubusercontent.com/wiki/crawl/crawl/images/nemelex/old_zero_rate.png)| [ [[/images/nemelex/old_one_rate.png]] ](https://raw.githubusercontent.com/wiki/crawl/crawl/images/nemelex/old_one_rate.png) | [ [[/images/nemelex/old_two_rate.png]] ](https://raw.githubusercontent.com/wiki/crawl/crawl/images/nemelex/old_two_rate.png) |
+| *Difference* | [ [[/images/nemelex/diff_zero_new_v_old_v2.png]] ](https://raw.githubusercontent.com/wiki/crawl/crawl/images/nemelex/diff_zero_new_v_old_v2.png)| [ [[/images/nemelex/diff_one_new_v_old_v2.png]] ](https://raw.githubusercontent.com/wiki/crawl/crawl/images/nemelex/diff_one_new_v_old_v2.png) | [ [[/images/nemelex/diff_two_new_v_old_v2.png]] ](https://raw.githubusercontent.com/wiki/crawl/crawl/images/nemelex/diff_two_new_v_old_v2.png) |
 
 ## Gift Changes
 
