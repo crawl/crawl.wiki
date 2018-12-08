@@ -26,22 +26,25 @@ With decks reduced to abilities, the plain/ornate/legendary modifiers disappear.
 
 Where power is determined 
 
-```power = (invocations * 9) + (piety * (invocations + 25)) / 27```
+```power = (invocations * 9) + (piety * (invocations + 25)) / 27 + piety * (3/2)```
 
-Based on generation and old card power rates, this results in the following differences in rates of availability of cards of powers zero one and two as functions of piety and invocations. Note, however, that the comparison is imperfect. Under the normalized scheme, the player has no choice to guarantee a higher power.
+Based on gifting and old card power rates, this results in the following
+differences in rates of availability of cards of powers zero one and two as
+functions of piety and invocations. Note, however, that the comparison is
+imperfect. Under the normalized scheme, the player has no choice to guarantee a
+higher power. Under the old scheme, with sufficient piety Nemelex worshippers
+were gifted mostly ornate and legendary decks, which with sufficient
+invocations could guarantee level 1 effects. This is reflected by the strong
+negative difference in the upper-right corner of the power level one graph. It
+also meant that a low invocations Nemelexite had better chances of getting
+level 2 effects, just by focusing on legendary decks. The chart below shows
+differences and absolute rates.
 
-| Power zero (new% - old%) | Power one (new% - old%) | Power two (new% - old%) |
+| Power zero | Power one  | Power two  |
 | ------------------------ | ----------------------- | ----------------------- |
-| [ [[/images/nemelex/difference_zero_rate.png]] ](https://raw.githubusercontent.com/wiki/crawl/crawl/images/nemelex/difference_zero_rate.png)| [ [[/images/nemelex/difference_one_rate.png]] ](https://raw.githubusercontent.com/wiki/crawl/crawl/images/nemelex/difference_one_rate.png) | [ [[/images/nemelex/difference_two_rate.png]] ](https://raw.githubusercontent.com/wiki/crawl/crawl/images/nemelex/difference_two_rate.png) |
-
-***
-
-This function is very sensitive to affine shifts in power. Giving it a +150 bonus to power results in sigificantly higher rates of power two cards. Note the larger scales. This is good to keep in mind if the rate of legendary effects in the new scheme feels too low.
-
-
-| Power zero (new% - old%) | Power one (new% - old%) | Power two (new% - old%) |
-| ------------------------ | ----------------------- | ----------------------- |
-| [[[/images/nemelex/difference_zero_rate_boost.png]]](https://raw.githubusercontent.com/wiki/crawl/crawl/images/nemelex/difference_zero_rate_boost.png) | [ [[/images/nemelex/difference_one_rate_boost.png]] ](https://raw.githubusercontent.com/wiki/crawl/crawl/images/nemelex/difference_one_rate_boost.png) | [ [[/images/nemelex/difference_two_rate_boost.png]] ](https://raw.githubusercontent.com/wiki/crawl/crawl/images/nemelex/difference_two_rate_boost.png)|
+| [ [[/images/nemelex/new_zero_rate.png]] ](https://raw.githubusercontent.com/wiki/crawl/crawl/images/nemelex/new_zero_rate.png)| [ [[/images/nemelex/new_one_rate.png]] ](https://raw.githubusercontent.com/wiki/crawl/crawl/images/nemelex/new_one_rate.png) | [ [[/images/nemelex/new_two_rate.png]] ](https://raw.githubusercontent.com/wiki/crawl/crawl/images/nemelex/new_two_rate.png) |
+| [ [[/images/nemelex/old_zero_rate.png]] ](https://raw.githubusercontent.com/wiki/crawl/crawl/images/nemelex/old_zero_rate.png)| [ [[/images/nemelex/old_one_rate.png]] ](https://raw.githubusercontent.com/wiki/crawl/crawl/images/nemelex/old_one_rate.png) | [ [[/images/nemelex/old_two_rate.png]] ](https://raw.githubusercontent.com/wiki/crawl/crawl/images/nemelex/old_two_rate.png) |
+| [ [[/images/nemelex/diff_zero_new_v_old_v2.png]] ](https://raw.githubusercontent.com/wiki/crawl/crawl/images/nemelex/diff_zero_new_v_old_v2.png)| [ [[/images/nemelex/diff_one_new_v_old_v2.png]] ](https://raw.githubusercontent.com/wiki/crawl/crawl/images/nemelex/diff_one_new_v_old_v2.png) | [ [[/images/nemelex/diff_two_new_v_old_v2.png]] ](https://raw.githubusercontent.com/wiki/crawl/crawl/images/nemelex/diff_two_new_v_old_v2.png) |
 
 ## Gift Changes
 
