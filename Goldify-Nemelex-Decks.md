@@ -48,6 +48,16 @@ differences and absolute rates.
 
 The loss of the ability to avoid level 0 cards means that some of the less pleasant level 0 effects should be looked at. In particular, *Velocity* needs revision.
 
+### Velocity card
+
+Power level zero velocity is actively harmful: if you are hasted, it sets your haste DUR to 1, and has a 2/3rd chance to haste or swift every enemy in sight (!).
+
+Revised velocity does the following
+
+- *To the player*: level chance in 2 to remove slow from the player
+- *To hostiles*: (level + 1) chance in 3 to slow
+- *To allies*: level chance in 2 to haste
+
 ## Gift Changes
 
 Nem will occasionally add new cards to a player's decks, up to a maximum of `MAX_DECK = 13` cards each, using the same distribution of decks as for old deck gifts, and the ornate card distribution within each deck.
