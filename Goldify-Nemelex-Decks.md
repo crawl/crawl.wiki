@@ -56,8 +56,8 @@ Players will know how many cards they have available in each deck.
 
 ## Ability Changes
 
-* Triple Draw: no change
-* Deal Four: no change. Might consider reducing piety cost since it will render the player without a deck of a certain type until the next gift. Include a prompt when dealing four from a deck with fewer than four cards but still allow it and include deck of punishment draws.
+* Triple Draw: Piety cost increased to 6 from 2.
+* Deal Four: Piety cost decreased to 0 from 8. Dealing from a deck with fewer than four cards just works. Still clears the remaining deck.
 
 ### Stack Five
 
