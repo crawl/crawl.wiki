@@ -47,6 +47,7 @@ For unrands that need a rework of their central ideas due to being uninteresting
 - *skin of Zhor*:
   - (Lasty) casts Ozo's when you take damage, still with the break-on-move effect. 
   - (Lasty) Has a chance to cast Ozo's Refridge or Metabolic Englaciation on taking damage.
+  - (ebering) Riffing on the above, have it have a chance per turn to cast Metabolic Englaciation (only when monsters are in view to avoid message spam) at a low-is power.
 
 ### To Be Looked At
 We don't have any specific ideas for these yet.
