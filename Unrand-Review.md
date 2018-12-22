@@ -32,6 +32,7 @@ For unrands that need a rework of their central ideas due to being uninteresting
 - *Sceptre of Torment*: Now a +7 eveningstar of pain that casts torment in 1 in 5 hits but spares the wielder.
 - *Finisher*: (50-hd)/200 chance to instakill. Loses Str+3.
 - *robe of Clouds*: +3 robe of Clouds {+Thunder rCloud rElec}. Lose the mist gimmick and flight in favor of cloud immunity and evocable storm clouds (5 MP, radius 2 flood fill lasting 8+r2a(8,2) turns).
+- *skin of Zhor*: gains SInv and a one in seven chance per 10 auts to cast metabolic englaciation
 
 ### Under Consideration
 
@@ -44,10 +45,6 @@ For unrands that need a rework of their central ideas due to being uninteresting
     - Borg's permanent HP cost. Lose ~10% of MHP (maybe modulated by necro skill) on unwield.
   - (Lasty): Borg's Vile Clutch (full area like Devastator) on hit, but short duration.
   - other ideas: drain + pain (meh), +Cats (such flavor)
-- *skin of Zhor*:
-  - (Lasty) casts Ozo's when you take damage, still with the break-on-move effect. 
-  - (Lasty) Has a chance to cast Ozo's Refridge or Metabolic Englaciation on taking damage.
-  - (ebering) Riffing on the above, have it have a chance per turn to cast Metabolic Englaciation (only when monsters are in view to avoid message spam) at a low-is power.
 
 ### To Be Looked At
 We don't have any specific ideas for these yet.
