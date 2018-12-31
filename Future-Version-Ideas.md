@@ -10,7 +10,6 @@ Features which might be considered for future versions but are not realistic tar
   - **New Poison school spells?**: Very old tavern thread https://crawl.develz.org/tavern/viewtopic.php?f=8&t=8006&p=109900
 
 ## Branches ##
-  - **Labyrinths**: need to be less tedious (no map rot, linearize, permit auto explore)
   - Smoothen excessively sharp difficulty jumps between branches and their ends (Shoals, Elf, other branches?)
   - **Differentiate D and Vaults monster sets** more (remove orc bands?)
   - **Ziggurat variety**: 
