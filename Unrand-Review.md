@@ -45,12 +45,16 @@ For unrands that need a rework of their central ideas due to being uninteresting
     - Borg's permanent HP cost. Lose ~10% of MHP (maybe modulated by necro skill) on unwield.
   - (Lasty): Borg's Vile Clutch (full area like Devastator) on hit, but short duration.
   - other ideas: drain + pain (meh), +Cats (such flavor)
+- *Salamander Hide Armour*:
+  - (CanOfWorms): Have it grant additional aux attacks and reflavour the armour to a more generic monster source (possibly mutant beasts?). The specific aux attacks could be the ones that can be obtained through mutations, i.e. Horns/Beak/Talon/Hooves, or possibly include some species specific ones like Fangs and Tentacle.
+- *amulet of Vitality*:
+  - (CanOfWorms): Have it grant Divine Vigour (i.e. extra HP/MP) using a Wyrmbane-like scaling mechanic. The variable would substitute for Invocations (or possible Invocations*1.5 for a greater effect if necessary.) Could force the player to commit to wearing it by having the bonus reset if the amulet is unequipped.
+  - (Lasty): A more extreme version of the original idea is to have it scale HP by a fairly large percentage, and penalize other defensive stats (AC/EV/SH) by a proportional amount.
 
 ### To Be Looked At
 We don't have any specific ideas for these yet.
 
-- salamander hide armour
-- amulet of Vitality
+- robe of Augmentation
 
 ## Fixes and Rebalancing
 These have a fine basic idea but may be too strong or have technical issues. 
