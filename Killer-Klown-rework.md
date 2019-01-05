@@ -28,7 +28,7 @@ Each "flavor" of pie would correspond to a different type of attack. Below is a 
 | Drain | Yes | Blackberry | 10 | Replaces Pain from af_klown |
 | Malmutate | No | Raspberry | 10 |  |
 | Polymorph | No | Moon Pie | 4 | Restrict forms like tree, fungus? |
-| Veritgo | No | Mountainberry | 10 | Add damage? |
+| Veritgo | No | Elderberry | 10 | Add damage? |
 | Fire damage then rF- | Yes | Cherry | 10 | rF- doesn't apply to fire damage done |
 | Cold damage then -Potions | Yes | Currant | 10 |  |
 | Weak | No | Orange | 10 | Add damage? |
