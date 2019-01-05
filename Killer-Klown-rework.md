@@ -34,8 +34,7 @@ Each "flavor" of pie would correspond to a different type of attack. Below is a 
 | Weak | No | Orange | 10 | Add damage? |
 | Sap  | No | Maple (get it?) | 10 | Add damage? |
 
-Some effects I'm deliberately not including, since they're either
-Originally Paralysis was proposed but this one is tricky due to how strong it is. Paralysis was mentioned when discussing giving klowns "summon eyes", but that version would give the player time to act to kill the floating eye, whereas this spell would not. Petrification is an alternative, but both para and petrify are commonly encountered, so I (gammafunk) would lean towards just not including either.
+Some effects I'm deliberately not including, since they're pretty they are already well-represented by Ancient Liches and they encourages players to take more extreme caution are things like Paralysis and Petrify. The polymorph effect is going to be similar to Petrify, especially if we allow Tree and Fungus forms. Like Petrify, it will be a tax on cancellation potions. This effect will have lower weight to prevent it from being something that doesn't happen for every Klown fight on-average.
 
 ## Cool-down
 
