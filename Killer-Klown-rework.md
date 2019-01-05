@@ -9,7 +9,7 @@ It'd be good to revamp Klowns with a ranged attack. The current plan is to give 
 Each pie "flavor" would be associated with a specific effect in terms of the hit message. Below is a table of some proposed effects with weights:
 
 | Type       | Weight | Pie Flavor | Notes | 
-|-----------:|-------:|------------|-------|
+|------------|-------:|------------|-------|
 | Veritgo    |     10 |       Plum | |
 | -Potions   |     10 |      Lemon | |
 | Drain Stat |     10 |  Raspberry | |
