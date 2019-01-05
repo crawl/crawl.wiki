@@ -9,7 +9,7 @@ It'd be good to revamp Klowns with a ranged attack. The current plan is to give 
 Each pie attack would correspond to a different statu. Below is a table of some proposed effects with weights:
 
 | Type       | Weight | Pie Flavor | Notes | 
-|------------|--------|------------|-------|
+|------------|-------:|------------|-------|
 | Veritgo    |     10 | Elderberry | |
 | rF-        |      5 |     Cherry | |
 | -Potions   |     10 |  Blueberry | |
