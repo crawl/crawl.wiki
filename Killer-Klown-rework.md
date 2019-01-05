@@ -8,14 +8,14 @@ It'd be good to revamp Klowns with a ranged attack. The current plan is to give 
 
 Each pie attack would correspond to a different statu. Below is a table of some proposed effects with weights:
 
-| Type |  Weight | Notes | Pie Flavor |
-|------|------------|--------|-------|
-| Veritgo | 10 |  | Elderberry |
-| rF- |  5 |  | Cherry |
-| -Potions | 10 |  | Blueberry | 
-| Drain Stat | 10 | Raspberry |
-| Polymorph | 2 | Restrict to fully mobile forms? | Moon Pie | 
-| Silence | 10 | | Orange |
+| Type       | Weight | Pie Flavor | Notes | 
+|------------|--------|------------|-------|
+| Veritgo    |     10 | Elderberry | |
+| rF-        |      5 |     Cherry | |
+| -Potions   |     10 |  Blueberry | |
+| Drain Stat |     10 |  Raspberry | |
+| Polymorph  |      2 |   Moon Pie | Restrict to fully mobile forms |
+| Silence    |     10 |     Orange | |
 
 Since there's not need for Klowns to have two specialized attack flavors and since the effects on af_klown are generally well represented by other monsters, ak_klown would be removed.
 
