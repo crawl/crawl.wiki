@@ -6,16 +6,16 @@ Killer Klowns are fairly boring and ineffective Zot monsters right now. Their de
 
 It'd be good to revamp Klowns with a ranged attack. The current plan is to give them a "Throw Pie" spell that inflicts a modest amount of nonresistable damage and a debuff that doesn't check MR. This is a spell they would cast infrequently, significantly less so than e.g. a breath attack. It would require LOF and be a blockable projectile, like that of Iron Shot. It would be implemented as a natural ability flagged spell that is LOS range.
 
-Each pie attack would correspond to a different statu. Below is a table of some proposed effects with weights:
+Each pie "flavor" would be associated with a specific effect in terms of the hit message. Below is a table of some proposed effects with weights:
 
 | Type       | Weight | Pie Flavor | Notes | 
-|------------|-------:|------------|-------|
-| Veritgo    |     10 | Elderberry | |
-| rF-        |      5 |     Cherry | |
-| -Potions   |     10 |  Blueberry | |
+|-----------:|-------:|------------|-------|
+| Veritgo    |     10 |       Plum | |
+| -Potions   |     10 |      Lemon | |
 | Drain Stat |     10 |  Raspberry | |
-| Polymorph  |      2 |   Moon Pie | Restrict to fully mobile forms |
-| Silence    |     10 |     Orange | |
+| Silence    |     10 |  Blueberry | |
+| rF-        |      5 |     Cherry | |
+| Polymorph  |      2 |   Moon Pie | Restrict poly to bat, hog, wisp |
 
 Since there's not need for Klowns to have two specialized attack flavors and since the effects on af_klown are generally well represented by other monsters, ak_klown would be removed.
 
