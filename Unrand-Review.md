@@ -51,6 +51,8 @@ For unrands that need a rework of their central ideas due to being uninteresting
   - (CanOfWorms): Have it grant Divine Vigour (i.e. extra HP/MP) using a Wyrmbane-like scaling mechanic. The variable would substitute for Invocations (or possible Invocations*1.5 for a greater effect if necessary.) Could force the player to commit to wearing it by having the bonus reset if the amulet is unequipped.
   - (Lasty): A more extreme version of the original idea is to have it scale HP by a fairly large percentage, and penalize other defensive stats (AC/EV/SH) by a proportional amount.
   - (CanOfWorms): A necromancy themed effect: Whenever the player's HP drops to a sufficiently low amount (<30 HP?), the amulet has a chance of casting Death's Door.
+- *the Elemental Staff*:
+  - (ebering): Make it an enhancer to all elemental schools.
 
 ### To Be Looked At
 We don't have any specific ideas for these yet.
