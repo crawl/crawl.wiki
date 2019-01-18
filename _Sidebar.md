@@ -4,5 +4,6 @@
 ### Development Plans ###
   - [[Old Release Plans]]
   - [[0.23 Development and Release Plan]]
+  - [[User Interface Improvements]]
   - [[Future Version Ideas]]
   - [[Brainstorming Pages]]
