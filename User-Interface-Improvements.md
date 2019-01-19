@@ -93,7 +93,7 @@ Pressing `!` in the Ctrl-O screen should bring up a small dialogue (only five li
 
 ## Consistent use of interpunctuation and damage.
 
-Melee and ranged attacks use `!` to indicate damage done. Spells do not. Melee damage includes an explicit `but do no damage` clause. Some spells have a separate message of `@monster@ appears unharmed`. This should be harmonized and made consistent.
+Melee and ranged attacks use `!` to indicate damage done. Spells do not. Melee damage includes an explicit `but do no damage` clause. Some spells have a separate message of `@monster@ appears unharmed`. This should be harmonized and made consistent. [PR 952](../pull/952)
 
 ## Enable searching in the manual and the message log
 
