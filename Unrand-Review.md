@@ -33,6 +33,7 @@ For unrands that need a rework of their central ideas due to being uninteresting
 - *Finisher*: (50-hd)/200 chance to instakill. Loses Str+3.
 - *robe of Clouds*: +3 robe of Clouds {+Thunder rCloud rElec}. Lose the mist gimmick and flight in favor of cloud immunity and evocable storm clouds (5 MP, radius 2 flood fill lasting 8+r2a(8,2) turns).
 - *skin of Zhor*: gains SInv and a one in seven chance per 10 auts to cast metabolic englaciation
+- (new) *demon trident Rift*: +8 range 3 distortion demon trident with smite targeting.
 
 ### Under Consideration
 
