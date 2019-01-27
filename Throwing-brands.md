@@ -24,6 +24,8 @@ The existence of a *launcher* under throwing skill is a lingering wart from earl
 
 Keep poison, curare, and frenzy. Add a new disabling needle to replace all of (sleep, paralysis, confusion, slow). To differentiate from hexes, make it blind for a duration depending on skill (compared to dazzling spray's 4-8 turns, or invisibility affecting all non-see-invis monsters at once). Reduce the proportion of poison needles relative to the other brands somewhat, and the overall generation rate of needles.
 
+Pure flavour names: the new needle brand could be called "atropa" (after the genus of toxic plant that causes visual distortion and confusion); frenzy renamed to "datura" (after a different genus of toxic plant that can cause psychosis).
+
 ### Remove blowguns, needles become darts
 
 To keep the ability of needles to affect high HD targets, at a strategic cost, replace `(throwing + enchant)` with  `(2/3)*(throwing+stealth)` in the chance-to affect and duration formulas.
