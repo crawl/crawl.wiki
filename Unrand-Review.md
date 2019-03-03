@@ -24,7 +24,7 @@ For unrands that need a rework of their central ideas due to being uninteresting
 - *Mace of Variability*: Removed the variable plus gimmick, made it fixed enchant +7 and gave it chain of chaos on hit occasionally.
 - *Thermic Engine*: Removed rF- and rC-.
 
-### Completed in Trunk
+### Completed in 0.23
 
 - *Spriggan's Knife*: Loses Dex+4 and MR+ to de-stat-stick it some. Converts all stabs to sleep stabs.
 - *Singing Sword*: Gains vorpal brand, sonic damage effect is on hit with the damage formula buffed and simplified.
@@ -63,7 +63,7 @@ We don't have any specific ideas for these yet.
 ## Fixes and Rebalancing
 These have a fine basic idea but may be too strong or have technical issues. 
 
-### Completed in Trunk
+### Completed in 0.23
 
 - *Arc Blade*: Fix the bug pointed out by minmay, include proper handling of penance.
 - Some god conduct application and ally prompt work.
