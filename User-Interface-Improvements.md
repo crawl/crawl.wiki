@@ -91,10 +91,6 @@ Pressing `!` in the Ctrl-O screen should bring up a small dialogue (only five li
 
 # Messages
 
-## Consistent use of interpunctuation and damage.
-
-Melee and ranged attacks use `!` to indicate damage done. Spells do not. Melee damage includes an explicit `but do no damage` clause. Some spells have a separate message of `@monster@ appears unharmed`. This should be harmonized and made consistent. [PR 952](../pull/952)
-
 ## Enable searching in the manual and the message log
 
 All scrollable screens accessed through `?` should be searchable through `^F` in game (yes they're text files but these aren't readily available to an online player). This should also be extended to the message log `^P`.
