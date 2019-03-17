@@ -54,6 +54,8 @@ For unrands that need a rework of their central ideas due to being uninteresting
   - (CanOfWorms): A necromancy themed effect: Whenever the player's HP drops to a sufficiently low amount (<30 HP?), the amulet has a chance of casting Death's Door.
 - *the Elemental Staff*:
   - (ebering): Make it an enhancer to all elemental schools.
+- *storm bow*:
+  - (kitchen_ace): In [PR 995](../pull/995) it is suggested that the storm bow gain piercing and piercer be removed. This is to differentiate storm from any old electric longbow.
 
 ### To Be Looked At
 We don't have any specific ideas for these yet.
