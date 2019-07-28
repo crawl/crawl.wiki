@@ -2,12 +2,12 @@ Fedhas is a plant-themed god intended to support range combat. Fedhas tries to d
 
 This write-up describes some major changes to the god that will likely go into trunk once the final details are agreed upon. New Fedhas will have only summoned allies, will feature less use of allies in general, and will feature a new passive as well as an active ability that can permanently change walls. These changes would still give some synergy with use of ranged combat.
 
-# New Fedhas Passive
+## New Fedhas Passive
 
 I propose to give Fedhas a passive Ledas' Liquefaction halo that increases radius with piety. It would hinder monster movement like the Liquefaction spell does, but would use a halo overlay instead of changing actual terrain. The slow movement halo would start at 1\* piety with radius 1, increasing two tiles for each \* of piety before maxing at 4\*. Unlike Ledas' Liquefaction, the neither player's movement nor that of their plant allies would be hindered by the halo. This exemption could be extended to all player allies. The theme of the halo would probably be changed to that of tripping or grasping vines rather than liquid ground.
 
-The slow monster movement effect is a pretty strong effect even though flying, insubstantial, and clinging monsters are immune. It works nicely as a passive, since you don't have to worry about recasting, and it will be much nicer to use when it doesn't also impede the player's movement.
+The slow monster movement effect is strong, giving the player one to a few extra ranged hits. It works nicely as a passive, since you don't have to worry about recasting, and will be much nicer to use when it doesn't also impede the player's movement. Unlike the other halos, a fairly large set of monsters will be immune: those that are flying, insubstantial, or clinging. 
 
-## Ledas' Liquefaction
+### Ledas' Liquefaction
 
-It's probably best to rework or remove this spell instead of having both a halo effect and a terrain effect.
+It's probably best to rework or remove this spell; at the very least we shouldn't have both the terrain effect and the halo effect.
