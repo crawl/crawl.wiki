@@ -2,6 +2,8 @@ Fedhas is a plant-themed god intended to support range combat. Fedhas tries to d
 
 This write-up describes some major changes to the god that will likely go into trunk once the final details are agreed upon. New Fedhas will have only summoned allies, will feature less use of allies in general, and will feature a new passive as well as an active ability that can permanently change walls. These changes would still give some synergy with use of ranged combat.
 
+## Piety Gain
+
 ## New Fedhas Passive
 
 I propose to give Fedhas a passive Ledas' Liquefaction halo that increases radius with piety. It would hinder monster movement like the Liquefaction spell does, but would use a halo overlay instead of changing actual terrain. The slow movement halo would start at 1\* piety with radius 1, increasing two tiles for each \* of piety before maxing at 4\*. Unlike Ledas' Liquefaction, the neither player's movement nor that of their plant allies would be hindered by the halo. This exemption could be extended to all player allies. The theme of the halo would probably be changed to that of tripping or grasping vines rather than liquid ground.
