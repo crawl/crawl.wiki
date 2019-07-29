@@ -11,3 +11,9 @@ The slow monster movement effect is strong, giving the player one to a few extra
 ### Ledas' Liquefaction
 
 It's probably best to rework or remove this spell; at the very least we shouldn't have both the terrain effect and the halo effect.
+
+## Oklob summoning rework
+
+## New Fedhas Active at 5\* to replace Rain
+
+
