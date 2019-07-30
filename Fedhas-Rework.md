@@ -4,6 +4,8 @@ This write-up describes some major changes to the god that will likely go into t
 
 ## Piety Gain
 
+Corpse sacrifice and food offerings aren't effective limits on use of allies except at very extensive levels of usage. We can use piety costs and a switch to summons over permanent allies to limit ally usage more effectively.
+
 ## New Fedhas Passive
 
 I propose to give Fedhas a passive Ledas' Liquefaction halo that increases radius with piety. It would hinder monster movement like the Liquefaction spell does, but would use a halo overlay instead of changing actual terrain. The slow movement halo would start at 1\* piety with radius 1, increasing two tiles for each \* of piety before maxing at 4\*. Unlike Ledas' Liquefaction, the neither player's movement nor that of their plant allies would be hindered by the halo. This exemption could be extended to all player allies. The theme of the halo would probably be changed to that of tripping or grasping vines rather than liquid ground.
@@ -14,8 +16,10 @@ The slow monster movement effect is strong, giving the player one to a few extra
 
 It's probably best to rework or remove this spell; at the very least we shouldn't have both the terrain effect and the halo effect.
 
-## Oklob summoning rework
+## Plant Summoning
 
-## New Fedhas Active at 5\* to replace Rain
+Instead of requiring an offering of food and an existing plant to upgrade, Fedhas will allow creating plant allies directly as summons with a range-limited targeter similar to summon lightning spire.
+
+## New 5\* Active
 
 
