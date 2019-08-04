@@ -4,7 +4,7 @@ This write-up describes some major changes to the god that will likely go into t
 
 ## Piety Gain
 
-Corpse sacrifice and food offerings aren't effective limits on use of allies except at very extensive levels of usage. We can use piety costs and a switch to summons over permanent allies to limit ally usage more effectively.
+Corpse sacrifice and food offerings aren't effective limits on use of allies except at very extensive levels of usage. We can use piety costs and a switch to summons over permanent allies to limit ally usage more effectively. Instead of spending food to make permanent plant allies, Fedhas will have a set of abilities that make plant summons. Currently I have a rough sketch of three abilities below.
 
 ## New Fedhas Passive
 
@@ -16,10 +16,22 @@ The slow monster movement effect is strong, giving the player one to a few extra
 
 It's probably best to rework or remove this spell; at the very least we shouldn't have both the terrain effect and the halo effect.
 
-## Plant Summoning
+## Sunlight
 
-Instead of requiring an offering of food and an existing plant to upgrade, Fedhas will allow creating plant allies directly as summons with a range-limited targeter similar to summon lightning spire.
+This is a pretty tedious to use ability that strongly overlaps with TSO. My current plan is to remove this.
 
-## New 5\* Active
+## Possible 2\* or 3\* ability: Wall of Brambles
+
+This ability would encircle a monster with short-duration summoned brambles. Only floor or shallow water tiles that have no monsters would be viable summon locations. The duration would be shorter, like shadow creatures or summon hydra, and it would have a summon cap of 8 brambles.
+
+## Evolution remains at 3\*, possibly renamed to Summon Ballistomycete
+
+## New 4\* ability, tentatively named Growth
+
+This ability is unrelated to the previous Growth ability. It would turn walls (including trees, rock, and metal) into summoned plant allies, permanently removing the walls. This would have a high piety cost, probably 12 piety.
+
+## New 5\* ability, Summon Oklob
+
+
 
 
