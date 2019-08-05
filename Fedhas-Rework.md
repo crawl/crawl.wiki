@@ -16,9 +16,10 @@ The slow monster movement effect is strong, giving the player one to a few extra
 
 It's probably best to rework or remove this spell; at the very least we shouldn't have both the terrain effect and the halo effect.
 
-## Sunlight
+## Removed abilities: Sunlight and Rain
 
-This is a pretty tedious to use ability that strongly overlaps with TSO. My current plan is to remove this.
+Sunlight is a pretty tedious to use ability that strongly overlaps with TSO.
+Rain 
 
 ## Possible 2\* or 3\* ability: Wall of Brambles
 
@@ -28,7 +29,7 @@ This ability would encircle a monster with short-duration summoned brambles. Onl
 
 I thought about mixing these as summons into the 5* ability.
 
-## New 4\* ability, tentatively named Growth
+## Possible 4\* ability, tentatively named Growth
 
 This ability is unrelated to the previous Growth ability. It would turn walls (including trees, rock, and metal) into summoned plant allies, permanently removing the walls. This would have a high piety cost, probably 12 piety. Some number of walls would be replaced with, say, brambles, oklob saplings, or wandering mushrooms. Only tiles currently in LOS and respecting los_no_trans could be affected, with targeting options discussed below. This gives players controlled access to difficult walled-in areas and creates blocking and damaging monsters at the point of access. Any monsters created would be summons of typical summon duration.
 
@@ -54,8 +55,9 @@ The major issue is providing repeated use of some form of digging/wall breaking.
 
 ## New 5\* ability, Summon Oklob
 
+Smite-targeted ability with range of 2 or 3 to allow summoning an oklob on a specific square, similar to Summon Lightning Spire. The cost would probably be similar to Brothers in Arms/Summon Divine Warrior at 5 or 6, so enough where you could use it a few times before losing access. The HD of Oklobs would still scale using Invocations, but they would of course be summons and not permanent allies.
+
+This is not an especially creative ability, but it is reasonably fun to play with strong stationary allies. At 5 piety cost, once could make quite a few oklobs if they were 6*, so it's still possible to make a large group for a single fight.
+
 ## General Issues With This Rework
-
-
-
 
