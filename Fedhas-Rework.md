@@ -22,15 +22,39 @@ This is a pretty tedious to use ability that strongly overlaps with TSO. My curr
 
 ## Possible 2\* or 3\* ability: Wall of Brambles
 
-This ability would encircle a monster with short-duration summoned brambles. Only floor or shallow water tiles that have no monsters would be viable summon locations. The duration would be shorter, like shadow creatures or summon hydra, and it would have a summon cap of 8 brambles.
+This ability would encircle a monster with short-duration summoned brambles. Only floor or shallow water tiles that have no monsters would be viable summon locations. The duration would be shorter, like shadow creatures or summon hydra, with the duration not increasing with Invocations. For balance purposes, it should have a summon cap of 8 brambles, only enough to surround one monster. The brambles' HP could scale with Invocations by increasing their HD, but this scaling shouldn't be aggressive.
 
 ## Evolution remains at 3\*, possibly renamed to Summon Ballistomycete
 
+I thought about mixing these as summons into the 5* ability.
+
 ## New 4\* ability, tentatively named Growth
 
-This ability is unrelated to the previous Growth ability. It would turn walls (including trees, rock, and metal) into summoned plant allies, permanently removing the walls. This would have a high piety cost, probably 12 piety.
+This ability is unrelated to the previous Growth ability. It would turn walls (including trees, rock, and metal) into summoned plant allies, permanently removing the walls. This would have a high piety cost, probably 12 piety. Some number of walls would be replaced with, say, brambles, oklob saplings, or wandering mushrooms. Only tiles currently in LOS and respecting los_no_trans could be affected, with targeting options discussed below. This gives players controlled access to difficult walled-in areas and creates blocking and damaging monsters at the point of access. Any monsters created would be summons of typical summon duration.
+
+The set of summoned plants could be extended to include burning bushes, ballistomycetes, or oklobs, with chances for more top-tier summons depending on invocations. It's also possible to include fully mobile summons like shambling mangroves and thorn hunters, but we have had a consistent theme of stationary or near-stationary plant summons, and this as a niche might be more interesting for the god overall. Including mobile summons makes the god feel closer to a copy of the summoning school.
+
+The type of monster created depend on the wall type (e.g. trees become mangroves), but this is a lot of extra complexity that has to be communicated to the player and makes balancing more difficult.
+
+There are two options I could think of for how this ability would be used and targeted:
+
+### Implementation 1: Corruption-style LOS application
+
+Walls closer to the player would have a higher chance of being affected by Growth. This eliminates the need to have any weird targeter at all and makes the ability less able to exploit the use of kill holes. Since players will sometimes want pretty specific tiles replaced for trying to break into vaults, the chance increase based on proximity allows this without it being a guarantee.
+
+Another possible benefit of this approach is that it fits well with the use of a corruption-style limit of one user per floor. We could restrict usage in the same way.
+
+### Implementation 2: LRD-like targeter
+
+Let the player select a wall or tree tile with an area having some radius above 1. Like for LRD, only tiles passing los_no_trans could be targeted/affected.
+
+### Issues with this ability
+
+The major issue is providing repeated use of some form of digging/wall breaking. It would be easy to lose access to the ability with extensive use given the high cost. As discussed above for the corruption-like limitation, we could put a one-per-floor limit on its use. Alternately and depending on what happens with the other Fedhas abilities, we could put it at 5*, further putting a limit on its usage.
 
 ## New 5\* ability, Summon Oklob
+
+## General Issues With This Rework
 
 
 
