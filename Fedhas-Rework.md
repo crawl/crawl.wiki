@@ -8,8 +8,6 @@ Corpse sacrifice and food offerings aren't effective limits on use of allies exc
 
 Firewood plants will no longer be the intermediary for creating allies; the abilities will create the plant summons directly with range-limited smite targeting. This is much more convenient in terms of UI. Effectively giving lots of extra allies in branches were firewood plants frequently generate isn't interesting or necessary. Fedhas will still allow firing and moving through plant allies, since that aspect supports use of ranged attacks well. 
 
-Fedhas will continue to turn harmful plant monsters peaceful.
-
 ## Removed abilities: Sunlight and Rain
 
 Sunlight is a pretty tedious to use ability that strongly overlaps with TSO. Removing shallow and deep water when flight is extensively available is also not especially interesting.
