@@ -1,12 +1,22 @@
 Fedhas is a plant-themed god intended to support range combat. Fedhas tries to do this by allowing you to create plant allies that you can move and fire through as well as allowing you to create water to impede monster movement. Unfortunately the current design just gives access to large numbers of allies that are strong enough to carry the player through much of the game. These are either permanent or long-lived and are stationary or have movement limitations, all of which encourage the player to lure groups of monsters to specific locations. The  result is that Fedhas has a tedious play-style that isn't very enjoyable, and this is reflected in the god's usage rate among players.
 
-This write-up describes some major changes to the god that will likely go into trunk once the final details are agreed upon. New Fedhas will have only summoned allies, will feature less use of allies in general, and will feature a new passive as well as an active ability that can permanently change walls. These changes would still give some synergy with use of ranged combat.
+This write-up describes some major changes to the god that will likely go into trunk once the final details are agreed upon. New Fedhas will use only summoned allies, will allow less use of these allies in general, and will feature a new passive as well as an active ability that can permanently change walls. These changes would still give some synergy with use of ranged combat.
 
-## Piety Gain
+## Piety gain and plant passives
 
-Corpse sacrifice and food offerings aren't effective limits on use of allies except at very extensive levels of usage. We can use piety costs and a switch to summons over permanent allies to limit ally usage more effectively. Instead of spending food to make permanent plant allies, Fedhas will have a set of abilities that make plant summons. Currently I have a rough sketch of three abilities below.
+Corpse sacrifice and food offerings aren't effective limits on use of allies except at very extensive levels of usage. We can use piety costs and a switch to summons over permanent allies to limit ally usage more effectively. Instead of spending food to make permanent plant allies, Fedhas will have a set of abilities that diretly make plant summons. I have a rough sketch of these below.
 
-## New Fedhas Passive
+Firewood plants will no longer be the intermediary for creating allies; the abilities will create the plant summons directly with range-limited smite targeting. This is much more convenient in terms of UI. Effectively giving lots of extra allies in branches were firewood plants frequently generate isn't interesting or necessary. Fedhas will still allow firing and moving through plant allies, since that aspect supports use of ranged attacks well. 
+
+Fedhas will continue to turn harmful plant monsters peaceful.
+
+## Removed abilities: Sunlight and Rain
+
+Sunlight is a pretty tedious to use ability that strongly overlaps with TSO. Removing shallow and deep water when flight is extensively available is also not especially interesting.
+
+Part of what Rain does is allow creation of plant allies, but this is no longer relevant with the new summoning abilities. The other prominent aspect of Rain is permanent creation of deep water, but this leads to a lot of luring. The new Wall of Brambles ability below provides some instantaneous limitation of monster movement, but in a more limited way.
+
+## New Passive
 
 I propose to give Fedhas a passive Ledas' Liquefaction halo that increases radius with piety. It would hinder monster movement like the Liquefaction spell does, but would use a halo overlay instead of changing actual terrain. The slow movement halo would start at 1\* piety with radius 1, increasing two tiles for each \* of piety before maxing at 4\*. Unlike Ledas' Liquefaction, the neither player's movement nor that of their plant allies would be hindered by the halo. This exemption could be extended to all player allies. The theme of the halo would probably be changed to that of tripping or grasping vines rather than liquid ground.
 
@@ -15,11 +25,6 @@ The slow monster movement effect is strong, giving the player one to a few extra
 ### Ledas' Liquefaction
 
 It's probably best to rework or remove this spell; at the very least we shouldn't have both the terrain effect and the halo effect.
-
-## Removed abilities: Sunlight and Rain
-
-Sunlight is a pretty tedious to use ability that strongly overlaps with TSO.
-Rain 
 
 ## Possible 2\* or 3\* ability: Wall of Brambles
 
