@@ -27,7 +27,7 @@ This ability would encircle a monster with short-duration summoned brambles. Onl
 
 ## Evolution remains at 3\*, possibly renamed to Summon Ballistomycete
 
-I thought about mixing these as summons into the 5* ability.
+I thought about mixing these as summons into the 5* ability, but doing this in a random way would be frustrating in many portions of the game where most monsters could resist the spores' confusion. So we could have a lower-tier stationary summon ability at 3\* to go along with the 5\* one I propose below.
 
 ## Possible 4\* ability, tentatively named Growth
 
@@ -57,7 +57,10 @@ The major issue is providing repeated use of some form of digging/wall breaking.
 
 Smite-targeted ability with range of 2 or 3 to allow summoning an oklob on a specific square, similar to Summon Lightning Spire. The cost would probably be similar to Brothers in Arms/Summon Divine Warrior at 5 or 6, so enough where you could use it a few times before losing access. The HD of Oklobs would still scale using Invocations, but they would of course be summons and not permanent allies.
 
-This is not an especially creative ability, but it is reasonably fun to play with strong stationary allies. At 5 piety cost, once could make quite a few oklobs if they were 6*, so it's still possible to make a large group for a single fight.
+This is not an especially creative ability, but it's fun to play with strong stationary allies. At 5 or 6 piety piece, once could make quite a few oklobs if they began at 6*, so it's still possible to make a large group for a single fight on e.g. Zot:5.
 
 ## General Issues With This Rework
 
+This is a still a ally-heavy god, and it's still god where kiting will be a thing. Stationary summons are less abusable than permanent stationary allies, but players will still lure monsters back to the location of their summons. Using short summon duration systematically, as opposed to just for Wall of Brambles, could help mitigate use of luring even further, but this makes the abilities generally more frustrating to use.
+
+A major issue to some will be the loss of Fedhas' unique piety and ability food costs. I view these changes as a benefit, since turning abundant extra food into uses of god abilities leads directly to balance issues. Finding rations is functionally similar to piety on exploration or kills, and simply using surplus food doesn't give an interesting trade off; it just adds a limit that could just as well be made using piety.
