@@ -16,7 +16,7 @@ Part of what Rain does is allow creation of plant allies, but this is no longer 
 
 ## New Passive
 
-I propose to give Fedhas a passive Ledas' Liquefaction halo that increases radius with piety. It would hinder monster movement like the Liquefaction spell does, but would use a halo overlay instead of changing actual terrain. The slow movement halo would start at 1\* piety with radius 1, increasing two tiles for each \* of piety before maxing at 4\*. Unlike Ledas' Liquefaction, the neither player's movement nor that of their plant allies would be hindered by the halo. This exemption could be extended to all player allies. The theme of the halo would probably be changed to that of tripping or grasping vines rather than liquid ground.
+I propose to give Fedhas a passive monster movement hindrance effect. It would hinder monster movement like the Ledas' Liquefaction spell does, but without affecting monster melee or incurring a player movement penalty. It would use a halo overlay instead of changing actual terrain. The slow movement halo would start at 1\* piety with radius 1, increasing two tiles for each \* of piety before maxing at 4\*. The theme of the halo would probably be changed to that of tripping or grasping vines rather than liquid ground.
 
 The slow monster movement effect is strong, giving the player one to a few extra ranged hits. It works nicely as a passive, since you don't have to worry about recasting, and will be much nicer to use when it doesn't also impede the player's movement. Unlike the other halos, a fairly large set of monsters will be immune: those that are flying, insubstantial, or clinging. 
 
@@ -26,7 +26,7 @@ It's probably best to rework or remove this spell; at the very least we shouldn'
 
 ## Possible 2\* or 3\* ability: Wall of Brambles
 
-This ability would encircle a monster with short-duration summoned brambles. Only floor or shallow water tiles that have no monsters would be viable summon locations. The duration would be shorter, like shadow creatures or summon hydra, with the duration not increasing with Invocations. For balance purposes, it should have a summon cap of 8 brambles, only enough to surround one monster. The brambles' HP could scale with Invocations by increasing their HD, but this scaling shouldn't be aggressive.
+This ability would encircle the player with summoned brambles. Only floor or shallow water tiles that have no monsters would be viable summon locations. The brambles' HP could scale with Invocations by increasing their HD, but this scaling shouldn't be aggressive.
 
 ## Evolution remains at 3\*, possibly renamed to Summon Ballistomycete
 
