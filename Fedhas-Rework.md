@@ -1,10 +1,10 @@
 Fedhas is a plant-themed god originally intended to support range combat. The god gives you plant allies that you can move and fire through allows you to create water to impede monster movement. Unfortunately the current design gives access to too many allies that are strong enough to carry the player through much of the game. These are either permanent or long-lived but are stationary or have movement limitations, things that together encourage the player to lure groups of monsters to specific locations. As a result, Fedhas has a tedious play-style, and this is reflected in the god's usage rate among players.
 
-This page proposes some major changes to the god. The proposed abilities might not all work given some of the issues they have (as described below). New Fedhas will use only summoned allies and will allow less use of these allies in general. These changes would still give some synergy with use of ranged combat.
+This page proposes some major changes to the god that retains some of idea of supporting ranged combat. New Fedhas will use only summoned allies and will allow less unfettered use of allies in general. The proposed abilities might not all work, so I've described some of the issues they have below. NThese changes would still give some synergy with use of ranged combat.
 
 ## Piety gain and plant passives
 
-Corpse sacrifice and ration offerings don't effectively limit use of Fedhas allies except at extreme levels, and we can use piety to set more effective limits. Since food is gained via exploration,
+Corpse sacrifice and ration offerings don't effectively limit use of Fedhas allies except at extreme levels, and we can use piety to set more effective limits. Since food is gained via exploration, 
 
 Firewood plants will no longer be the intermediary for creating allies; the abilities will create the plant summons directly with range-limited smite targeting. This is much more convenient in terms of UI. Effectively giving lots of extra allies in branches were firewood plants frequently generate isn't interesting or necessary. Fedhas will still allow firing and moving through plant allies, since that aspect supports use of ranged attacks well. 
 
@@ -14,9 +14,11 @@ Sunlight is a pretty tedious to use ability that strongly overlaps with TSO. Rem
 
 Part of what Rain does is allow creation of plant allies, but this is no longer relevant with the new summoning abilities. The other prominent aspect of Rain is permanent creation of deep water, but this leads to a lot of luring. The new Wall of Brambles ability below provides some instantaneous limitation of monster movement, but in a more limited way.
 
-## New Passive
+## New Passive Idea: Ledas' Liquefaction-like effect
 
-I propose to give Fedhas a passive monster movement hindrance effect. It would hinder monster movement like the Ledas' Liquefaction spell does, but without affecting monster melee or incurring a player movement penalty. It would use a halo overlay instead of changing actual terrain. The slow movement halo would start at 1\* piety with radius 1, increasing two tiles for each \* of piety before maxing at 4\*. The theme of the halo would probably be changed to that of tripping or grasping vines rather than liquid ground.
+This passive could hinder monster movement like the Ledas' Liquefaction spell does, but without affecting monster melee. It would be better to use a halo overlay instead of changing actual terrain. There are
+
+The slow movement halo would start at 1\* piety with radius 1, increasing two tiles for each \* of piety before maxing at 4\*. The theme of the halo would probably be changed to that of tripping or grasping vines rather than liquid ground.
 
 The slow monster movement effect is strong, giving the player one to a few extra ranged hits. It works nicely as a passive, since you don't have to worry about recasting, and will be much nicer to use when it doesn't also impede the player's movement. Unlike the other halos, a fairly large set of monsters will be immune: those that are flying, insubstantial, or clinging. 
 
@@ -24,9 +26,9 @@ The slow monster movement effect is strong, giving the player one to a few extra
 
 It's probably best to rework or remove this spell; at the very least we shouldn't have both the terrain effect and the halo effect.
 
-## Possible 2\* or 3\* ability: Wall of Brambles
+## Possible 2\* or 3\* ability: Wall of Briars
 
-This ability would encircle the player with summoned brambles. Only floor or shallow water tiles that have no monsters would be viable summon locations. The brambles' HP could scale with Invocations by increasing their HD, but this scaling shouldn't be aggressive.
+This ability would encircle the player with summoned briar patches. Only floor or shallow water tiles that have no monsters would be viable summon locations. The brambles' HP could scale with Invocations by increasing their HD or by using a direct HP bonus, but this scaling shouldn't be too aggressive.
 
 ## Evolution remains at 3\*, possibly renamed to Summon Ballistomycete
 
