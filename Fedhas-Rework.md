@@ -2,11 +2,16 @@ Fedhas is a plant-themed god originally intended to support range combat. The go
 
 This page proposes some major changes to the god that retains some of idea of supporting ranged combat. New Fedhas will use only summoned allies and will allow less unfettered use of allies in general. The proposed abilities might not all work, so I've described some of the issues they have below. NThese changes would still give some synergy with use of ranged combat.
 
-## Piety gain and plant passives
+## Unchanged: Plant passives
 
-Corpse sacrifice and ration offerings don't effectively limit use of Fedhas allies except at extreme levels, and we can use piety to set more effective limits. Since food is gained via exploration, 
+Fedhas will still allow firing and moving through plant allies, since that aspect supports use of ranged attacks well. 
 
-Firewood plants will no longer be the intermediary for creating allies; the abilities will create the plant summons directly with range-limited smite targeting. This is much more convenient in terms of UI. Effectively giving lots of extra allies in branches were firewood plants frequently generate isn't interesting or necessary. Fedhas will still allow firing and moving through plant allies, since that aspect supports use of ranged attacks well. 
+## Changed: Piety gain 
+
+Corpse sacrifice and ration offerings don't effectively limit use of Fedhas allies except at extreme levels. Food as the primary cost might work if crawl had a more aggressive food clock (e.g. without edible corpses and with less permafood). For now we can use piety as the primary cost for these abilities, allowing us to more effectively limit usage.
+
+Firewood plants will no longer be the intermediary for creating allies; the abilities will create the plant summons directly with range-limited smite targeting. It also solves the problem of effectively giving lots of extra allies in branches were firewood plants frequently generate.
+and plant passives
 
 ## Removed abilities: Sunlight and Rain
 
@@ -16,11 +21,18 @@ Part of what Rain does is allow creation of plant allies, but this is no longer 
 
 ## New Passive Idea: Ledas' Liquefaction-like effect
 
-This passive could hinder monster movement like the Ledas' Liquefaction spell does, but without affecting monster melee. It would be better to use a halo overlay instead of changing actual terrain. There are
+This passive could increase monster movement energy costs like the Ledas' Liquefaction, but probably without affecting monster melee. The theme of the passive would be tripping or grasping vines rather than liquid ground. It would likely retain the same limitation of not working on flying, clinging, or insubstantial monsters.
 
-The slow movement halo would start at 1\* piety with radius 1, increasing two tiles for each \* of piety before maxing at 4\*. The theme of the halo would probably be changed to that of tripping or grasping vines rather than liquid ground.
+Regardless of the exact details of this effect, it would likely be better to use a halo overlay instead of changing actual terrain. I have a working implementation with a basic halo that uses lightgreen as the halo overlay color, which isn't used as a floor color anywhere save Snake Pits (which could have its floor color changed). For tiles we could use a slightly off-green transparent overlay.
 
-The slow monster movement effect is strong, giving the player one to a few extra ranged hits. It works nicely as a passive, since you don't have to worry about recasting, and will be much nicer to use when it doesn't also impede the player's movement. Unlike the other halos, a fairly large set of monsters will be immune: those that are flying, insubstantial, or clinging. 
+### Idea 1: Halo that increases with piety
+
+This version is closer to giving the player a speed mutation that's conditional on the monster's proximity 
+The slow movement halo would start at 1\* piety with radius 1, increasing two tiles for each \* of piety before maxing at radius 7 at 4\*. Alternately it could increase by 1 and max out at 5 at radius 5\*. The effect would increase monster movement energy costs by a smaller amount than the Ledas effect, probably 3 or 4 instead of Ledas' 6. The player wouldn't have any movement hindrance.
+
+### Idea 2: Instant max radius halo
+
+This version would have a player movement penalty, which would be smallish at -1 or -2, but would grant a full-radius halo immediately. It would reduce monster movement by -4 or -5
 
 ### Ledas' Liquefaction
 
