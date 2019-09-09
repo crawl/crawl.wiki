@@ -1,7 +1,8 @@
 Fedhas is a plant-themed god originally intended to support range combat. The god gives you plant allies that you can move and fire through allows you to create water to impede monster movement. Unfortunately the current design gives access to too many allies that are strong enough to carry the player through much of the game. These are either permanent or long-lived yet are stationary or have movement limitations, things that together encourage the player to lure monsters to specific locations. As a result, Fedhas has a tedious play-style, and this is reflected in the god's usage rate among players. This page proposes some major changes to the god that retains some of idea of supporting ranged combat.
 
-New Fedhas will use only summoned allies and will allow less unfettered use of allies in general. The proposed abilities might not all work, so I've described some of the issues they have below. 
-I'm not strongly attached to any of these individual abilities, but some or all of them could be a part of the rework. Fedhas might need a couple of iterations across versions to get it into a good final state, similarly to how we've done for Nemelex in the past. I've marked which abilities for which I've got an initial implementation and will put the code in a public branch/repo when it's cleaned up.
+New Fedhas will use only summoned allies and will allow less unfettered use of allies in general. The proposed abilities might not all work, so I've described some of the issues they have below. I'm not strongly attached to any of these individual abilities, but some or all of them could be a part of the rework. Fedhas might need a couple of iterations across versions to get it into a good final state, similarly to how we've done for Nemelex in the past.
+
+I've marked which abilities for which I've got an initial implementation and will put the code in a public branch/repo when it's cleaned up.
 
 ## Unchanged: Plant passives
 
