@@ -8,27 +8,27 @@ I've marked which abilities for which I've got an initial implementation and wil
 
 Fedhas will still allow firing and moving through plant allies, since that aspect supports use of ranged attacks well. 
 
-## Changed: Piety gain
+## Changed: Piety gain and remove Fungal Bloom
 
-Implemented here.
+Implemented [here](https://github.com/crawl/crawl/commit/0bcac689165725137a8d554213b05be2a7eb9e07).
 
-## Removed: Fungal Bloom, Sunlight, Growth, Evolution, and Rain (Implemented)
+## Removed: Sunlight, Growth, Evolution, and Rain
 
-Implemented here, here, here, here, and here.
+Implemented [here](https://github.com/crawl/crawl/commit/565790df6793251a337b5b81bf5166dac68748dc), [here](https://github.com/crawl/crawl/commit/f8721d89f46e960676695497e7e5d0fb99e9580c), [here](https://github.com/crawl/crawl/commit/d69d962101c66d2c3158842438cc4ccabfa5e482), and [here](https://github.com/crawl/crawl/commit/eb7e0a40652ecc816a68d2b23f447d6f6bb60932).
 
 ## Added: Wall of Briars 2\* ability
 
-Implemented here.
+Implemented [here](https://github.com/crawl/crawl/commit/02586511ee12f76046b80d3b47179b1c46de3d17).
 
-## Changed: Reproduction, renamed to Grow Ballistomycete
+## Changed: Reproduction becomes Grow Ballistomycete
 
-Implemented here.
+Implemented [here](https://github.com/crawl/crawl/commit/d00d2cc1f52981bd5e5291316b6a461882df89d8) and [here](https://github.com/crawl/crawl/commit/34aa4b05d9e2ca6665f185e43cd6394f84762ff8).
 
 I thought about just mixing in ballistos as summons into the 5* ability, which would be the general "summon stationary plant" ability, but doing this in a random way would be frustrating in many portions of the game where most monsters could resist the spores' confusion.
 
 ## Added: Overgrowth 4\* ability
 
-Implemented here.
+Implemented [here](https://github.com/crawl/crawl/commit/d88b5d6fb215782a9f9ed51c0c4dba9025d0090f).
 
 It's possible to include fully mobile summons like shambling mangroves and thorn hunters, but that breaks the theme of stationary or near-stationary plant summons. Including mobile summons makes the god feel closer to a copy of the summoning school. The type of monster created could depend on the wall type (e.g. trees become mangroves), but this is a lot of extra complexity that has to be communicated to the player and makes balancing more difficult.
 
@@ -46,7 +46,7 @@ The major issue is providing repeated use of some form of digging/wall breaking.
 
 ## Added: Grow Oklob Plant 5\* ability
 
-Implemented here.
+Implemented [here](https://github.com/crawl/crawl/commit/cfc5dc120c20aa36131ce3ba99812d51c98249db).
 
 ## Idea: Ledas' Liquefaction-like passive
 
@@ -56,7 +56,7 @@ Regardless of the final details of the passive, it would likely be better to use
 
 ### Idea 1: Halo that increases with piety
 
-Implemented (but disabled) here.
+Implemented (but disabled) [here](https://github.com/crawl/crawl/commit/489c7708c85a89ac6151a94cc6aca2543461241c).
  
 ### Idea 2: Instant max radius halo
 
