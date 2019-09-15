@@ -17,7 +17,7 @@ Implemented [here](https://github.com/crawl/crawl/commit/0bcac689165725137a8d554
 > conducts, and species restrictions for now, although those all need
 > addressing.
 
-_Note: I forgot to mention in the commit that Fedhas has normal appreciate for all types of kills. This behavior replaces the piety gain from corpse decay._
+_Note: I forgot to mention in the commit that Fedhas now gains piety normally (through appreciation of all types of kills). This behavior replaces the piety gain from corpse decay._
 
 ## Removed: Sunlight, Growth, Evolution, and Rain
 
