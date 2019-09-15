@@ -169,6 +169,23 @@ Implemented [here](https://github.com/crawl/crawl/commit/cfc5dc120c20aa36131ce3b
 > make quite a few oklobs, so it's still possible to make a large group
 > for a single fight on e.g. Zot:5.
 
+Some quick comments from dpeg:
+
+> Planting oklobs is fun and strong, and I think it's cool if the ability
+> stays. However, one annoying aspect was that players are encouraged to (a)
+> create dense packages of oklobs (higher firepower, better longevity of the
+> oklobs!), and then (b) lure monsters to the oklob farm. I think a
+> reasonable fix is to make the oklob long-lived but not eternal.
+
+I think the current ability addresses having a sufficiently long but not permanent duration, which I described in my response:
+
+> Regarding oklob duration, they are made as relatively long-lived summons. At
+> around 10 invo, the ability has about 50% fail rate and summon degree 5, which
+> gives about 90 turns to the oklob. At 12 invo you reach degree 6, which is
+> about 190 turns. That's a fairly long time for not too much invocations, and of
+> course the oklobs are stronger in terms of HP, spit damage, and spit frequency
+> as you level invocations.
+
 ## Idea: Ledas' Liquefaction-like passive
 
 Implemented (but disabled) [here](https://github.com/crawl/crawl/commit/489c7708c85a89ac6151a94cc6aca2543461241c).
