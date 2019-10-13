@@ -2,7 +2,6 @@
 
 Un- and partially- implemented ideas being looked at actively.
 
-- [[Sif Muna Brainstorm]]
 - [[Unrand Review]]
 
 ## Done Pages ##
@@ -11,6 +10,7 @@ Ideas that have been implemented (in some form, not necessarily the last draft o
 
 - [[Wu Jian Council Changes]]
 - [[Throwing brands]]
+- [[Sif Muna Brainstorm]]
 
 ## Inactive Pages ##
 
