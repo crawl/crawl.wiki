@@ -3,6 +3,7 @@
 Un- and partially- implemented ideas being looked at actively.
 
 - [[Unrand Review]]
+- [[Positional Attack Magic]]
 
 ## Done Pages ##
 
