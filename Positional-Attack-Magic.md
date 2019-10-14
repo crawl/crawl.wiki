@@ -12,13 +12,15 @@ There are some other issues with magic that I (ebering) would like to look at in
 
 This page is organized by spell school, looking at conjurations and elemental schools. Dual school spells are listed in their element.
 
+For the most part the removals are of player spells; monsters will have the old spells. Teaching monsters to use positional spells seems like a nightmare and an exercise in making monsters too smart to be fun to fight. Some pruning of monster spell sets might be warranted but that's an exercise for another time.
+
 # Rough elemental themes
 
 These are sketches, not all spells in the school will fit this description exactly, but these are the themes I'm going for.
 
 - Fire "somewhat directed but explodey" or "set a nearby thing on fire over time"
 - Air "bouncy, pointy, hard to direct"
-- Ice "diffuse"
+- Ice "diffuse" and "subtle"
 - Earth "directed"
 - Poison "poisoning things" or "alchemy"
 - Pure conjurations "pure magic" 
@@ -83,9 +85,9 @@ Based on minmay's suggestion I've implemented having CF start on the caster's sq
 
 # Ice
 
-The "diffuse" school, most of Ice's spells are in a good place. The three that don't fit well with this overhaul are Throw Frost, Throw Icicle, and Bolt of Cold.
+The "diffuse and subtle" school, most of Ice's spells are in a good place. The three that don't fit well with this overhaul are Throw Frost, Throw Icicle, and Bolt of Cold.
 
-The changes as listed currently leave the IE starting book a little thin. A L2 Ice/Hex variation on slow would fit thematically with the book...
+The changes as listed currently leave the IE starting book a little thin. A L2 Ice/Hex variation on slow would fit thematically with the book as well as with Ice's theme.
 
 ## Remove
 
@@ -95,7 +97,7 @@ The three baddies, Throw Frost, Throw Icicle, and Bolt of Cold
 
 ### Hailstorm
 
-L4 Ice/Conjurations. Throw Icicle like mixed damage, maybe less dice. AOE in an annulus of inner radius 2 outer radius 3 (4 with Veh). Sketch of the attack pattern.
+L4 Ice/Conjurations. Throw Icicle like mixed damage, maybe less dice. AOE in an annulus of inner radius 2 outer radius 3 (4 with Veh). Sketch of the attack pattern. Roughly inspired by malacante's starshower suggestion.
 
 ```
 .........
@@ -110,3 +112,85 @@ L4 Ice/Conjurations. Throw Icicle like mixed damage, maybe less dice. AOE in an 
 ```
 
 A L4 AOE might be too strong, but the annular attack pattern is probably constraining enough to make it acceptable. I'm undecided on the impact of Veh (plus range or not?) and the interaction with allies (miss, hit but not hurt rC+ allies, hit all allies).
+
+# Earth
+
+The physical and directed school. Removing all single target conjurations is a bridge too far, especially for Earth. However, under this revision, having lots of single-target damage spells now makes Earth stick out. So, the only thing left to check is differentiation from ranged combat. Here the damage vs. range curve is quite different from Ranged combat's always LOS:
+
+| Spell | Damage | Range |
+| --- | --- | --- |
+| Sandblast | 2d(4+P/3) | 3 |
+| Stone arrow | 3d(5+P/8) | 4 |
+| Bolt of Magma | 4d(4+P/6) | 5 |
+| Iron Shot | 9d(1.66+P/12) | 4 |
+| LCS | 10d(2.33 + P/10) | 3 |
+
+With most other bolt spells removed, and BoM not bouncing like LBolt, Earth seems to be in a good place. BoM is one of the weaker bolt spells, but this is ok. If it turns out to be really unacceptably bad to not have a stronger bolt spell, BoM can be buffed in some way.
+
+# Poison
+
+Poison is already significantly different from other spell schools: its highest level spell is level 6. This is a good start, but once again the single target conjurations are a wart. Poison is by its nature "diffuse", to distinguish its diffusion from that of Ice, a further emphasis on alchemy can help. That means trading Conjurations synergy for Transmutations synergy.
+
+The increased emphasis on Transmutations might require a change to VM starting skills. This will be looked at once the ideas are more developed.
+
+## Remove
+
+Remove Sting, Venom Bolt, and Poison Arrow, the single target conjurations.
+
+## New Spells
+
+### Sting
+
+L1 Poison/Transmutations. Perform a range-3 reaching melee-like attack that does physical damage and always poisons on hit (even if no damage is done). Flavor as transforming the user's appendage into a stinger (briefly). Damage up to 1d8 (but physical, not poison anymore, thanks tmut) like old sting.
+
+### Eringya's Noxious Bog
+
+L5 or 6 Poison/Transmutations. Lasting status effect. As the user moves, the cells they depart are temporarily transformed into "noxious sludge". Sludge does 70% resistible pois+physical damage to monsters in it (like pArrow, but the exact number should be smaller) and functions like shallow water on move speed and accuracy. Also poisons monsters in it. Ignite poison removes bog cells and replaces them with flame clouds.
+
+Should probably go in the Fen Folio and maybe one other book; but not Annihilations.
+
+# Conjurations
+
+This section is reserved for pure conjurations or conjuration/non-elemental spells. The (quasi)-single target spells to single out for consideration are almost the entire school. In line with Earth's analysis, spells with unique mechanics are superior to those that are just "ranged damage but conjured". In the single-target unique mechanic camp there are: Magic Dart (always hits) and OOD (homing missile, not instant).
+
+This leaves Searing Ray, Dazzling Spray, Force Lance, and IMB for consideration. Taking a cue from Mdart, OOD, and Fulminant Prism, "pure magic" should be interpreted to mean "good accuracy" in some form or another.
+
+## Remove
+
+Force Lance, and IMB. "Damage with knock back" is interesting, but the knock back needs some work and a single targeted lance that can miss isn't inline with the "pure magic" theme. IMB gets lost among the lower level damaging conjurations, while those will be removed in this revision, IMB falls short of the more nuanced understanding of "pure magic". Besides, the funky explosion targeter didn't add much.
+
+Since monsters are retaining the old single target spells for now, IMB still gets lost among the other conjurations at a similar level, so should be removed from monsters and replaced with an elemental conjuration or force lance.
+
+## New Spells
+
+### Iskenderun's Mystic Blast
+
+This one is a minmay suggestion. L4 Conjurations/Translocations. This spell creates a 5x5 explosion of force centered on the caster that damages monsters and knocks them back, significantly further than Force Lance currently does, like 4 or 5 squares. (Force lance can already do 4 squares at max power, so a flattened knock back curve is more what we're after here --ebering).
+
+## Changed Spells
+
+### Dazzling Spray
+
+Keep the level, reduce (remove?) the damage, make blinding chance depend on spellpower and distance, and make it a 7x7 AoE centered on the player. Possibly rename to Dazzling Flash?
+
+### Searing Ray
+
+Instead of fixing a direction, fix a target. The ray always fires for max range and the same damage amount (chose the per beam damage to try to make the old and new distributions line up) for each beam in the direction of the fixed target (updating targeting as the target moves), like a homing missile. Another minmay suggestion.
+
+## Commentary
+
+### Battlesphere and Servitor
+
+The reduction in single target spells nerfs these two spells. Battlesphere+Magic Dart the iconic duo remains, but the list of possible Servitor spells is cut down quite a bit. Battlesphere is probably ok in this future. Servitor is probably best changed to take the player's single highest level reasonable Servitor spell (altering ones spell list to improve the performance of a Servitor isn't really an interesting decision as the "best" servitor spells are quite clear).
+
+# Necromancy
+
+This revision is focused on direct attack spells, so the rest of necromancy will be ignored for because Necro is a big hodgepodge of damage, allies, and debuffs. 
+
+For attack spells, Pain is single target, but because it checks MR is rather different from other direct damage ranged options. Vamp Draining has melee range, which makes position relevant to its use. Agony and Dispel Undead are both single target, but are mechanically very different from other single-target spells and from ranged. Making them range 1 could be interesting, and is something to consider.
+
+Something needs to be done about Corpse Rot: it's strong, but falls into the "too positional" category; using it well is rather luring intensive because it depends on absolute positioning, the positional considerations of other spells are all *relative to the player*. I don't know what to do here yet, though.
+
+## Remove
+
+Bolt of Draining. Necro has plenty of other damage sources and "bolt but black" is on the chopping block.
