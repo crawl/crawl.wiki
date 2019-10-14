@@ -4,7 +4,9 @@ The goal of [ebering's positional magic branch](https://github.com/ebering/crawl
 1. Make tactical positioning more relevant for magic users (interleaves with previous)
 1. Further differentiate elemental schools among one another
 
-These have been long standing goals; some efforts have been made over the years. Two major themes of these past attempts have been: tweak ranges, and funky cone targeters. Neither of these are particularly satisfying. The range differences (Bolt of Cold vs. Bolt of Fire e.g.) mostly don't affect strategic decision making over spell school and play basically the same. Funky cone targeters are hard to reason about, and often just pointed at a single target anyway.
+These have been long standing goals; some efforts have been made over the years. Two major themes of these past attempts have been: tweak ranges, and funky cone targeters. Neither of these are particularly satisfying. The range differences (Bolt of Cold vs. Bolt of Fire e.g.) mostly don't affect strategic decision making over spell school and play basically the same. Funky cone targeters are hard to reason about, and often just pointed at a single target anyway. This leads to a secondary goal:
+
+* Reduce usage of weird cone targeters
 
 To articulate a guiding player thought we'd like magic to induce often: "Should I use one of my spells, or move to make one or more of them more effective first?". This will eventually collide with luring, but that's a problem with luring shared by melee (and ranged to a lesser extent).
 
@@ -92,6 +94,12 @@ The changes as listed currently leave the IE starting book a little thin. A L2 I
 ## Remove
 
 The three baddies, Throw Frost, Throw Icicle, and Bolt of Cold
+
+## Consider a change
+
+### Glaciate
+
+Cone targeted, distance falloff, kind of weird. Glaciate replaced Ice Storm to be more different from Firestorm but it's kind of in a weird place. Some ideas have been brainstormed but I don't have a concrete direction for this spell yet. One idea that I am partial to is a slow moving ring of translucent ice blocks that block LoF, start surrounding the player like Tomb, and advance outwards each 10aut the player doesn't move (can take other actions, including another glacier?!), and does glaciate-ish damage to monsters it hits (a monster that it hits won't give an ice wall cell so there will be holes, but if the monster dies it'll be replaced by an ice block as before).
 
 ## New spells
 
