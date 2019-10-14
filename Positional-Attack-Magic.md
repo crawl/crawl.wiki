@@ -91,7 +91,9 @@ The changes as listed currently leave the IE starting book a little thin. A L2 I
 
 The three baddies, Throw Frost, Throw Icicle, and Bolt of Cold
 
-## New spell: Hailstorm
+## New spells
+
+### Hailstorm
 
 L4 Ice/Conjurations. Throw Icicle like mixed damage, maybe less dice. AOE in an annulus of inner radius 2 outer radius 3 (4 with Veh). Sketch of the attack pattern.
 
