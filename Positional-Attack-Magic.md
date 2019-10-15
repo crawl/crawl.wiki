@@ -73,6 +73,12 @@ L6 Fire/Conjurations. Fires a bolt of fire in each of the cardinal directions at
 
 This fits with the "directable and exploding" theme of fire, but replaces Bolt of Fire's arbitrary targeting with a positional configuration. The fuzzing might not be a good idea, since it makes the spell harder to reason about and might be frustrating to use. The range could also go up to 6, which would guarantee a hit 3 cells out instead of 2 like the current implementation.
 
+### Foxfire
+
+L1. Fire/Conjurations. Conjure two foxfires on empty cells adjacent to the players. Foxfires are pseudo-summons kind of like orbs of destruction. They have the following behavior: if a monster moves into them they dissipate, do their damage and the monster is able to move into that cell. On their move they try to path to their target (either closest or picked with a targeter). If they succeed (or find a different hostile along the path) they hit and do   half flame-tongue damage. If they fail (because the player or an ally or a wall is in the way) they dissipate harmlessly. Range of the foxfires increases with spellpower (according to the old FT formula or similar, maybe plus one more so they can go around the player).
+
+In a corridor this is really bad. You'll get 0 or 1 hits per 2 turns casting (if you get 0 it's because a monster snuffed out your foxfire by walking into melee range). In a slightly more open space you can get both hits but you have to wait a turn before re-casting. In the wide open you can cast every turn and they'll always do well, giving you 2 hits per turn. 
+
 ## Changed spells
 
 ### Inner flame 
