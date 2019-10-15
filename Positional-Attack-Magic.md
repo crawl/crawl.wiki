@@ -81,6 +81,8 @@ As an attack spell this is awkward to use: the caster must kill a monster adjace
 
 To open up more positional opportunities, I've decided to experiment with having it place flame clouds whenever the hexed monster takes damage. This makes it a stronger damaging spell, but also gives opportunities for breaking up packs or isolating a monster using clouds.
 
+CanOfWorms suggestion: Inner flamed monsters explode after a certain amount of time (like a mobile Fulminant Prism), this does not have to kill the inner flamed monster. Possibly make this a higher level variant?
+
 ### Conjure flame
 
 A very strong spell as it can be used to hold monsters that won't enter flame clouds at bay indefinitely, and used to build flame cloud walls that monsters will path into. (Again, the walls can be maintained for some time with the renewal feature).
@@ -212,3 +214,7 @@ Bolt of Draining. Necro has plenty of other damage sources and "bolt but black" 
 ### Agony and Dispel undead
 
 Give serious consideration to making these range 1.
+
+## Corpse Rot
+
+CanOfWorms suggestion: Turn it into a 1 turn Ring of Miasma effect. It shouldn't grant immunity so the player has to commit to staying in place (or walking through miasma). Possibly add some noise on cast to make it attract monsters?
