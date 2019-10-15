@@ -43,11 +43,13 @@ A good place doesn't mean there's no room for variation. Airstrike could scale w
 
 Single target ranged conjurations are the primary culprit for "sameness". Fire has several of these. Fireball, while a directed single target spell, always hits and explodes; its signature properties that make it distinct from ranged (except one randart) and require some positional thinking (can't use it well in close quarters).
 
-Flame tounge is L1; while I'd prefer something other than "damage but red" here, getting good positional effects requires some AOE or an air like approach. The range scaling does make it a bit more strategically interesting than a fixed range spell, and distinct from the other L1 damage spells. Some room will have to remain for these single target spells.
+~Flame tongue is L1; while I'd prefer something other than "damage but red" here, getting good positional effects requires some AOE or an air like approach. The range scaling does make it a bit more strategically interesting than a fixed range spell, and distinct from the other L1 damage spells.~ Some room will have to remain for these single target spells.
 
 ## Remove
 
 Two spells can be unapologetically removed: Throw Flame and Bolt of Fire. The classic "damage but red" spells have no place in this overhaul.
+
+Below in new spells is a draft design for a replacement for Flame Tongue that is more positional but a bit complicated. If it works well it can replace Flame Tongue
 
 ## New Spells
 
@@ -85,6 +87,8 @@ A very strong spell as it can be used to hold monsters that won't enter flame cl
 
 Based on minmay's suggestion I've implemented having CF start on the caster's square only, the caster is immune to the cloud the turn after casting but must then either move or take damage. This eliminates the tedious refresh shelter and makes building walls take longer. It does also allow a player to create a flame cloud gap in a hallway, so the extent to which this change is a pure nerf is debatable.
 
+Further revision to implement: to remove the gap creation CF first places a cloud of "smoldering embers", which bursts into flame 10 auts later if there's nothing in the cell.
+
 # Ice
 
 The "diffuse and subtle" school, most of Ice's spells are in a good place. The three that don't fit well with this overhaul are Throw Frost, Throw Icicle, and Bolt of Cold.
@@ -119,7 +123,7 @@ L4 Ice/Conjurations. Throw Icicle like mixed damage, maybe less dice. AOE in an 
 .........
 ```
 
-A L4 AOE might be too strong, but the annular attack pattern is probably constraining enough to make it acceptable. I'm undecided on the impact of Veh (plus range or not?) and the interaction with allies (miss, hit but not hurt rC+ allies, hit all allies).
+A L4 AOE might be too strong, but the annular attack pattern is probably constraining enough to make it acceptable. ~I'm undecided on the impact of Veh (plus range or not?) and the interaction with allies (miss, hit but not hurt rC+ allies, hit all allies).~ Currently in-branch Veh does not increase the range, as that almost doubles the tiles hit; icy monsters are immune but everyone else gets hit, so this works well with ice allies but not other allies.
 
 # Earth
 
@@ -202,3 +206,9 @@ Something needs to be done about Corpse Rot: it's strong, but falls into the "to
 ## Remove
 
 Bolt of Draining. Necro has plenty of other damage sources and "bolt but black" is on the chopping block.
+
+## Changed spells
+
+### Agony and Dispel undead
+
+Give serious consideration to making these range 1.
