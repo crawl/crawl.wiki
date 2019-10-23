@@ -6,9 +6,6 @@ The following topics are areas where crawl's UI can be unambiguously improved. P
 
 In the read dialog `?` selects the first scroll, ditto for `!` in quaff. These should be disabled. In the inventory screen, `?!/"=()]%}` all select the first item in the relevant category. This should instead scroll to the relevant category. In the discoveries `\` menu, which also includes autopickup toggles, item category keys currently select that category. This should be toggleable to only scroll to that category, and even without the toggle should scroll to the relevant category.
 
-## Expand floor interaction
-
-Reading, quaffing, and eating can now be done from the floor. MarvinPA did this a few versions ago. It would be nice to add this to wear, wield, and put-on (`w/W/P`); doing so should include a prompt or notice to the player that the removed item will be dropped if the inventory is full.
 
 ## Items under plants
 
@@ -108,3 +105,7 @@ The `^x` display allows setting a target, but once in a spell-targeting interfac
 ## Include the short monster status line in `^x`
 
 This information is available on selection of the monster using `^x` or `xv`, but it should be available rapidly via `^x`.
+
+## Include player relative coordinates in `^x`
+
+This is an important accessibility improvement for blind users. This is uncontroversial, should be easy to do, and is high priority.
