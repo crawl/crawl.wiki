@@ -74,12 +74,6 @@ It can happen that you have all altars to some god are unreachable (because of f
 
 Currently there are no commands; but there is religion information in `^O` and it is communicated via colour code. This should be explained in a `?` help for `^O`. Later parts of this section talk about adding commands to `^O` which would of course require a help line.
 
-### Allow travel
-
-For altars and shops, this is highly desirable. Currently, after exploring the Temple, players will press Ctrl-O to check which gods are there, but then have to use Ctrl-F to move to the desired altar. Pressing `_` should ask for a letter (the initial of a god, with TSO being replaced by 1) and start travel to the nearest reachable altar. Pressing `$` should list the shops by floor and allow selection to start travel.
-
-It might be useful to do the same for branches, but that's less necessary, because G is more convenient to use.
-
 ### Change level annotations from Dungeon Overview (Ctrl-O)
 
 The level annotation (`!`) feature is great, but suffers from the fact that the annotation can be changed only on the level or through the `XG` interface, the latter does not show the current annotation. This leads to annotations becoming out of date.
