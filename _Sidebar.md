@@ -3,7 +3,7 @@
 
 ### Development Plans ###
   - [[Old Release Plans]]
-  - [[0.24 Development and Release Plan]]
+  - [[0.25 Development and Release Plan]]
   - [[User Interface Improvements]]
   - [[Future Version Ideas]]
   - [[Brainstorming Pages]]
