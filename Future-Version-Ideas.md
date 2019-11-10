@@ -3,12 +3,6 @@ Features which might be considered for future versions but are not realistic tar
 ## Monsters ##
   - **Immobile monster redesign**: Deal with out-of-LOS attacks / completely safe attrition / completely ignoring almost all uses
 
-## Spells ##
-  - **Spellpower for charms**: Make spellpower influence the effectiveness of charm spells, not only the duration. For some spells (dmsl for example), make charms only affect duration and the secondary school affect effectiveness, like ozocubu's armour.
-  - **Make hexes more usable** by temporarily reducing MR (monster only or also on the player?).
-    - Monster-to-player hexes struggle with certain effects being so undesirable (paralysis, banishment) that more regular hexes get overshadowed with piled-on MR. Possibly try to make hexes more indirect in lethality, and possibly have some side effects for changing.
-  - **New Poison school spells?**: Very old tavern thread https://crawl.develz.org/tavern/viewtopic.php?f=8&t=8006&p=109900
-
 ## Branches ##
   - Smoothen excessively sharp difficulty jumps between branches and their ends (Shoals, Elf, other branches?)
   - **Differentiate D and Vaults monster sets** more (remove orc bands?)
@@ -55,7 +49,6 @@ One of the first two is needed before any serious weapon and fighting rebalance.
 ## Interface ##
   - **Show relevant resists/vulnerabilities** of monsters when targetted (already done for silver missiles with chaotic monsters and Ely's healing with mindless ones).
   - **Furthered translations**
-  - **More webtiles improvements** A lot has been done on the ui in 0.22 with the ui-overhaul
 
 ## Tiles ##
   - **Improve the monster panel** by making it similar to the console monster list (done for webtiles, not for local) Is this easy now post ui-overhaul?
@@ -72,13 +65,3 @@ List compiled by dpeg.
     - **Okawaru gifts**: more rarely, better quality (no duds), temporary and duration can be increased (up to permanency) if used properly in battle
     - Lugonu piety revamp: give much bonus piety for desecrating altars to other gods (this can replace some of killing and/or corpse piety); wraths to add up
     - Dithmenos: discuss (1) xp gain for spotting monsters and (2) bonus piety for kills with unaware target (stabbing but also conjurations)
-
-## Challenge Mode ##
-
-GDD thread: https://crawl.develz.org/tavern/viewtopic.php?f=8&t=17835
-
-Goal:
-
-  - Pregenerate all game levels and distribute a modified turn-0 save with this information ("an ordinary save without the chr or you chunks" -- |amethyst) ("generate the levels in wizmode, forget all map_knowledge (might need to add a command for that), and then -edit-save in the non-wizmode character" -- |amethyst)
-  - Generate dungeons with `crawl -generatedungeon -seed x` and load with `crawl -loaddungeon file.sav -seed x`
-  - Potential problems: gozag shops, gozag goldgenerated, acquire any level items, portal timers, armour troves for felids (&c), 
