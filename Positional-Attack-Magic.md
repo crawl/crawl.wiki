@@ -77,7 +77,7 @@ This fits with the "directable and exploding" theme of fire, but replaces Bolt o
 
 L1. Fire/Conjurations. Conjure two foxfires on empty cells adjacent to the players. Foxfires are pseudo-summons kind of like orbs of destruction. They have the following behavior: if a monster moves into them they dissipate, do their damage and the monster is able to move into that cell. On their move they try to path to their target (either closest or picked with a targeter). If they succeed (or find a different hostile along the path) they hit and do   half flame-tongue damage. If they fail (because the player or an ally or a wall is in the way) they dissipate harmlessly. Range of the foxfires increases with spellpower (according to the old FT formula or similar, maybe plus one more so they can go around the player).
 
-In a corridor this is really bad. You'll get 0 or 1 hits per 2 turns casting (if you get 0 it's because a monster snuffed out your foxfire by walking into melee range). In a slightly more open space you can get both hits but you have to wait a turn before re-casting. In the wide open you can cast every turn and they'll always do well, giving you 2 hits per turn. 
+In a corridor this is really bad. You'll get 0 or 1 hits per 2 turns casting (if you get 0 it's because you're at a corner and both are behind you). In a slightly more open space you can get both hits but you have to wait a turn before re-casting. In the wide open you can cast every turn and they'll always do well, giving you 2 hits per turn. 
 
 ## Changed spells
 
@@ -95,7 +95,7 @@ A very strong spell as it can be used to hold monsters that won't enter flame cl
 
 Based on minmay's suggestion I've implemented having CF start on the caster's square only, the caster is immune to the cloud the turn after casting but must then either move or take damage. This eliminates the tedious refresh shelter and makes building walls take longer. It does also allow a player to create a flame cloud gap in a hallway, so the extent to which this change is a pure nerf is debatable.
 
-Further revision to implement: to remove the gap creation CF first places a cloud of "smoldering embers", which bursts into flame 10 auts later if there's nothing in the cell.
+Further revision now implemented: to remove the gap creation CF first places a cloud of "smoldering embers", which bursts into flame 10 auts later if there's nothing in the cell.
 
 # Ice
 
@@ -185,13 +185,17 @@ Since monsters are retaining the old single target spells for now, IMB still get
 
 ### Iskenderun's Mystic Blast
 
-This one is a minmay suggestion. L4 Conjurations/Translocations. This spell creates a 5x5 explosion of force centered on the caster that damages monsters and knocks them back, significantly further than Force Lance currently does, like 4 or 5 squares. (Force lance can already do 4 squares at max power, so a flattened knock back curve is more what we're after here --ebering).
+This one is a minmay suggestion. L4 Conjurations/Translocations. This spell creates a 5x5 explosion of force centered on the caster that damages monsters and knocks them back, significantly further than Force Lance currently does, like 4 or 5 squares. (Force lance can already do 4 squares at max power, so a flattened knock back curve is more what we're after here --ebering). 
+
+This has been implemented in-branch. It's a big awkward to play with in
+conjunction with fulm prisms because the monsters collide with the prisms,
+making them hostile. 
 
 ## Changed Spells
 
 ### Dazzling Spray
 
-Keep the level, reduce (remove?) the damage, make blinding chance depend on spellpower and distance, and make it a 7x7 AoE centered on the player. Possibly rename to Dazzling Flash?
+Keep the level, remove the damage, make blinding chance depend on spellpower and distance, and make it a 7x7 AoE centered on the player. Rename to Dazzling Flash. This is implemented in-branch.
 
 ### Searing Ray
 
@@ -209,7 +213,7 @@ This revision is focused on direct attack spells, so the rest of necromancy will
 
 For attack spells, Pain is single target, but because it checks MR is rather different from other direct damage ranged options. Vamp Draining has melee range, which makes position relevant to its use. Agony and Dispel Undead are both single target, but are mechanically very different from other single-target spells and from ranged. Making them range 1 could be interesting, and is something to consider.
 
-Something needs to be done about Corpse Rot: it's strong, but falls into the "too positional" category; using it well is rather luring intensive because it depends on absolute positioning, the positional considerations of other spells are all *relative to the player*. I don't know what to do here yet, though.
+Something needs to be done about Corpse Rot: it's strong, but falls into the "too positional" category; using it well is rather luring intensive because it depends on absolute positioning, the positional considerations of other spells are all *relative to the player*. I don't know what to do here yet, though. CanOfWorms has a good idea.
 
 ## Remove
 
@@ -221,6 +225,6 @@ Bolt of Draining. Necro has plenty of other damage sources and "bolt but black" 
 
 Give serious consideration to making these range 1.
 
-## Corpse Rot
+### Corpse Rot
 
 CanOfWorms suggestion: Turn it into a 1 turn Ring of Miasma effect. It shouldn't grant immunity so the player has to commit to staying in place (or walking through miasma). Possibly add some noise on cast to make it attract monsters?
