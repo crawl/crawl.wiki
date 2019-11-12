@@ -161,11 +161,15 @@ Remove Sting, Venom Bolt, and Poison Arrow, the single target conjurations.
 
 ### Sting
 
-L1 Poison/Transmutations. Perform a range-3 reaching melee-like attack that does physical damage and always poisons on hit (even if no damage is done). Flavor as transforming the user's appendage into a stinger (briefly). Damage up to 1d8 (but physical, not poison anymore, thanks tmut) like old sting.
+L1 Poison/Transmutations. ~Perform a range-3 reaching melee-like attack that does physical damage and always poisons on hit (even if no damage is done). Flavor as transforming the user's appendage into a stinger (briefly). Damage up to 1d8 (but physical, not poison anymore, thanks tmut) like old sting.~
+
+A melee reaching attack "sounds good" but isn't a good idea. Instead, make
+Sting a range-3 Poison/Transmutation with Poison Arrow's beam flavour so that
+it does partly physical damage and always poisons.
 
 ### Eringya's Noxious Bog
 
-L5 or 6 Poison/Transmutations. Lasting status effect. As the user moves, the cells they depart are temporarily transformed into "noxious sludge". Sludge does 70% resistible pois+physical damage to monsters in it (like pArrow, but the exact number should be smaller) and functions like shallow water on move speed and accuracy. Also poisons monsters in it. Ignite poison removes bog cells and replaces them with flame clouds.
+L6 Poison/Transmutations. Lasting status effect. As the user moves, the cells they depart are temporarily transformed into "noxious sludge". Sludge does 70% resistible pois+physical damage to monsters in it (like pArrow, but the exact number should be smaller) and functions like shallow water on move speed and accuracy. Also poisons monsters in it. Ignite poison removes bog cells and replaces them with flame clouds.
 
 Should probably go in the Fen Folio and maybe one other book; but not Annihilations.
 
