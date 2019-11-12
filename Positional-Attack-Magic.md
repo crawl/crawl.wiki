@@ -227,8 +227,11 @@ Bolt of Draining. Necro has plenty of other damage sources and "bolt but black" 
 
 ### Agony and Dispel undead
 
-Give serious consideration to making these range 1.
+Make these range 1, like Vampiric Draining.
 
 ### Corpse Rot
 
 CanOfWorms suggestion: Turn it into a 1 turn Ring of Miasma effect. It shouldn't grant immunity so the player has to commit to staying in place (or walking through miasma). Possibly add some noise on cast to make it attract monsters?
+
+ebering addition: make it Necromancy/Air since a ring of clouds (even short
+lived and trapping) is pretty strong.
