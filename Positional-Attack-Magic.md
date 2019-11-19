@@ -75,7 +75,7 @@ This fits with the "directable and exploding" theme of fire, but replaces Bolt o
 
 ### Foxfire
 
-L1. Fire/Conjurations. Conjure two foxfires on empty cells adjacent to the players. Foxfires are pseudo-summons kind of like orbs of destruction. They have the following behavior: if a monster moves into them they dissipate, do their damage and the monster is able to move into that cell. On their move they try to path to their target (either closest or picked with a targeter). If they succeed (or find a different hostile along the path) they hit and do   half flame-tongue damage. If they fail (because the player or an ally or a wall is in the way) they dissipate harmlessly. Range of the foxfires increases with spellpower (according to the old FT formula or similar, maybe plus one more so they can go around the player).
+L1. Fire/Conjurations. Conjure two foxfires on empty cells adjacent to the players. Foxfires are pseudo-summons kind of like orbs of destruction. They have the following behavior: if a monster moves into them they dissipate, do their damage and the monster is able to move into that cell. On their move they try to path to their target (closest foe). If they succeed (or find a different hostile along the path) they hit and do   half flame-tongue damage. If they fail (because the player or an ally or a wall is in the way) they dissipate harmlessly. Range of the foxfires increases with spellpower (according to the old FT formula or similar, maybe plus one more so they can go around the player).
 
 In a corridor this is really bad. You'll get 0 or 1 hits per 2 turns casting (if you get 0 it's because you're at a corner and both are behind you). In a slightly more open space you can get both hits but you have to wait a turn before re-casting. In the wide open you can cast every turn and they'll always do well, giving you 2 hits per turn. 
 
@@ -101,7 +101,10 @@ Further revision now implemented: to remove the gap creation CF first places a c
 
 The "diffuse and subtle" school, most of Ice's spells are in a good place. The three that don't fit well with this overhaul are Throw Frost, Throw Icicle, and Bolt of Cold.
 
-The changes as listed currently leave the IE starting book a little thin. A L2 Ice/Hex variation on slow would fit thematically with the book as well as with Ice's theme.
+The changes as listed currently leave the IE starting book a little thin. A L2
+Ice/Hex variation on slow would fit thematically with the book as well as with
+Ice's theme. These changes also mean that IE probably shouldn't start with
+Conjurations skill (beargit).
 
 ## Remove
 
@@ -169,9 +172,11 @@ it does partly physical damage and always poisons.
 
 ### Eringya's Noxious Bog
 
-L6 Poison/Transmutations. Lasting status effect. As the user moves, the cells they depart are temporarily transformed into "noxious sludge". Sludge does 70% resistible pois+physical damage to monsters in it (like pArrow, but the exact number should be smaller) and functions like shallow water on move speed and accuracy. Also poisons monsters in it. Ignite poison removes bog cells and replaces them with flame clouds.
+L6 Poison/Transmutations. Lasting status effect. As the user moves, the cells they depart are temporarily transformed into "noxious sludge". Sludge does 70% resistible pois+physical damage to monsters in it (like pArrow, but the exact number should be smaller) and functions like shallow water on move speed and accuracy. Also poisons monsters in it. Ignite poison ~removes bog cells and replaces them with flame clouds~ places flame clouds above bog cells.
 
-Should probably go in the Fen Folio and maybe one other book; but not Annihilations.
+~Should probably go in the Fen Folio and maybe one other book; but not Annihilations.~
+
+In the Fen Folio and the book of Alchemy
 
 # Conjurations
 
@@ -209,7 +214,7 @@ Instead of fixing a direction, fix a target. The ray always fires for max range 
 
 ### Battlesphere and Servitor
 
-The reduction in single target spells nerfs these two spells. Battlesphere+Magic Dart the iconic duo remains, but the list of possible Servitor spells is cut down quite a bit. Battlesphere is probably ok in this future. Servitor is probably best changed to take the player's single highest level reasonable Servitor spell (altering ones spell list to improve the performance of a Servitor isn't really an interesting decision as the "best" servitor spells are quite clear).
+The reduction in single target spells nerfs these two spells. Battlesphere+Magic Dart the iconic duo remains, but the list of possible Servitor spells is cut down quite a bit. Battlesphere is probably ok in this future. Servitor is probably best changed to take the player's single highest level reasonable Servitor spell (altering ones spell list to improve the performance of a Servitor isn't really an interesting decision as the "best" servitor spells are quite clear). Servitor might fit better as Earth/Summoning since most of the available spells are now Earth themed...
 
 # Necromancy
 
@@ -228,6 +233,13 @@ Bolt of Draining. Necro has plenty of other damage sources and "bolt but black" 
 ### Agony and Dispel undead
 
 Make these range 1, like Vampiric Draining.
+
+### Borg's Vile Clutch
+
+Consider turning into a beam, with range between 3 and 5 (undecided).
+Penetrates to full range and skips allies like current BVC. The new shape
+reduces the number of clutchable squares to at most 5 (down from 9), and fits
+better with Earth's theme. Bonus synergy with Bolt of Magma.
 
 ### Corpse Rot
 
