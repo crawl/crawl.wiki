@@ -116,6 +116,8 @@ The three baddies, Throw Frost, Throw Icicle, and Bolt of Cold
 
 Cone targeted, distance falloff, kind of weird. Glaciate replaced Ice Storm to be more different from Firestorm but it's kind of in a weird place. Some ideas have been brainstormed but I don't have a concrete direction for this spell yet. One idea that I am partial to is a slow moving ring of translucent ice blocks that block LoF, start surrounding the player like Tomb, and advance outwards each 10aut the player doesn't move (can take other actions, including another glacier?!), and does glaciate-ish damage to monsters it hits (a monster that it hits won't give an ice wall cell so there will be holes, but if the monster dies it'll be replaced by an ice block as before).
 
+This change will, if it happens, wait until after the bulk of these changes are landed.
+
 ## New spells
 
 ### Hailstorm
