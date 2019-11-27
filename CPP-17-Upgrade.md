@@ -35,22 +35,26 @@ objdump -T /lib/x86_64-linux-gnu/libc.so.6 | sed -n 's/.*GLIBC_2/2/p' | cut -d' 
 
 ## Server update process
 
-1) The following commands (for Xenial) install and switch to `g++9`.
+1) Install and switch to `g++9`:
 
-```
-sudo add-apt-repository ppa:ubuntu-toolchain-r/test -y && 
-sudo apt-get update -y && 
-sudo apt-get install gcc-9 g++-9 -y && 
-sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-9 60 --slave /usr/bin/g++ g++ /usr/bin/g++-9 && 
-sudo update-alternatives --config gcc
-```
+   These commands are for Xenial. They install the newer version of `g++`
+   alongside the old (**TODO**: check this is actually the case), including
+   dependencies, the most important of which is `libstdc++6` (**TODO**: ditto).
+
+   **Note:** Due to the `-y`, these commands will not wait for human confirmation.
+
+   ```
+   sudo add-apt-repository ppa:ubuntu-toolchain-r/test -y && 
+   sudo apt-get update -y && 
+   sudo apt-get install gcc-9 g++-9 -y && 
+   sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-9 60 --slave /usr/bin/g++ g++ /usr/bin/g++-9 && 
+   sudo update-alternatives --config gcc
+   ```
 
 2) On a crawl server, games are run in a chroot, and the libraries inside the
    chroot must be updated in addition to the libraries in `/lib`.
 
-   **TODO:** add information on how libraries in `/lib` are updated.
-
-   **TODO:** add instructions on how libraries in chroot should be updated.
+   **TODO:** add instructions on how libraries in the chroot should be updated.
 
 ### Rollback
 
