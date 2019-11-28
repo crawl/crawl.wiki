@@ -14,10 +14,100 @@
   - [ ] lazy-life.ddo.jp
   - [ ] webzook
 
-- Makefile will need to be edited to select C++17 as the standard.
-- There's an in-tree definition of `make_unique` that will need to be removed.
+- Code changes (these are easy):
+   - Makefile will need to be edited to select C++17 as the standard.
+   - There's an in-tree definition of `make_unique` that will need to be removed.
 
-## Checking required glibc and libstdc++ versions
+
+## Server update process
+
+You may want to stop automated trunk builds while you do this.
+
+1) Install `g++9` in the chroot.
+
+   _This step can be skipped if your server does not have a chroot._
+
+   This is done first so that in case upgrading fails you are not left with a
+   chroot with an outdated `libstdc++6`, which would prevent new games from
+   starting.
+
+   These commands are for Ubuntu 12.04--18.04, tested on 16.04.
+   **TODO:** other server distros?
+
+   Run these commands as root.
+
+   **Note:** Due to the `-y`, these and subsequent commands will not wait for human
+   confirmation.
+
+   ```
+   chroot /home/crawl/DGL/
+   add-apt-repository ppa:ubuntu-toolchain-r/test -y && 
+   apt-get update -y && 
+   apt-get install gcc-9 g++-9 -y
+   ```
+   
+   Although the compiler is not used inside the chroot, this will pull in the
+   updated `libstdc++6` required.
+
+   **Note:** If you are unable to update due to held packages, it may be caused
+   by the chroot's default sources being limited. You may wish to synchronize
+   entries in the chroot's `/etc/apt/sources.list` with those in the corresponding
+   file outside the chroot.
+
+2) Install and switch to `g++9`:
+
+   With the chroot libraries updated, the compiler outside the chroot can now be
+   updated.
+
+   These commands are for Ubuntu 12.04--18.04, tested on 16.04.
+   They install `g++` 9
+   alongside the distribution-provided version (5 on Xenial), including
+   dependencies, the most important of which is `libstdc++6`.
+
+   ```
+   add-apt-repository ppa:ubuntu-toolchain-r/test -y && 
+   apt-get update -y && 
+   apt-get install gcc-9 g++-9 -y
+   ```
+
+   At this point, `/usr/bin/gcc` should be a symbolic link to `/usr/bin/gcc-5`. 
+   Likewise, `/usr/bin/g++` should be a symbolic link to `/usr/bin/g++-5`.  You
+   can update them both manually to point to `gcc-9` and `g++-9` respectively,
+   or you can use `update-alternatives`. The following commands tie the versions
+   of `gcc` and  `g++` together, so that both are updated in tandem.
+
+   ```
+   update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-5 50 \
+       --slave /usr/bin/g++ g++ /usr/bin/g++-5 \
+       --slave /usr/bin/x86_64-linux-gnu-gcc x86_64-linux-gnu-gcc /usr/bin/x86_64-linux-gnu-gcc-5 \
+       --slave /usr/bin/x86_64-linux-gnu-g++ x86_64-linux-gnu-g++ /usr/bin/x86_64-linux-gnu-g++-5 \
+       &&
+   update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-9 90 \
+       --slave /usr/bin/g++ g++ /usr/bin/g++-9 \
+       --slave /usr/bin/x86_64-linux-gnu-gcc x86_64-linux-gnu-gcc /usr/bin/x86_64-linux-gnu-gcc-9 \
+       --slave /usr/bin/x86_64-linux-gnu-g++ x86_64-linux-gnu-g++ /usr/bin/x86_64-linux-gnu-g++-9 \
+       &&
+   update-alternatives --config gcc
+   ```
+
+   Choose _gcc 9, manual mode_ at the prompt. To switch back, run
+   `update-alternatives --config gcc` again, and choose _gcc 5, manual mode_.
+
+   **WARNING:** apart from the links in the above command `g++`/`gcc` 5/9 may also
+   provide many more tools (e.g. `x86_64-linux-gnu-gcov`); since they are not
+   included in the set of `--slave` options, they **won't** be changed when you
+   run `update-alternatives --config gcc`; i.e. `x86_64-linux-gnu-gcov` will
+   always point to gcc 5's `gcov`. If your server uses any other compiler-provied
+   binaries, you probably want to add them to the above commands.
+
+
+## Checking crawl binary and standard library compatibility
+
+This shouldn't be necessary, but is included for completion.
+
+If `objdump` is not found, you may need to install the `binutils` package on xenial.
+
+### Checking required glibc and libstdc++ versions
 
 These commands show the required library versions for a given `crawl` binary.
 
@@ -26,43 +116,9 @@ objdump -T crawl | sed -n 's/.*GLIBC_2/2/p' | cut -d' ' -f1 | sort -uV | tail -1
 objdump -T crawl | sed -n 's/.*GLIBCXX_3/3/p' | cut -d' ' -f1 | sort -uV | tail -1
 ```
 
-## Viewing the provided glibc and libstdc++ versions
+### Viewing the provided glibc and libstdc++ versions
 
 ```
 objdump -T /usr/lib/x86_64-linux-gnu/libstdc++.so.6 | sed -n 's/.*GLIBCXX_3/3/p' | cut -d' ' -f1 | sort -uV | tail -1
 objdump -T /lib/x86_64-linux-gnu/libc.so.6 | sed -n 's/.*GLIBC_2/2/p' | cut -d' ' -f1 | sort -uV | tail -1
 ```
-
-## Server update process
-
-1) Install and switch to `g++9`:
-
-   These commands are for Xenial. They install the newer version of `g++`
-   alongside the old (**TODO**: check this is actually the case), including
-   dependencies, the most important of which is `libstdc++6` (**TODO**: ditto).
-
-   **Note:** Due to the `-y`, these commands will not wait for human confirmation.
-
-   ```
-   sudo add-apt-repository ppa:ubuntu-toolchain-r/test -y && 
-   sudo apt-get update -y && 
-   sudo apt-get install gcc-9 g++-9 -y && 
-   sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-9 60 --slave /usr/bin/g++ g++ /usr/bin/g++-9 && 
-   sudo update-alternatives --config gcc
-   ```
-
-2) On a crawl server, games are run in a chroot, and the libraries inside the
-   chroot must be updated in addition to the libraries in `/lib`.
-
-   **TODO:** add instructions on how libraries in the chroot should be updated.
-
-### Rollback
-
-Should be as simple as updating the gcc and g++ providers again with:
-
-```
-sudo update-alternatives --config gcc
-sudo update-alternatives --config g++
-```
-
-**TODO:** test this
