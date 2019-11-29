@@ -23,6 +23,8 @@
 
 You may want to stop automated trunk builds while you do this.
 
+Estimated time required: around 10 minutes.
+
 1) Install `g++9` in the chroot.
 
    _This step can be skipped if your server does not have a chroot._
