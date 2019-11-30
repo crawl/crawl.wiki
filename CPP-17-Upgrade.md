@@ -78,6 +78,12 @@ Estimated time required: around 10 minutes.
    or you can use `update-alternatives`. The following commands tie the versions
    of `gcc` and  `g++` together, so that both are updated in tandem.
 
+   **Note:** on a standard server setup, the Makefile will use
+   `x86_64-linux-gnu-gcc` and `x86_64-linux-gnu-g++` to compile, instead of
+   `gcc` and `g++`. You'll therefore need to update these symbolic links as
+   well, which the command below does. If your server uses a different set of
+   symbolic links (unlikely) you'll need to adjust this command accordingly.
+
    ```
    update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-5 50 \
        --slave /usr/bin/g++ g++ /usr/bin/g++-5 \
@@ -102,12 +108,11 @@ Estimated time required: around 10 minutes.
    always point to gcc 5's `gcov`. If your server uses any other compiler-provied
    binaries, you probably want to add them to the above commands.
 
-
 ## Checking crawl binary and standard library compatibility
 
 This shouldn't be necessary, but is included for completion.
 
-If `objdump` is not found, you may need to install the `binutils` package on xenial.
+If `objdump` is not found, you may need to install the `binutils` package.
 
 ### Checking required glibc and libstdc++ versions
 
