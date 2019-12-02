@@ -3,7 +3,6 @@
 Un- and partially- implemented ideas being looked at actively.
 
 - [[Unrand Review]]
-- [[Positional Attack Magic]]
 
 ## Done Pages ##
 
@@ -12,6 +11,7 @@ Ideas that have been implemented (in some form, not necessarily the last draft o
 - [[Wu Jian Council Changes]]
 - [[Throwing brands]]
 - [[Sif Muna Brainstorm]]
+- [[Positional Attack Magic]]
 
 ## Inactive Pages ##
 
