@@ -35,10 +35,14 @@ For unrands that need a rework of their central ideas due to being uninteresting
 - *skin of Zhor*: gains SInv and a one in seven chance per 10 auts to cast metabolic englaciation
 - (new) *demon trident Rift*: +8 range 3 distortion demon trident with smite targeting.
 
-### Completed in trunk
+### Completed in 0.24
 
 - *storm bow*:
   - (kitchen_ace): In [PR 995](../pull/995) it is suggested that the storm bow gain piercing and piercer be removed. This is to differentiate storm from any old electric longbow.
+
+### Completed in Trunk
+
+- *the Elemental Staff* Make it an enhancer to all elemental schools. Implemented by sdynet
 
 ### Under Consideration
 
@@ -57,8 +61,6 @@ For unrands that need a rework of their central ideas due to being uninteresting
   - (CanOfWorms): Have it grant Divine Vigour (i.e. extra HP/MP) using a Wyrmbane-like scaling mechanic. The variable would substitute for Invocations (or possible Invocations*1.5 for a greater effect if necessary.) Could force the player to commit to wearing it by having the bonus reset if the amulet is unequipped.
   - (Lasty): A more extreme version of the original idea is to have it scale HP by a fairly large percentage, and penalize other defensive stats (AC/EV/SH) by a proportional amount.
   - (CanOfWorms): A necromancy themed effect: Whenever the player's HP drops to a sufficiently low amount (<30 HP?), the amulet has a chance of casting Death's Door.
-- *the Elemental Staff*:
-  - (ebering): Make it an enhancer to all elemental schools.
 
 
 ### To Be Looked At
