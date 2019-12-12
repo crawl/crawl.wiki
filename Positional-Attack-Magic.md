@@ -97,6 +97,8 @@ Based on minmay's suggestion I've implemented having CF start on the caster's sq
 
 Further revision now implemented: to remove the gap creation CF first places a cloud of "smoldering embers", which bursts into flame 10 auts later if there's nothing in the cell.
 
+CanOfWorms: Possible simplified alternative: instead of generating an extra cloud, have the cloud be placed randomly in one of the eight surrounding squares; if the square contains a wall like obstacle the spell just fizzles (this should make it difficult to use effectively in cramped areas and prevent the player from escaping reliably.) To compensate, the spell could allow clouds to be placed directly on monsters since the target is random. If the effect is too weak for 3 MP, some additional knobs for balance are either reducing it to level 2, or have it generate up to 3 clouds depending on spellpower.
+
 # Ice
 
 The "diffuse and subtle" school, most of Ice's spells are in a good place. The three that don't fit well with this overhaul are Throw Frost, Throw Icicle, and Bolt of Cold.
