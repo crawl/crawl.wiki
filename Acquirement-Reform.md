@@ -2,9 +2,18 @@ Scrolls of acquirement are spoilery items. It benefits the player know internal 
 
 This page proposes to mostly remove acquirement spoilers by having the scroll present a set of fully generated items as choices instead of asking for a choice of item categories. There are various choices we need to make in implementing this approach, as outlined below. Balance will be an important consideration, since we're letting players easily avoid bad acquirement items (RIP scrolls of disappointment).
 
-## Design issues
+## Initial proposal
 
-I give a basic first proposal with specifics further below. These first sections boutline some alternate decisions we could make. 
+This is a basic first proposal, but see the sections below that outline some alternate choices we could make for the implementation.
+
+Reading an acquirement scroll opens a popup menu presenting 5 generated items:
+
+* It always generates food and gold acquirement item.
+* For the remaining three items, it chooses three categories without replacement from the six available.
+* Each randomly chosen category has an equal chance of being chosen.
+* The menu has a toggle between selection and inspection, to allow inspection of generated items.
+* Because of the toggle, it would be good to confirm any selection in selection mode.
+* The menu is uncancelable to prevent problems with unrand item generation.
 
 ### Choice options
 
@@ -25,7 +34,3 @@ Staff acquirement is a category that could potentially be folded into weapon acq
 ### Balancing the individual categories
 
 Some acquirement categories are especially good, for instance weapon if the player doesn't yet have a strong melee weapon. We have the option to tweak the rules for these categories to make them less desirable. I'm not proposing any such changes right now, but if we want to bring the value of the different categories closer together, it may be necessary to make changes to what they produce on-average.
-
-## Initial proposal
-
-Reading acquirement generates food and gold acquirement items and further chooses three categories without replacement from the remaining six, generating items for those three categories. Each category has the equal chance of being chosen and the acquirement logic for each category is unchanged. The UI presents the five items in an uncancellable popup menu, allowing the player to inspect the items via a toggle to allow examination instead of selection. Because of this toggle, the menu might need to confirm any final selection with a prompt to avoid accidental selection.
