@@ -25,12 +25,12 @@ It's possible to choose the item categories with replacement, meaning a specific
 
 Additionally we could consider having non-uniform weights for the categories, thus allowing something like weapon acquirement to be more frequent. This doesn't play as well with sampling with replacement, since it would increase the number of repeated categories relative to uniform weights, but would work fine for sampling without replacement.
 
-### Categories we could remove
+## Categories we could remove
 
 We could remove Evocations acquirement, since this includes a bunch of powerful consumables. Consumable acquirement is harder to balance relative to equipment acquirement, since gaining multiple items of a specific type of equipment is generally not useful but gaining multiple consumable items of a specific type is useful.
 
 Staff acquirement is a category that could potentially be folded into weapon acquirement. Offering a stave versus a ranged/melee would need to consider weapon skill training relative to spell school training.
 
-### Balancing the individual categories
+## Balancing the individual categories
 
 Some acquirement categories are especially good, for instance weapon if the player doesn't yet have a strong melee weapon. We have the option to tweak the rules for these categories to make them less desirable. I'm not proposing any such changes right now, but if we want to bring the value of the different categories closer together, it may be necessary to make changes to what they produce on-average.
