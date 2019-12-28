@@ -15,7 +15,7 @@ Reading an acquirement scroll opens a popup menu presenting 5 generated items:
 * Because of the toggle, it would be good to confirm any selection in selection mode.
 * The menu is uncancelable to prevent problems with unrand item generation.
 
-### Choice options
+## Choosing categories
 
 There are currently 8 acquirement categories: weapon, armour, jewellery, book, staff, evocable, food, and gold. Presenting 8 items is bad for UI and especially for balance. We'd like to avoid having to make the scroll rarer for balance reasons. Having the scroll randomly choose a limited set of categories for which to generate items is an approach that addresses both problems. 
 
@@ -25,7 +25,7 @@ It's possible to choose the item categories with replacement, meaning a specific
 
 Additionally we could consider having non-uniform weights for the categories, thus allowing something like weapon acquirement to be more frequent. This doesn't play as well with sampling with replacement, since it would increase the number of repeated categories relative to uniform weights, but would work fine for sampling without replacement.
 
-### Categories for removal
+### Categories we could remove
 
 We could remove Evocations acquirement, since this includes a bunch of powerful consumables. Consumable acquirement is harder to balance relative to equipment acquirement, since gaining multiple items of a specific type of equipment is generally not useful but gaining multiple consumable items of a specific type is useful.
 
