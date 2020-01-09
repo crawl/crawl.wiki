@@ -145,7 +145,7 @@ A L4 AOE might be too strong, but the annular attack pattern is probably constra
 
 Tentatively L3 Ice/Hexes and obviously in need of a proper name. Creates an LRD-like 1-tile blast of frost emanating from every wall in LOS (alternately in e.g. radius 5) that applies a flash freeze effect. This would deal partly resistible damage damage and apply a frozen debuff. This is the existing debuff that slows monster movement for a few turns yet also prevent further application of the effect. 
 
-The spell could be themed as using a barage of icy projectiles so that accuracy could apply, which could help balance a spell that affects so many squares. Alternately it could just use an explosion but keep the damage component low, or it could actually check MR to tie it more closely to Hexes.
+The spell could be themed as using a barrage of icy projectiles so that accuracy could apply, which could help balance a spell that affects so many squares. Alternately it could just use an explosion but keep the damage component low, or it could actually check MR to tie it more closely to Hexes.
 
 #### Alternate original idea
 
