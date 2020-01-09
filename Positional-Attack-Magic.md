@@ -138,7 +138,18 @@ L4 Ice/Conjurations. Throw Icicle like mixed damage, maybe less dice. AOE in an 
 .........
 ```
 
+
 A L4 AOE might be too strong, but the annular attack pattern is probably constraining enough to make it acceptable. ~I'm undecided on the impact of Veh (plus range or not?) and the interaction with allies (miss, hit but not hurt rC+ allies, hit all allies).~ Currently in-branch Veh does not increase the range, as that almost doubles the tiles hit; icy monsters are immune but everyone else gets hit, so this works well with ice allies but not other allies.
+
+### Icy Wall Blast Spell
+
+Tentatively L3 Ice/Hexes and obviously in need of a proper name. Creates an LRD-like 1-tile blast of frost emanating from every wall in LOS (alternately in e.g. radius 5) that applies a flash freeze effect. This would deal partly resistible damage damage and apply a frozen debuff. This is the existing debuff that slows monster movement for a few turns yet also prevent further application of the effect. 
+
+The spell could be themed as using a barage of icy projectiles so that accuracy could apply, which could help balance a spell that affects so many squares. Alternately it could just use an explosion but keep the damage component low, or it could actually check MR to tie it more closely to Hexes.
+
+#### Alternate original idea
+
+When I first thought of this spell, I had the notion that it would temporarily replace rocks walls with "frost-covered walls" that would work similarly to slimy walls in the Slime Pits. These would apply a aut-scaled effect based on the monster being adjacent to one of these walls. The walls would revert back to normal rock when the spell's duration expired, similar to Summon Forest, and it would probably only work on rock walls. This versions is more thematic, but also more complicated.
 
 # Earth
 
