@@ -63,16 +63,16 @@ For unrands that need a rework of their central ideas due to being uninteresting
   - (CanOfWorms): A necromancy themed effect: Whenever the player's HP drops to a sufficiently low amount (<30 HP?), the amulet has a chance of casting Death's Door.
 - *Bloodbane* and *Leech*:
   - (kate) Both are +8 demon blades - they could be merged to have Leech's always-effective vampiricism and Bloodbane's *Rage. Remove some or all of the Stlth-, rN+, AC-3 and EV-3?
-- boots of the Assassin
+- *boots of the Assassin*
   - (kate) The flavour for these doesn't really feel right on a pair of boots. It feels more like it would be appropriate for a hat (veil of the Assassin?), although there are a lot of headwear unrands and no other boots.
 
 ### To Be Looked At
 We don't have any specific ideas for these yet.
 
-- robe of Augmentation
-- glaive of the Guard
+- *robe of Augmentation*
+- *glaive of the Guard*
   - (kate) Decent but boring, could probably be removed? The glaive of Prune is another plain strong-but-boring unrand glaive, but it at least has much better flavour.
-- cloak of Starlight
+- *cloak of Starlight*
   - (kate) Also decent but boring, could probably be removed? There are already two other good cloak unrands in cloak of the Thief and ratskin cloak.
 
 ## Fixes and Rebalancing
