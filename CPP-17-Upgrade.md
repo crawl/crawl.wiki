@@ -11,8 +11,8 @@
   - [ ] CKO: debian 9 stretch, gcc 6.3.0
   - [ ] CUE: unknown distro, gcc 6.3.0
   - [ ] CBRO: apparently ubuntu 12.04 precise LTS, gcc 4.7.3
-  - [ ] lazy-life.ddo.jp: apparently ubuntu 16.04 xenial LTS, gcc 5.5.0
-  - [ ] webzook: apparently ubuntu 14.04 trusty LTS, gcc 5.4.1
+  - [ ] LLD: apparently ubuntu 16.04 xenial LTS, gcc 5.5.0
+  - [ ] CWZ: apparently ubuntu 14.04 trusty LTS, gcc 5.4.1
 
 - Code changes (these are easy):
    - Makefile will need to be edited to select C++17 as the standard.
