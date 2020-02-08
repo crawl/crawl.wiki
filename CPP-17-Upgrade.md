@@ -7,7 +7,7 @@
 
   - [X] CPO: using g++ 9.2, no chroot
   - [ ] CAO: debian 7 wheezy, gcc 4.7.2
-  - [ ] CDO: unknown distro, gcc 4.9.2
+  - [ ] CDO: debian 8 jessie, gcc 4.9.2
   - [ ] CKO: debian 9 stretch, gcc 6.3.0
   - [ ] CUE: unknown distro, gcc 6.3.0
   - [ ] CBRO: apparently ubuntu 12.04 precise LTS, gcc 4.7.3
