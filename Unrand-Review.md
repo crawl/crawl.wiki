@@ -43,6 +43,10 @@ For unrands that need a rework of their central ideas due to being uninteresting
 ### Completed in Trunk
 
 - *the Elemental Staff* Make it an enhancer to all elemental schools. Implemented by sdynet
+- *Bloodbane* and *Leech*:
+  - (kate) Both are +8 demon blades - they've now been merged to have Leech's always-effective vampiricism and Bloodbane's */+Rage.
+- *boots of the Assassin*:
+  - (kate) The flavour for these doesn't really feel right on a pair of boots. Turned them into a hat (hood of the Assassin), although this does mean there are now no unrand boots, and a lot of unrand hats.
 
 ### Under Consideration
 
@@ -61,10 +65,6 @@ For unrands that need a rework of their central ideas due to being uninteresting
   - (CanOfWorms): Have it grant Divine Vigour (i.e. extra HP/MP) using a Wyrmbane-like scaling mechanic. The variable would substitute for Invocations (or possible Invocations*1.5 for a greater effect if necessary.) Could force the player to commit to wearing it by having the bonus reset if the amulet is unequipped.
   - (Lasty): A more extreme version of the original idea is to have it scale HP by a fairly large percentage, and penalize other defensive stats (AC/EV/SH) by a proportional amount.
   - (CanOfWorms): A necromancy themed effect: Whenever the player's HP drops to a sufficiently low amount (<30 HP?), the amulet has a chance of casting Death's Door.
-- *Bloodbane* and *Leech*:
-  - (kate) Both are +8 demon blades - they could be merged to have Leech's always-effective vampiricism and Bloodbane's *Rage. Remove some or all of the Stlth-, rN+, AC-3 and EV-3?
-- *boots of the Assassin*
-  - (kate) The flavour for these doesn't really feel right on a pair of boots. It feels more like it would be appropriate for a hat (veil of the Assassin?), although there are a lot of headwear unrands and no other boots.
 
 ### To Be Looked At
 We don't have any specific ideas for these yet.
@@ -74,6 +74,8 @@ We don't have any specific ideas for these yet.
   - (kate) Decent but boring, could probably be removed? The glaive of Prune is another plain strong-but-boring unrand glaive, but it at least has much better flavour.
 - *cloak of Starlight*
   - (kate) Also decent but boring, could probably be removed? There are already two other good cloak unrands in cloak of the Thief and ratskin cloak.
+- *Maxwell's etheric cage*
+  - (kate) Feels like a very underwhelming effect, especially since MP regen is now just a standard amulet. Multiplying contamination received also isn't very relevant with the Haste spell removed - should probably be rethought entirely or removed.
 
 ## Fixes and Rebalancing
 These have a fine basic idea but may be too strong or have technical issues. 
