@@ -47,6 +47,8 @@ For unrands that need a rework of their central ideas due to being uninteresting
   - (kate) Both are +8 demon blades - they've now been merged to have Leech's always-effective vampiricism and Bloodbane's */+Rage.
 - *boots of the Assassin*:
   - (kate) The flavour for these doesn't really feel right on a pair of boots. Turned them into a hat (hood of the Assassin), although this does mean there are now no unrand boots, and a lot of unrand hats.
+- *Maxwell's etheric cage*
+  - (kate) Removed in trunk - feels like a very underwhelming effect, especially since MP regen is now just a standard amulet. Multiplying contamination received also isn't very relevant with the Haste spell removed.
 
 ### Under Consideration
 
@@ -74,8 +76,6 @@ We don't have any specific ideas for these yet.
   - (kate) Decent but boring, could probably be removed? The glaive of Prune is another plain strong-but-boring unrand glaive, but it at least has much better flavour.
 - *cloak of Starlight*
   - (kate) Also decent but boring, could probably be removed? There are already two other good cloak unrands in cloak of the Thief and ratskin cloak.
-- *Maxwell's etheric cage*
-  - (kate) Feels like a very underwhelming effect, especially since MP regen is now just a standard amulet. Multiplying contamination received also isn't very relevant with the Haste spell removed - should probably be rethought entirely or removed.
 
 ## Fixes and Rebalancing
 These have a fine basic idea but may be too strong or have technical issues. 
