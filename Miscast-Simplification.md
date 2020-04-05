@@ -58,7 +58,7 @@ Then a `MiscastEffect` is fired, passing the spell level and the value of `fail`
 
 #### Necromancy
 
-[[/images/micscasts/necro.png]]
+[[/images/miscasts/necro.png]]
 
 #### Translocations
 
