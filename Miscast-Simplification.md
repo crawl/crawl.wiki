@@ -40,3 +40,51 @@ Then a `MiscastEffect` is fired, passing the spell level and the value of `fail`
 
 ### Miscast Behavior by school
 
+#### Conjurations
+
+[[/images/miscasts/conjurations.png]]
+
+#### Hexes
+
+[[/images/miscasts/hexes.png]]
+
+#### Charms
+
+[[/images/miscasts/charms.png]]
+
+#### Summonings
+
+[[/images/miscasts/summoning.png]]
+
+#### Necromancy
+
+[[/images/micscasts/necro.png]]
+
+#### Translocations
+
+[[/images/miscasts/tloc.png]]
+
+#### Transmutations
+
+[[/images/miscasts/tmut.png]]
+
+#### Fire Magic
+
+[[/images/miscasts/fire.png]]
+
+#### Ice Magic
+
+[[/images/miscasts/ice.png]]
+
+#### Air Magic
+
+[[/images/miscasts/air.png]]
+
+#### Earth Magic
+
+[[/images/miscasts/earth.png]]
+
+#### Poison Magic
+
+[[/images/miscasts/poison.png]]
+
