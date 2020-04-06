@@ -128,7 +128,7 @@ flavored damage".
 | Summonings     | **TODO** |
 | Necromancy     | `damage` negative energy |
 | Translocations | dimension anchor for `damage` turns |
-| Transmutations | `damage` additional contam |
+| Transmutations | `damage` additional contam (alternate from worms: `damage` turns uncancellable bad polymorph, malmutate on monsters, fits plut sword) |
 | Fire           | `damage` fire |
 | Ice            | `damage` cold |
 | Air            | `damage` elec |
@@ -144,6 +144,14 @@ Some caveats to this framework:
    -Tele and will last quite a while, which makes it a significant tradeoff.
    Current tloc miscasts already have the problem that sometimes it is worth
    miscasting tloc spells and the list of cases is longer.
+
+Alternate suggestion for Hexes: noise+mark. There are cases when a player might want this (nice kill hole w/stairs eg). Miscasts should be a punishment so as not to encourage intentionally miscasting spells for their effect.
+
+Summoning suggestions:
+
+- durably summoned demons (tier and number a function of `damage`)
+- a "failed summoning" monster made out of some `ghost_demon` skullduggery to get good severity scaling
+- aboms (size and number a function of `damage`)
 
 ### Consequences for other uses of miscasts
 
