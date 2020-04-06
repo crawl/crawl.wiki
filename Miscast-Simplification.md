@@ -152,6 +152,7 @@ Summoning suggestions:
 - durably summoned demons (tier and number a function of `damage`)
 - a "failed summoning" monster made out of some `ghost_demon` skullduggery to get good severity scaling
 - aboms (size and number a function of `damage`)
+- recall or durable shadow creatures (number a function of `damage`)
 
 ### Consequences for other uses of miscasts
 
