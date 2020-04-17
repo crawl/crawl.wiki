@@ -21,7 +21,7 @@ combat with no downside other than the mp cost. These are:
 - Shroud of Golubria: This could become a wizardly amulet
 - Excruciating Wounds: If this prevented unwielding and had a downside other than
   noise (something like -Wiz or even -Cast)
-- Deflect Missiles: This could become a wizardly amulet
+- Deflect Missiles: Got removed in 0.25, sweet freedom
 - Ring of Flames (rC-- is not enough of a restriction, nor is the brief cloud
   surround after it expires): Remove, or preserve as a (randart?) amulet
 - Infusion (1 mp is a limit on usefulness, but once cast one starts swinging
@@ -91,7 +91,6 @@ and away the best cloak ego.
 Charms:
 
 - Shroud of Golubria
-- Deflect Missiles
 - Ring of Flames
 - Infusion
 - Battlesphere
@@ -135,9 +134,6 @@ again until the player returns to full MP.
 
 - Amulet of Golubria: Creates a shroud, power is adjusted to be at the current
   spellower; dismisses when the shroud collapses.
-- Amulet of Deflection: "DMsl": gives missile deflection scaling between RMsl
-  and DMsl with old DMsl spellpower. Dismisses when old DMsl would. Interaction
-  with RMsl scarf: replace while active.
 - Amulet of Battle: Spawns a battlesphere when danger is present. Dismisses if
   the battlesphere is killed or runs out of charges (not on battlesphere
   timeout). The staff of battle uses a similar effect, but without the MP
@@ -154,7 +150,6 @@ Some of the old amulet egos come back here, where they fit better.
 - Harm
 - Invis (Invis is strong enough on its own to compete against cloak ac)
 - Rage (more about shuffling +Rage, could also remove rage amulets)
-- Gourmand (ha, really just remove gourmand)
 - Acrobat(?) (If this moves off an amulet, maybe it works better as a cloak?
   Otherwise cloak egos are a bit thin).
 
