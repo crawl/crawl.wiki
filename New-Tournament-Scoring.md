@@ -72,7 +72,7 @@ categories, to make "overall competition" possible.
 Based on the above considerations, here is a draft set of categories with
 details about how to score them when it's not immediately obvious
 
-1. Streak length (Cheibriados' category)
+1. Streak length (distinctness rules apply, so Jiyva's category)
 1. Number of Nemelex Choice wins (unclear if the cap on wins that count should
    be kept)
 1. Number of Combo High Scores (a high score gives 1pt in this category;
@@ -109,9 +109,7 @@ cosmetic.
 
 ### Explorer (Ashenzari)
 
-Worth 0-51 points, 3 points per distinct rune of Zot discovered. Tier 1: 1
-rune, Tier 2: 5 runes, Tier 3: all 17. This banner would be a good place to
-soak up branch entry/ending points, with a reduction in rune points.
+Worth 0-103 points, 3 points per distinct rune of Zot discovered; 1 point each for branch entry and ends.  Tier 1: enter a rune branch, Tier 2: 5 runes, Tier 3: all 17.
 
 ### Heretic (Beogh)
 
@@ -120,7 +118,7 @@ one god, Tier 2: 9 gods, Tier 3: 21 gods.
 
 ### Slow & Steady (Cheibriados)
 
-Worth 0 points. Cosmetic banners per the old tournament.
+Worth 0-100 points. Chei favors patience, this gives a score of (win rate * 100).
 
 ### Politician (Dithmenos)
 
@@ -146,7 +144,7 @@ a faded altar god 10 points, win with a faded altar god 20 points.
 
 ### Gelatinous Body (Jiyva)
 
-Worth 0-20 points. Same as old tournament, with 5, 10, 20 for the tiers.
+Worth 0 points. Cosmetic tiers either per old Jiyva or old Cheibriados.
 
 ### Lord of Darkness (Kikubaaqudgha)
 
