@@ -18,7 +18,7 @@ pigeon holing at the high end.
 - A player's overall rank is determined by ordering players by something like:
   - `sum(category ranks)`
   - `weighted_harmonic_mean(category ranks)`.
-  - `median(category ranks).
+  - `median(category ranks)`.
   - etc.
 - Clans are ranked the same way, where a clan's category rank is a function of
   its members category ranks. The best choice here is to use the best rank of
@@ -42,7 +42,7 @@ crawl or having fun with crawl. Some possibilities are below:
 - Banner score (award points for all banners awarded)
 - Number of combos won
 - (Weighted) runes collected
-- # of combo high scores (possibly weighted by win status)
+- number of combo high scores (possibly weighted by win status)
 - per-spieces and per-background high scores
 - Low XL stuff (rune or win)
 - Zig floors completed (include megazigs!)
