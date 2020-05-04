@@ -46,6 +46,10 @@ rating of ∞ and will tie for last place in the overall standings.
 - **Fastest Real Time Win**: Makhleb wants to see bloodshed as quickly as
    possible and will rank players accordingly, ranking players according to
    their fastest win.
+- **Lowest XL Win**: Vehumet values rutheless efficiency, and will recognize
+  the players who win at the lowest XL. For the purposes of this category,
+  players who have not won and players who have won only at XL 27 are both
+  ranked ∞.
 - **First Win**: Makhleb will also rank those speed demons who are the first to
    win a game in the tournament. This category is ranked by the finish time of
    a player's first win in the tournament.
