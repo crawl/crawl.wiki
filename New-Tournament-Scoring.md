@@ -1,32 +1,326 @@
 The release tournament scoring has been unchanged for a very long time. The
-details of the scoring formula are long and expected reading for the audience
-of this revision. If you don't have the time the big problem is the points
+details of the scoring formula are long and [expected reading for the audience
+of this revision](https://crawl.develz.org/tournament/0.24/). If you don't have the time the big problem is the points
 system strongly favors very high playtime/day, as well as a particular
 playstyle (streak nemelex choice combos and then win a bunch of high-value
 parked characters before grinding out as many combos as you can).
 
 The wide variety of scoring possibilities in the tournament aims to create a
 "festival atmosphere" where players can get on the board in many ways, the
-proposed new system tries to recapture that atmosphere while avoiding the
+proposed new system tries to capture that atmosphere while avoiding the
 pigeon holing at the high end.
 
-# Overview
+# Draft New Scoring System
 
-- There are (number and type to be determined) scoring categories.
-- Ranks for each scoring category (1st through nth) are computed and the top
-  players in each category displayed on the tournament homepage.
-- A player's overall rank is determined by ordering players by something like:
-  - `sum(category ranks)`
-  - `weighted_harmonic_mean(category ranks)`.
-  - `median(category ranks)`.
-  - etc.
-- Clans are ranked the same way, where a clan's category rank is a function of
-  its members category ranks. The best choice here is to use the best rank of
-  the players in the clan, since clans are meant to encourage specialization
-  somewhat. An exception could be made for certain categories that make sense
-  to rate an entire clan on.
+## Overview
 
-# Possible Categories
+The **overall rating** of a player is determined by taking the [harmonic
+mean](https://en.wikipedia.org/wiki/Harmonic_mean) of the player's rank in each
+of several scoring categories. The **overall standings** are determined by the
+overall rating: smaller is better. Players are ranked in the following
+categories, sponsored by some of the DCSS Gods. For ratings clarity, last place
+in each category will be ranked ∞ with the definition 1/∞ = 0 used in the
+harmonic mean calculation. A player ranked ∞ in every category gets the overall
+rating of ∞ and will tie for last place in the overall standings.
+
+- **Streak Length**: Jiyva is ranking players by their *streak length*. Jiyva
+   favours the flexibility of a gelatinous body—the length of a streak is
+   defined as `min(number of distinct species used, number of distinct
+   backgrounds used)`.  Every game in a streak must be the first game you start
+   after winning the previous game in the streak. This will always be the case
+   if you play all your games on one server.
+- **Nemelex' Choice**: Nemelex Xobeh wants ot see players struggle against
+   randomness and will rate players who perservere with one of several combos
+   randomly chosen and announced throughout the tournament. The first 8 players
+   to win a given Nemelex' choice combo earn a point in this category and
+   Nemelex will rank players by their score in this category.
+- **Combo High Scores**: Dithmenos appreciates the subtlety of a politician,
+   and is ranking players by the combo high scores they can acquire and defend
+   from rivals. A combo high score gives 1 point in this category; a winning
+   high score 2 points; and a species or background high score 5 points.
+- **Best High Score**: Okawaru is all about winning, all the time, and will
+   rank players based on their best high score.
+- **Lowest Turncount Win**: The Wu Jian Council favours the unquestioned
+   excellence and efficient combat of the Sifu. The Council will rank players
+   based on their lowest turn count win.
+- **Fastest Real Time Win**: Makhleb wants to see bloodshed as quickly as
+   possible and will rank players accordingly, ranking players according to
+   their fastest win.
+- **First Win**: Makhleb will also rank those speed demons who are the first to
+   win a game in the tournament. This category is ranked by the finish time of
+   a player's first win in the tournament.
+- **First All Rune Win**: This category is ranked by the finish time of
+   a player's first all rune win in the tournament.
+- **Banner score**: The other DCSS gods are too busy with divine affairs to
+   rank an entire category, but will still reward players for certain
+   achievements. See the section "Banners" for how to score points in this
+   category. This category is ranked by a player's total banner score.
+
+## Clans
+
+The **overall clan rating** of a clan is the harmonic mean of the clan's rank
+in several categories, as well as the player ranks of its members. The
+**overall clan standings** are determined by the overall clan rating: smaller
+is better. Clans are ranked in the following categories, related to the
+individual categories.
+
+- **Clan Combo High Scores**: Clans receive points in this category for each
+   members' high scores.  (A combo high score gives 1 point in this category; a
+   winning high score 2 points; and a species or background high score 5
+   points.)
+- **Clan Nemelex' Choices**: Clans receive points in this category for each
+   members' Nemelex' choice points.
+- **Clan Banner Score**: For each banner, a clan is awarded the maximum of the
+   banner points earned by its members. This category is ranked by a claan's
+   total banner score.
+
+Additionally, the best member rank from each of the following categories is
+used to calculate the clan's overall rating.
+
+- **Best High Score**
+- **Low Turncount Win**
+- **Fastest Real Time Win**
+- **Streak Length**: A clan's streak length rank is the 
+
+## Banner score
+
+While not every god has time to undertake a full category ranking, no one
+wanted to neglect the tournament all together. Each god is offering a banner to
+recognize achievement in the things they value. The banners from gods that are
+ranking a category are cosmetic: the true reward is doing well in their
+category. The remaining banners award some number of points in the Banner score
+category, as well as having tiers of recognition. Unless specified, all banner
+criteria are scored over the course of the entire tournament.
+
+### Explorer (Ashenzari)
+
+Worth up to 103 points. 3 points per distinct rune of Zot discovered; 1 point
+each for branch entry and ends. 
+
+- Tier 1: enter a rune branch
+- Tier 2: collect 5 runes
+- Tier 3: collect all 17 runes
+
+### Heretic (Beogh)
+
+Worth up to 41 points. 2 point per god abandoned and mollified, the good gods
+and Ru do not count. 
+
+- Tier 1: Abandon and mollify one god
+- Tier 2: Abandon and mollify 3 gods
+- Tier 3: Abandon and mollify 9 gods
+
+### Slow & Steady (Cheibriados)
+
+Worth up to 100 points. Awards points equal to win percentage.
+
+### Politician (Dithmenos)
+
+Worth 0 points, Dithmenos is ranking the combo high scores category. Dithmenos
+will recognize players contesting this category with cosmetic banners:
+
+- Tier 1: Steal a combo high score that was previously of at least 1,000
+  points.
+- Tier 2: Steal a combo high score for a previously won combo.
+- Tier 3: Steal a species or background high score that was previously of at least 10,000,000 points.
+
+### Pious (Elyvilon)
+
+Worth up to 50 points. 2 points per god championed (\*\*\*\*\*\* piety). Two
+gods (Gozag and Xom) do not have the usual \*\*\*\*\*\* piety system; to get
+the points for these gods, you must never worship another god during the game 
+
+- Tier 1: Champion a god.
+- Tier 2: Champion 9 gods.
+- Tier 3: Champion 25 gods.
+
+### Nature's Ally (Fedhas)
+
+Worth up to 50 points. 5, 10, or 50 points based on tier.
+
+- Tier 1: Enter the Crypt.
+- Tier 2: Get the golden rune.
+- Tier 3: Enter Tomb for the first time after picking up the Orb of Zot, and
+  then get the golden rune
+
+### Avarice (Gozag)
+
+Worth up to 50 points. 5, 10, or 50 points based on tier.
+
+- Tier 1: Find 1000 gold in a single game.
+- Tier 2: Find the silver rune.
+- Tier 3: Find the iron rune before entering Pandemonium or any branch of the
+  dungeon containing any other rune. This means that
+  only Temple, Lair, Orc, Elf, Depths, Abyss, Hell, and Dis can be entered.
+
+
+
+### Inheritor (Hepliaklqana)
+
+Worth up to 20 points. 5, 10, or 20 points based on tier.
+
+- Tier 1: Enter the Lair of Beasts while worshipping a god from a faded altar,
+  having worshipped no other gods.
+- Tier 2: Find a rune while worshipping a god from a faded altar, having
+  worshipped no other gods.
+- Tier 3: Win a game while worshipping a god from a faded altar, having
+  worshipped no other gods.
+
+### Gelatinous Body (Jiyva)
+
+Worth 0 points, Jiyva is judging the streak category. Jiyva will recognize
+players contesting the category with the following cosmetic banners:
+
+- Tier 1: 2-streak
+- Tier 2: 4-streak
+- Tier 3: 6-streak
+
+### Lord of Darkness (Kikubaaqudgha)
+
+Worth up to 50 points. 5, 10, or 50 points based on tier. 
+
+- Tier 1: Reach the last level of the Orcish Mines without having entered the
+  Lair. 
+- Tier 2: Reach the last level of the Depths without having entered the Lair. 
+- Tier 3: Win a game without having entered the Lair, the Orcish Mines, or the
+  Vaults.
+
+### Spiteful (Lugonu)
+
+Worth up to 20 points. 0, 10, or 20 points based on tier.
+
+- Tier 1: Become the champion of Ru (the first step towards betraying Ru).
+- Tier 2: After becoming the champion of Ru, abandon Ru and become the champion
+  of a different god.
+- Tier 3: Win a game in which you become the champion of Ru and then abandon Ru
+  before entering any branches other than the Temple and the Lair.
+
+### Speed Demon (Makhleb)
+
+Worth 0 points, Makhleb is judging the real time category. Makhleb will
+recognize players contesting the category with the following cosmetic banners:
+
+- Tier 1: Reach D:15 in 27 minutes.
+- Tier 2: Find a rune in 81 minutes.
+- Tier 3: Win the game in 3 hours.
+
+
+### Nemelex' Choice
+
+Worth 0 points, Nemelex is juding their Choice category. Nemelex will recognize
+players contesting the category with the following cosmetic banners:
+
+- Tier 1: Reach experience level 9 with a Nemelex' choice combo. 
+- Tier 2: Get a rune with a Nemelex' choice combo. 
+- Tier 3: Win a given Nemelex' choice combo. (Awarded even if you're not in the
+  first 8.)
+
+### Conqueror (Okawaru)
+
+Worth 0 points, Okawaru is judging the high score category. Okawaru will
+recognize player contesting the category with the following cosmetic banners:
+
+- Tier 1: Achieve a personal high score of 1,000,000.
+- Tier 2: Achieve a personal high score of 9,000,000.
+- Tier 3: Achieve a personal high score of 27,000,000.
+
+### Prophet (Qazlal)
+
+Worth up to 20 points. 5, 10, or 20 points based on tier.
+
+- Tier 1: Enter the Lair of Beasts with an Invocations title.
+- Tier 2: Win the game with an Invocations title.
+- Tier 3: Over the course of the tournament, win with three different
+  Invocations titles.
+
+### Ascetic (Ru)
+
+Worth up to 50 points. 5, 10, 50 based on tier.
+
+- Tier 1: Reach the Ecumenical Temple without using any potions or scrolls.
+- Tier 2: Reach the last level of the Lair of Beasts without using any potions or scrolls.
+- Tier 3: Find your first rune of a game without using any potions or scrolls.
+  This rune cannot be the slimy or abyssal rune: Ru requires you to undergo
+  this sacrifice for longer.
+
+### Lorekeeper (Sif Muna)
+
+Worth up to 20 points. 5, 10, or 20 based on tier. Can't be done as an Ash
+worshipper or a Gnoll.
+
+- Tier 1: Reach the last level of the Lair as a non-formicid without raising any skill to 13.
+- Tier 2: Win without raising any skill to 20.
+- Tier 3: Win without raising any skill to 13.
+
+### Vow of Courage (TSO)
+
+Worth up to 50 points. 5, 10, or 50 points based on tier.
+
+- Tier 1: Kill Sigmund before entering the Depths.
+- Tier 2: Get four runes before entering the Depths.
+- Tier 3: Get six runes before entering the Depths.
+
+### Brute Force (Trog)
+
+Worth up to 20 points. 5, 10, or 20 points based on tier.
+
+- Tier 1: Reach the last level of the Lair as a non-demigod without worshipping a god. 
+- Tier 2: Find a rune as a non-demigod without worshipping a god. 
+- Tier 3: Win a game as a non-demigod without worshipping a god.
+
+### Graceful (Uskayaw)
+
+Worth up to 20 points. 5, 10, or 20 points based on tier.
+
+- Tier 1: Enter the Temple in under 3000 turns. 
+- Tier 2: Enter the third floor of the Elven Halls in under 9000 turns. 
+- Tier 3: Enter the final floor of Gehenna in under 27000 turns.
+
+### Ruthless Efficiency (Vehumet)
+
+Worth up to 50 points. 5, 10, or 50 points based on tier.
+
+- Tier 1: Reach the last level of the Lair as a non-formicid before reaching
+  experience level 12.
+- Tier 2: Find a rune before reaching experience level 14.
+- Tier 3: Win the game before reaching experience level 19.
+
+### Sifu (Wu Jian)
+
+Worth 0 points, Wu Jian is judging the low turncount competition. Cosmetic
+banners to be determined.
+
+### Descent into Madness (Xom)
+
+Worth possibly unlimited points. For a player's best multi-ziggurat dive, award
+`54 * log_2(1 + X / 27)` points where X is the number of ziggurat floors
+completed. This awards 54 points for the first ziggurat, with each ziggurat
+worth half as much as the previous. After the 6th ziggurat each ziggurat is
+worth less than one point.
+
+### Harvest (Yredelemnul)
+
+Worth up to 73 points. 1 point per unique killed.
+
+- Tier 1: Kill 33 distinct uniques over the course of the tournament. 
+- Tier 2: Kill 53 distinct uniques over the course of the tournament. 
+- Tier 3: Kill 73 distinct uniques over the course of the tournament.
+
+### Angel of Justice (Zin)
+
+Worth up to 20 points. 5, 10, or 20 points based on tier.
+
+- Tier 1: Enter either Pandemonium or any branch of Hell.
+- Tier 2: Kill at least one unique pan lord and at least one unique hell lord
+  over the course of the tournament.
+- Tier 3: Kill all four unique pan lords, all four unique hell lords, and the
+  Serpent of Hell (at least once) over the course of the tournament.
+
+# Earlier Brainstorm Notes
+
+*These notes are a part of the thought process that went into writing the above
+draft, nothing in this section is a part of the new rules. It's kept for
+context and as a source of further ideas.*
 
 The choice of categories should reflect the diversity of ways of being good at
 crawl or having fun with crawl. Some possibilities are below:
@@ -56,7 +350,7 @@ category to aim for.
 One good run categories: Realtime, turncount, and high score wins, Zig floors
 completed, low XL stuff.
 
-As many as possible categories: Streak length* (here because it takes more than
+As many as possible categories: Streak length\* (here because it takes more than
 one game), Nemelex Choice, Combos won or Combo highscores, Number of wins,
 Runes collected.
 
@@ -67,36 +361,6 @@ tie possibility. Minimizing (it's too much to eliminate) cross-category loading
 is also important. Finally it's probably a good idea to not have too many
 categories, to make "overall competition" possible.
 
-# A draft set of categories
-
-Based on the above considerations, here is a draft set of categories with
-details about how to score them when it's not immediately obvious
-
-1. Streak length (distinctness rules apply, so Jiyva's category)
-1. Number of Nemelex Choice wins (unclear if the cap on wins that count should
-   be kept)
-1. Number of Combo High Scores (a high score gives 1pt in this category;
-   winning high scores 2pts, species or background high score 5pts) (Dithmenos'
-   category)
-1. High score (Wu Jian's category)
-1. Low turncount (Okawaru's)
-1. Real time win (The next three collectively are Makhleb's)
-1. Time of a player's 1st win
-1. Time of a player's 1st 15 rune win
-1. Banner score
-
-This gives nine categories for individual scoring: three rewarding lots of
-play; two that once finished can't be repeated; three that can be contested
-with "one good run"; and one "X factor" (the banner score). A player's overall
-rank is the harmonic mean of their rank in each category.
-
-Clans are ranked on the clan combo high scores, clan Nemelex wins, and clan
-banner score (use the best player banner score for each banner), as well
-as an overall ranking that is the harmonic mean of the clan categories and the
-best player rank from high score, turncount, real time, and streaking.
-
-## Banner score
-
 Banners provide a way of rewarding a variety of achievements and progress that
 are not directly comparable and hard to score in a way that does not result in
 ties. The following are adapted from the old tournament banners and also
@@ -106,112 +370,3 @@ system.
 Some of the banners overlap with the categories above. In those cases the
 category is "sponsored/evaluated by" the god in question, and the banner is
 cosmetic. 
-
-### Explorer (Ashenzari)
-
-Worth 0-103 points, 3 points per distinct rune of Zot discovered; 1 point each for branch entry and ends.  Tier 1: enter a rune branch, Tier 2: 5 runes, Tier 3: all 17.
-
-### Heretic (Beogh)
-
-Worth 0-41 points. 2 point per applicable god abandoned and mollified. Tier 1:
-one god, Tier 2: 9 gods, Tier 3: 21 gods.
-
-### Slow & Steady (Cheibriados)
-
-Worth 0-100 points. Chei favors patience, this gives a score of (win rate * 100).
-
-### Politician (Dithmenos)
-
-Worth 0 points. Cosmetic banners per the old tournament.
-
-### Pious (Elyvilon)
-
-Worth 0-50 points. 2 points per god championed. Tiers similar to Heretic (with
-Tier 3 at 25). (No points for GOD_NO_GOD here, that's Trog's department.)
-
-### Nature's Ally (Fedhas)
-
-Worth 0-50 points. Same as old tournament, 5, 10, 50 points for the tiers.
-
-### Avarice (Gozag)
-
-Worth 0-50 points. Same as old tournament, 5, 10, 50 points for the tiers.
-
-### Inheritor (Hepliaklqana)
-
-Worth 0-20 points. Enter lair with a faded altar god 5 points, get a rune with
-a faded altar god 10 points, win with a faded altar god 20 points.
-
-### Gelatinous Body (Jiyva)
-
-Worth 0 points. Cosmetic tiers either per old Jiyva or old Cheibriados.
-
-### Lord of Darkness (Kikubaaqudgha)
-
-Worth 0-50 points. Same as old tournament, with 5, 10, 20 for the tiers.
-
-### Spiteful (Lugonu)
-
-Worth 0-20 points. Same as old tournament, with 5, 10, 20 for the tiers.
-
-### Speed Demon (Makhleb)
-
-Worth 0 points. Cosmetic banners per the old tournament.
-
-### Nemelex' Choice
-
-Worth 0 points. Cosmetic banners per the old tournament.
-
-### Conqueror (Okawaru)
-
-Worth 0 points. Cosmetic banners per the old tournament.
-
-### Prophet (Qazlal)
-
-Worth 0-20 points. Same as old tournament, with 5, 10, 20 for the tiers.
-
-### Ascetic (Ru)
-
-Worth 0-50 points. Same as old tournament, 5, 10, 50 points for the tiers.
-
-### Lorekeeper (Sif Muna)
-
-Worth 0-20 points. Same as old tournament, with 5, 10, 20 for the tiers.
-
-### Vow of Courage (TSO)
-
-Worth 0-50 points. Same as old tournament, 5, 10, 50 points for the tiers.
-
-### Brute Force (Trog)
-
-Worth 0-20 points. Same as old tournament, with 5, 10, 20 for the tiers.
-
-### Graceful (Uskayaw)
-
-Worth 0-20 points. Same as old tournament, with 5, 10, 20 for the tiers.
-
-### Ruthless Efficiency (Vehumet)
-
-Worth 0-50 points. Same as old tournament, 5, 10, 50 points for the tiers.
-
-### Unnamed "Grand Master" themed Wu Jian banner
-
-Worth 0 points. Cosmetic banners for personal highscore of 1 million, 9
-million, and 27 million.
-
-### Descent into Madness (Xom)
-
-Worth 0-? points. 1 pt per Zig floor completed on a single character, with a
-logarithmic step-down calibrated so that the first Zig is worth 27 points and
-the second half that. Cosmetic tiers for entering a zig, reaching the 10th
-floor, and finishing the first zig. (Could consider moving this to a category)
-
-### Harvest (Yredelemnul)
-
-Worth 0-73 points. 1 point per Unique killed. Cosmetic tiers per the old
-tournament.
-
-### Angel of Justice (Zin)
-
-Worth 0-20 points. Same as old tournament, with 5, 10, 20 for the tiers.
-
