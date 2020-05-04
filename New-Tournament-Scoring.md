@@ -52,9 +52,33 @@ rating of ∞ and will tie for last place in the overall standings.
 - **First All Rune Win**: This category is ranked by the finish time of
    a player's first all rune win in the tournament.
 - **Banner score**: The other DCSS gods are too busy with divine affairs to
-   rank an entire category, but will still reward players for certain
-   achievements. See the section "Banners" for how to score points in this
-   category. This category is ranked by a player's total banner score.
+  rank an entire category, but every DCSS god reward players for certain
+  achievements with tiered bannners. See the section "Banners" for how to score
+  points in this category. This category is ranked by a player's total banner
+  score.
+- **Exploration**: Ashenzari wants players to explore the dungeon and seek out
+  runes of Zot. In this category, players earn 3 points per distinct rune of
+  Zot discovered; 1 point each for branch entry and ends, and are ranked by
+  this score.
+- **Heretics**: Beogh admires heretics who incur the wrath of all other gods.
+  In this category, players earn a point for each god abandoned and mollified
+  over the course of the tournement, and ranked accordingly. The good gods, Ru,
+  and Beogh do not count.
+- **Win rate**: Cheibriados believes in being slow and steady, and will
+  recognize players who are careful enough to excel consistently. This category
+  ranks players by their win percentage.
+- **Piety**: Elyvilon thinks it's important to check out what all the gods have
+  to offer. Elyvilon will award 1 point per god championed (\*\*\*\*\*\* piety)
+  and an additional point for a win after chapioning that god and rank players
+  according to this score. Two gods (Gozag and Xom) do not have the usual
+  \*\*\*\*\*\* piety system; to get the points for these gods, you must never
+  worship another god during the game.
+- **Ziggurat Diving**: Xom is entertained by a player's descent into madness,
+  and will rank players by the number of Ziggurat floors they reach. Exiting a
+  Ziggurat from the lowest floor counts as "reaching a floor" for scoring in
+  this category.
+- **Unique Harvesting**: Yredelemnul demands that players kill as many uniques
+  and player ghosts as possible, and will rank players based on this.
 
 ## Clans
 
@@ -69,10 +93,18 @@ individual categories.
    winning high score 2 points; and a species or background high score 5
    points.)
 - **Clan Nemelex' Choices**: Clans receive points in this category for each
-   members' Nemelex' choice points.
-- **Clan Banner Score**: For each banner, a clan is awarded the maximum of the
-   banner points earned by its members. This category is ranked by a claan's
-   total banner score.
+   members' Nemelex' choice points, but only one point per combo.
+- **Clan Banner Score**: Clans are awarded banners and banner points based on
+  all of the members' games. (Cheibriados' banner is based on indvidual member
+  streaks.)
+- **Clan Exploration Score**: The sum of the members' exploration scores.
+- **Clan Heresy Score**: The clan is awarded points in the same way as an
+  individual heretic score using all of the members' games.
+- **Clan Win Rate**: Clans are ranked by the clan win percentage.
+- **Clan Piety Score**: The clan is awarded points in the same way as an
+  individual piety score using all of the members' games.
+- **Clan Unique Harvesting**: The unique and ghost kills are counted over all
+  of the members' games.
 
 Additionally, the best member rank from each of the following categories is
 used to calculate the clan's overall rating.
@@ -80,22 +112,18 @@ used to calculate the clan's overall rating.
 - **Best High Score**
 - **Low Turncount Win**
 - **Fastest Real Time Win**
-- **Streak Length**: A clan's streak length rank is the 
+- **Streak Length** 
+- **Ziggurat Diving**
 
 ## Banner score
 
 While not every god has time to undertake a full category ranking, no one
 wanted to neglect the tournament all together. Each god is offering a banner to
-recognize achievement in the things they value. The banners from gods that are
-ranking a category are cosmetic: the true reward is doing well in their
-category. The remaining banners award some number of points in the Banner score
-category, as well as having tiers of recognition. Unless specified, all banner
-criteria are scored over the course of the entire tournament.
+recognize achievement in the things they value. Each banner has a tier, and
+awards 5, 10, or 20 points according to the tier achieved. Unless specified,
+all banner criteria are scored over the course of the entire tournament.
 
 ### Explorer (Ashenzari)
-
-Worth up to 103 points. 3 points per distinct rune of Zot discovered; 1 point
-each for branch entry and ends. 
 
 - Tier 1: enter a rune branch
 - Tier 2: collect 5 runes
@@ -103,21 +131,18 @@ each for branch entry and ends.
 
 ### Heretic (Beogh)
 
-Worth up to 41 points. 2 point per god abandoned and mollified, the good gods
-and Ru do not count. 
-
 - Tier 1: Abandon and mollify one god
 - Tier 2: Abandon and mollify 3 gods
 - Tier 3: Abandon and mollify 9 gods
 
 ### Slow & Steady (Cheibriados)
 
-Worth up to 100 points. Awards points equal to win percentage.
+- Tier 1: Reach experience level 9 in two consecutive games. 
+- Tier 2: Achieve a two-win streak. 
+- Tier 3: Achieve a four-win streak with four distinct species and four
+  distinct backgrounds.
 
 ### Politician (Dithmenos)
-
-Worth 0 points, Dithmenos is ranking the combo high scores category. Dithmenos
-will recognize players contesting this category with cosmetic banners:
 
 - Tier 1: Steal a combo high score that was previously of at least 1,000
   points.
@@ -126,17 +151,11 @@ will recognize players contesting this category with cosmetic banners:
 
 ### Pious (Elyvilon)
 
-Worth up to 50 points. 2 points per god championed (\*\*\*\*\*\* piety). Two
-gods (Gozag and Xom) do not have the usual \*\*\*\*\*\* piety system; to get
-the points for these gods, you must never worship another god during the game 
-
 - Tier 1: Champion a god.
-- Tier 2: Champion 9 gods.
-- Tier 3: Champion 25 gods.
+- Tier 2: Champion 5 gods.
+- Tier 3: Champion 13 gods.
 
 ### Nature's Ally (Fedhas)
-
-Worth up to 50 points. 5, 10, or 50 points based on tier.
 
 - Tier 1: Enter the Crypt.
 - Tier 2: Get the golden rune.
@@ -144,8 +163,6 @@ Worth up to 50 points. 5, 10, or 50 points based on tier.
   then get the golden rune
 
 ### Avarice (Gozag)
-
-Worth up to 50 points. 5, 10, or 50 points based on tier.
 
 - Tier 1: Find 1000 gold in a single game.
 - Tier 2: Find the silver rune.
@@ -157,8 +174,6 @@ Worth up to 50 points. 5, 10, or 50 points based on tier.
 
 ### Inheritor (Hepliaklqana)
 
-Worth up to 20 points. 5, 10, or 20 points based on tier.
-
 - Tier 1: Enter the Lair of Beasts while worshipping a god from a faded altar,
   having worshipped no other gods.
 - Tier 2: Find a rune while worshipping a god from a faded altar, having
@@ -168,16 +183,15 @@ Worth up to 20 points. 5, 10, or 20 points based on tier.
 
 ### Gelatinous Body (Jiyva)
 
-Worth 0 points, Jiyva is judging the streak category. Jiyva will recognize
-players contesting the category with the following cosmetic banners:
+- Tier 1: Reach experience level 9 with at least 5 distinct species and at
+  least 5 distinct backgrounds.
+- Tier 2: Get a rune with at least 5 distinct species and at least 5 distinct
+  backgrounds.
+- Tier 3: Win with at least 5 distinct species and at least 5 distinct
+  backgrounds.
 
-- Tier 1: 2-streak
-- Tier 2: 4-streak
-- Tier 3: 6-streak
 
 ### Lord of Darkness (Kikubaaqudgha)
-
-Worth up to 50 points. 5, 10, or 50 points based on tier. 
 
 - Tier 1: Reach the last level of the Orcish Mines without having entered the
   Lair. 
@@ -187,8 +201,6 @@ Worth up to 50 points. 5, 10, or 50 points based on tier.
 
 ### Spiteful (Lugonu)
 
-Worth up to 20 points. 0, 10, or 20 points based on tier.
-
 - Tier 1: Become the champion of Ru (the first step towards betraying Ru).
 - Tier 2: After becoming the champion of Ru, abandon Ru and become the champion
   of a different god.
@@ -197,18 +209,12 @@ Worth up to 20 points. 0, 10, or 20 points based on tier.
 
 ### Speed Demon (Makhleb)
 
-Worth 0 points, Makhleb is judging the real time category. Makhleb will
-recognize players contesting the category with the following cosmetic banners:
-
 - Tier 1: Reach D:15 in 27 minutes.
 - Tier 2: Find a rune in 81 minutes.
 - Tier 3: Win the game in 3 hours.
 
 
 ### Nemelex' Choice
-
-Worth 0 points, Nemelex is juding their Choice category. Nemelex will recognize
-players contesting the category with the following cosmetic banners:
 
 - Tier 1: Reach experience level 9 with a Nemelex' choice combo. 
 - Tier 2: Get a rune with a Nemelex' choice combo. 
@@ -217,16 +223,11 @@ players contesting the category with the following cosmetic banners:
 
 ### Conqueror (Okawaru)
 
-Worth 0 points, Okawaru is judging the high score category. Okawaru will
-recognize player contesting the category with the following cosmetic banners:
-
 - Tier 1: Achieve a personal high score of 1,000,000.
 - Tier 2: Achieve a personal high score of 9,000,000.
 - Tier 3: Achieve a personal high score of 27,000,000.
 
 ### Prophet (Qazlal)
-
-Worth up to 20 points. 5, 10, or 20 points based on tier.
 
 - Tier 1: Enter the Lair of Beasts with an Invocations title.
 - Tier 2: Win the game with an Invocations title.
@@ -234,8 +235,6 @@ Worth up to 20 points. 5, 10, or 20 points based on tier.
   Invocations titles.
 
 ### Ascetic (Ru)
-
-Worth up to 50 points. 5, 10, 50 based on tier.
 
 - Tier 1: Reach the Ecumenical Temple without using any potions or scrolls.
 - Tier 2: Reach the last level of the Lair of Beasts without using any potions or scrolls.
@@ -245,8 +244,7 @@ Worth up to 50 points. 5, 10, 50 based on tier.
 
 ### Lorekeeper (Sif Muna)
 
-Worth up to 20 points. 5, 10, or 20 based on tier. Can't be done as an Ash
-worshipper or a Gnoll.
+Can't be done as an Ash worshipper or a Gnoll.
 
 - Tier 1: Reach the last level of the Lair as a non-formicid without raising any skill to 13.
 - Tier 2: Win without raising any skill to 20.
@@ -254,15 +252,11 @@ worshipper or a Gnoll.
 
 ### Vow of Courage (TSO)
 
-Worth up to 50 points. 5, 10, or 50 points based on tier.
-
-- Tier 1: Kill Sigmund before entering the Depths.
-- Tier 2: Get four runes before entering the Depths.
-- Tier 3: Get six runes before entering the Depths.
+- Tier 1: In a single game, kill Sigmund before entering the Depths.
+- Tier 2: In a single game, get four runes before entering the Depths.
+- Tier 3: In a single game, get six runes before entering the Depths.
 
 ### Brute Force (Trog)
-
-Worth up to 20 points. 5, 10, or 20 points based on tier.
 
 - Tier 1: Reach the last level of the Lair as a non-demigod without worshipping a god. 
 - Tier 2: Find a rune as a non-demigod without worshipping a god. 
@@ -270,15 +264,11 @@ Worth up to 20 points. 5, 10, or 20 points based on tier.
 
 ### Graceful (Uskayaw)
 
-Worth up to 20 points. 5, 10, or 20 points based on tier.
-
 - Tier 1: Enter the Temple in under 3000 turns. 
 - Tier 2: Enter the third floor of the Elven Halls in under 9000 turns. 
 - Tier 3: Enter the final floor of Gehenna in under 27000 turns.
 
 ### Ruthless Efficiency (Vehumet)
-
-Worth up to 50 points. 5, 10, or 50 points based on tier.
 
 - Tier 1: Reach the last level of the Lair as a non-formicid before reaching
   experience level 12.
@@ -287,28 +277,21 @@ Worth up to 50 points. 5, 10, or 50 points based on tier.
 
 ### Sifu (Wu Jian)
 
-Worth 0 points, Wu Jian is judging the low turncount competition. Cosmetic
-banners to be determined.
+Turncount banners (different from Usk's) to be determined.
 
 ### Descent into Madness (Xom)
 
-Worth possibly unlimited points. For a player's best multi-ziggurat dive, award
-`54 * log_2(1 + X / 27)` points where X is the number of ziggurat floors
-completed. This awards 54 points for the first ziggurat, with each ziggurat
-worth half as much as the previous. After the 6th ziggurat each ziggurat is
-worth less than one point.
+- Tier 1: Enter a Ziggurat.
+- Tier 2: Reach the 10th floor of a Ziggurat.
+- Tier 3: Exit a Ziggurat from its lowest floor.
 
 ### Harvest (Yredelemnul)
-
-Worth up to 73 points. 1 point per unique killed.
 
 - Tier 1: Kill 33 distinct uniques over the course of the tournament. 
 - Tier 2: Kill 53 distinct uniques over the course of the tournament. 
 - Tier 3: Kill 73 distinct uniques over the course of the tournament.
 
 ### Angel of Justice (Zin)
-
-Worth up to 20 points. 5, 10, or 20 points based on tier.
 
 - Tier 1: Enter either Pandemonium or any branch of Hell.
 - Tier 2: Kill at least one unique pan lord and at least one unique hell lord
