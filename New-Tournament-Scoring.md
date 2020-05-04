@@ -24,37 +24,37 @@ harmonic mean calculation. A player ranked ∞ in every category gets the overal
 rating of ∞ and will tie for last place in the overall standings.
 
 - **Streak Length**: Jiyva is ranking players by their *streak length*. Jiyva
-   favours the flexibility of a gelatinous body—the length of a streak is
-   defined as `min(number of distinct species used, number of distinct
-   backgrounds used)`.  Every game in a streak must be the first game you start
-   after winning the previous game in the streak. This will always be the case
-   if you play all your games on one server.
+  favours the flexibility of a gelatinous body—the length of a streak is
+  defined as `min(number of distinct species won consecutively, number of
+  distinct backgrounds won consecutively)`.  Every game in a streak must be the
+  first game you start after winning the previous game in the streak. This will
+  always be the case if you play all your games on one server.
 - **Nemelex' Choice**: Nemelex Xobeh wants ot see players struggle against
-   randomness and will rate players who perservere with one of several combos
-   randomly chosen and announced throughout the tournament. The first 8 players
-   to win a given Nemelex' choice combo earn a point in this category and
-   Nemelex will rank players by their score in this category.
+  randomness and will rate players who perservere with one of several combos
+  randomly chosen and announced throughout the tournament. The first 8 players
+  to win a given Nemelex' choice combo earn a point in this category and
+  Nemelex will rank players by their score in this category.
 - **Combo High Scores**: Dithmenos appreciates the subtlety of a politician,
-   and is ranking players by the combo high scores they can acquire and defend
-   from rivals. A combo high score gives 1 point in this category; a winning
-   high score 2 points; and a species or background high score 5 points.
+  and is ranking players by the combo high scores they can acquire and defend
+  from rivals. A combo high score gives 1 point in this category; a winning
+  high score 2 points; and a species or background high score 5 points.
 - **Best High Score**: Okawaru is all about winning, all the time, and will
-   rank players based on their best high score.
+  rank players based on their best high score.
 - **Lowest Turncount Win**: The Wu Jian Council favours the unquestioned
-   excellence and efficient combat of the Sifu. The Council will rank players
-   based on their lowest turn count win.
+  excellence and efficient combat of the Sifu. The Council will rank players
+  based on their lowest turn count win.
 - **Fastest Real Time Win**: Makhleb wants to see bloodshed as quickly as
-   possible and will rank players accordingly, ranking players according to
-   their fastest win.
+  possible and will rank players accordingly, ranking players according to
+  their fastest win.
 - **Lowest XL Win**: Vehumet values rutheless efficiency, and will recognize
   the players who win at the lowest XL. For the purposes of this category,
   players who have not won and players who have won only at XL 27 are both
   ranked ∞.
 - **First Win**: Makhleb will also rank those speed demons who are the first to
-   win a game in the tournament. This category is ranked by the finish time of
-   a player's first win in the tournament.
-- **First All Rune Win**: This category is ranked by the finish time of
-   a player's first all rune win in the tournament.
+  win a game in the tournament. This category is ranked by the finish time of a
+  player's first win in the tournament.
+- **First All Rune Win**: This category is ranked by the finish time of a
+  player's first all rune win in the tournament.
 - **Banner score**: The other DCSS gods are too busy with divine affairs to
   rank an entire category, but every DCSS god reward players for certain
   achievements with tiered bannners. See the section "Banners" for how to score
