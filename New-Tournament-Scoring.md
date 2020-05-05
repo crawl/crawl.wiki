@@ -25,10 +25,10 @@ rating of ∞ and will tie for last place in the overall standings.
 
 - **Streak Length**: Jiyva is ranking players by their *streak length*. Jiyva
   favours the flexibility of a gelatinous body—the length of a streak is
-  defined as `min(number of distinct species won consecutively, number of
-  distinct backgrounds won consecutively)`.  Every game in a streak must be the
-  first game you start after winning the previous game in the streak. This will
-  always be the case if you play all your games on one server.
+  defined as the number of distinct species or backgrounds won consecutively
+  (whichever is smaller).  Every game in a streak must be the first game you
+  start after winning the previous game in the streak. This will always be the
+  case if you play all your games on one server.
 - **Nemelex' Choice**: Nemelex Xobeh wants ot see players struggle against
   randomness and will rate players who perservere with one of several combos
   randomly chosen and announced throughout the tournament. The first 8 players
@@ -51,10 +51,13 @@ rating of ∞ and will tie for last place in the overall standings.
   players who have not won and players who have won only at XL 27 are both
   ranked ∞.
 - **First Win**: Makhleb will also rank those speed demons who are the first to
-  win a game in the tournament. This category is ranked by the finish time of a
-  player's first win in the tournament.
-- **First All Rune Win**: This category is ranked by the finish time of a
+  win a game in the tournament. This category is ranked by the finish datetime
+  of a player's first win in the tournament.
+- **First All Rune Win**: This category is ranked by the finish datetime of a
   player's first all rune win in the tournament.
+- **Win rate**: Cheibriados believes in being slow and steady, and will
+  recognize players who are careful enough to excel consistently. This category
+  ranks players by their win percentage.
 - **Banner score**: The other DCSS gods are too busy with divine affairs to
   rank an entire category, but every DCSS god reward players for certain
   achievements with tiered bannners. See the section "Banners" for how to score
@@ -62,35 +65,29 @@ rating of ∞ and will tie for last place in the overall standings.
   score.
 - **Exploration**: Ashenzari wants players to explore the dungeon and seek out
   runes of Zot. In this category, players earn 3 points per distinct rune of
-  Zot discovered; 1 point each for branch entry and ends, and are ranked by
-  this score.
-- **Heretics**: Beogh admires heretics who incur the wrath of all other gods.
-  In this category, players earn a point for each god abandoned and mollified
-  over the course of the tournement, and ranked accordingly. The good gods, Ru,
-  and Beogh do not count.
-- **Win rate**: Cheibriados believes in being slow and steady, and will
-  recognize players who are careful enough to excel consistently. This category
-  ranks players by their win percentage.
+  Zot collected; 1 point each for distinct branch entry and ends; and are
+  ranked by this score.
 - **Piety**: Elyvilon thinks it's important to check out what all the gods have
   to offer. Elyvilon will award 1 point per god championed (\*\*\*\*\*\* piety)
   and an additional point for a win after chapioning that god and rank players
   according to this score. Two gods (Gozag and Xom) do not have the usual
   \*\*\*\*\*\* piety system; to get the points for these gods, you must never
   worship another god during the game.
+- **Unique Harvesting**: Yredelemnul demands that players kill as many distinct
+  uniques and player ghosts as possible, and will rank players based on the
+  number of such kills.
 - **Ziggurat Diving**: Xom is entertained by a player's descent into madness,
-  and will rank players by the number of Ziggurat floors they reach. Exiting a
-  Ziggurat from the lowest floor counts as "reaching a floor" for scoring in
-  this category.
-- **Unique Harvesting**: Yredelemnul demands that players kill as many uniques
-  and player ghosts as possible, and will rank players based on this.
+  and will rank players by the number of Ziggurat floors they reach in a single
+  game. Exiting a Ziggurat from the lowest floor counts as "reaching a floor"
+  for scoring in this category: completing two Ziggurats counts as 56 floors.
 
 ## Clans
 
 The **overall clan rating** of a clan is the harmonic mean of the clan's rank
-in several categories, as well as the player ranks of its members. The
-**overall clan standings** are determined by the overall clan rating: smaller
-is better. Clans are ranked in the following categories, related to the
-individual categories.
+in several categories, as well as the player ranks of its members in some
+categories. The **overall clan standings** are determined by the overall clan
+rating: smaller is better. Clans are ranked in the following categories,
+related to the individual categories.
 
 - **Clan Combo High Scores**: Clans receive points in this category for each
    members' high scores.  (A combo high score gives 1 point in this category; a
@@ -102,8 +99,6 @@ individual categories.
   all of the members' games. (Cheibriados' banner is based on indvidual member
   streaks.)
 - **Clan Exploration Score**: The sum of the members' exploration scores.
-- **Clan Heresy Score**: The clan is awarded points in the same way as an
-  individual heretic score using all of the members' games.
 - **Clan Win Rate**: Clans are ranked by the clan win percentage.
 - **Clan Piety Score**: The clan is awarded points in the same way as an
   individual piety score using all of the members' games.
@@ -119,13 +114,17 @@ used to calculate the clan's overall rating.
 - **Streak Length** 
 - **Ziggurat Diving**
 
-## Banner score
+## Banners
 
 While not every god has time to undertake a full category ranking, no one
-wanted to neglect the tournament all together. Each god is offering a banner to
-recognize achievement in the things they value. Each banner has a tier, and
-awards 5, 10, or 20 points according to the tier achieved. Unless specified,
-all banner criteria are scored over the course of the entire tournament.
+wanted to neglect the tournament alltogether. Each god is offering a banner to
+recognize achievement they value. Each banner has a tier, and awards 5, 10, or
+20 points according to the tier achieved. Unless specified, all banner criteria
+are scored over the course of the entire tournament.
+
+Some banners are more challenging than others, but ultimately the relative
+ranking is what matters and players looking to distinguish themselves in this
+category will need to impress the entire pantheon.
 
 ### Explorer (Ashenzari)
 
@@ -142,9 +141,8 @@ all banner criteria are scored over the course of the entire tournament.
 ### Slow & Steady (Cheibriados)
 
 - Tier 1: Reach experience level 9 in two consecutive games. 
-- Tier 2: Achieve a two-win streak. 
-- Tier 3: Achieve a four-win streak with four distinct species and four
-  distinct backgrounds.
+- Tier 2: Collect a rune in two consecutive games.
+- Tier 3: Achieve a two-win streak. 
 
 ### Politician (Dithmenos)
 
@@ -180,7 +178,7 @@ all banner criteria are scored over the course of the entire tournament.
 
 - Tier 1: Enter the Lair of Beasts while worshipping a god from a faded altar,
   having worshipped no other gods.
-- Tier 2: Find a rune while worshipping a god from a faded altar, having
+- Tier 2: Collect a rune while worshipping a god from a faded altar, having
   worshipped no other gods.
 - Tier 3: Win a game while worshipping a god from a faded altar, having
   worshipped no other gods.
@@ -208,8 +206,8 @@ all banner criteria are scored over the course of the entire tournament.
 - Tier 1: Become the champion of Ru (the first step towards betraying Ru).
 - Tier 2: After becoming the champion of Ru, abandon Ru and become the champion
   of a different god.
-- Tier 3: Win a game in which you become the champion of Ru and then abandon Ru
-  before entering any branches other than the Temple and the Lair.
+- Tier 3: After becoming the champion of Ru and abandoning Ru, become the
+  champion of Ru again.
 
 ### Speed Demon (Makhleb)
 
@@ -233,10 +231,12 @@ all banner criteria are scored over the course of the entire tournament.
 
 ### Prophet (Qazlal)
 
-- Tier 1: Enter the Lair of Beasts with an Invocations title.
-- Tier 2: Win the game with an Invocations title.
+Gnolls are ineligible.
+
+- Tier 1: Enter the Lair of Beasts with Invocations as your highest skill.
+- Tier 2: Win the game with Invocations as your highest skill.
 - Tier 3: Over the course of the tournament, win with three different
-  Invocations titles.
+  different gods and Invocations as your highest skill.
 
 ### Ascetic (Ru)
 
@@ -291,8 +291,8 @@ Turncount banners (different from Usk's) to be determined.
 
 ### Harvest (Yredelemnul)
 
-- Tier 1: Kill 33 distinct uniques over the course of the tournament. 
-- Tier 2: Kill 53 distinct uniques over the course of the tournament. 
+- Tier 1: Kill 27 distinct uniques over the course of the tournament. 
+- Tier 2: Kill 54 distinct uniques over the course of the tournament. 
 - Tier 3: Kill 73 distinct uniques over the course of the tournament.
 
 ### Angel of Justice (Zin)
