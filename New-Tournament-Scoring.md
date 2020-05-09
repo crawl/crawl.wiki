@@ -23,6 +23,22 @@ in each category will be ranked ∞ with the definition 1/∞ = 0 used in the
 harmonic mean calculation. A player ranked ∞ in every category gets the overall
 rating of ∞ and will tie for last place in the overall standings.
 
+Collectively the categories measure winning, while playing diverse combos and
+high quality games, while experiencing the breadth of crawl. They are
+organized into sub-headings based on this (the sub-headings do not affect
+score).
+
+### Winning...
+
+- **Winning**: The Shining One values perserverence and courage in the face of
+  adversity. In this category, TSO will rank players 1 if they win two distinct
+  character combos, 2 for winning their first combo, and ∞ otherwise.
+- **Win rate**: Cheibriados believes in being slow and steady, and will
+  recognize players who are careful enough to excel consistently. This category
+  ranks players by their win percentage.
+
+### ...With Diverse Combos...
+
 - **Streak Length**: Jiyva is ranking players by their *streak length*. Jiyva
   favours the flexibility of a gelatinous body—the length of a streak is
   defined as the number of distinct species or backgrounds won consecutively
@@ -38,6 +54,9 @@ rating of ∞ and will tie for last place in the overall standings.
   and is ranking players by the combo high scores they can acquire and defend
   from rivals. A combo high score gives 1 point in this category; a winning
   high score 2 points; and a species or background high score 5 points.
+
+### ...and High Quality Games...
+
 - **Best High Score**: Okawaru is all about winning, all the time, and will
   rank players based on their best high score.
 - **Lowest Turncount Win**: The Wu Jian Council favours the unquestioned
@@ -57,12 +76,9 @@ rating of ∞ and will tie for last place in the overall standings.
   finish datetime of a player's first win in the tournament.
 - **Tournament All Rune Win Order**: This category is ranked by the finish
   datetime of a player's first all rune win in the tournament.
-- **Winning**: The Shining One values perserverence and courage in the face of
-  adversity. In this category, TSO will rank players 1 if they win two distinct
-  character combos, 2 for winning their first combo, and ∞ otherwise.
-- **Win rate**: Cheibriados believes in being slow and steady, and will
-  recognize players who are careful enough to excel consistently. This category
-  ranks players by their win percentage.
+
+### ...While Experiencing the Breadth of Crawl
+
 - **Exploration**: Ashenzari wants players to explore the dungeon and seek out
   runes of Zot. In this category, players earn 3 points per distinct rune of
   Zot collected; 1 point each for distinct branch entry and ends; and are
@@ -94,31 +110,46 @@ categories. The **overall clan standings** are determined by the overall clan
 rating: smaller is better. Clans are ranked in the following categories,
 related to the individual categories.
 
+Collectively the clan scores emphasize the same things as the individual
+rating, but are computed to encourage collaboration, coordination, and
+specialization among clan members.
+
+### Winning...
+
+- **Clan Wins**: Clans are ranked by the number of distinct combo wins
+  (capped at two per player).
+
+### ...With Diverse Combos...
+
+- **Clan Nemelex' Choices**: Clans receive points in this category for each
+   members' Nemelex' choice points, but only one point per combo.
 - **Clan Combo High Scores**: Clans receive points in this category for each
    members' high scores.  (A combo high score gives 1 point in this category; a
    winning high score 2 points; and a species or background high score 5
    points.)
-- **Clan Nemelex' Choices**: Clans receive points in this category for each
-   members' Nemelex' choice points, but only one point per combo.
-- **Clan Exploration Score**: The average of the members' exploration scores.
-- **Clan Wins**: Clans are ranked by the number of distinct combo wins
-  (capped at two per player).
-- **Clan Piety Score**: The clan is awarded points in the same way as an
-  individual piety score using all of the members' games.
-- **Clan Unique Harvesting**: The distinct unique and ghost kills are counted
-  over all of the members' games.
-- **Clan Banner Score**: Clans are awarded banners and banner points based on
-  all of the members' games. (Cheibriados' banner is based on indvidual member
-  streaks.)
+- **Streak Length**: Clans are rated in this category based on the streak of
+  their best player.
 
-Additionally, the best member rank from each of the following categories is
-used to calculate the clan's overall rating.
+### ...and High Quality Games...
+
+Clans are rated in this category based on their best player.
 
 - **Best High Score**
 - **Low Turncount Win**
 - **Fastest Real Time Win**
-- **Streak Length** 
-- **Ziggurat Diving**
+
+### ...While Experiencing the Breadth of Crawl
+
+- **Clan Exploration Score**: The average of the members' exploration scores.
+- **Clan Piety Score**: The clan is awarded points in the same way as an
+  individual piety score using all of the members' games.
+- **Clan Unique Harvesting**: The distinct unique and ghost kills are counted
+  over all of the members' games.
+- **Ziggurat Diving**: Clans are rated in this category based on the Ziggurat
+  Dive of their best player.
+- **Clan Banner Score**: Clans are awarded banners and banner points based on
+  all of the members' games. (Cheibriados' banner is based on indvidual members
+  best.)
 
 ## Banners
 
