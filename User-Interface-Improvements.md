@@ -95,6 +95,3 @@ Progress has been made on this front, with hex chance displaying, needle chance,
 ## Allow `^x` from the targeter
 
 The `^x` display allows setting a target, but once in a spell-targeting interface it's information is not available. From the targeter `^x` should display only monsters, and only those in range. There might be some difficulty for explosion-type spells (fireball, iceblast, e.g.) when it comes to setting the range but that's ok.
-## Include player relative coordinates in `^x`
-
-This is an important accessibility improvement for blind users. This is uncontroversial, should be easy to do, and is high priority.
