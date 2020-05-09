@@ -47,22 +47,22 @@ rating of ∞ and will tie for last place in the overall standings.
   possible and will rank players accordingly, ranking players according to
   their fastest win.
 - **Lowest XL Win**: Vehumet values rutheless efficiency, and will recognize
-  the players who win at the lowest XL. For the purposes of this category,
+  the players who win at the lowest XL. Waiting around for an ancestor to
+  return from memory is inefficient, so games where Hepliaklqana is worshipped
+  do not count in this category. For the purposes of this category,
   players who have not won and players who have won only at XL 27 are both
   ranked ∞.
-- **First Win**: Makhleb will also rank those speed demons who are the first to
-  win a game in the tournament. This category is ranked by the finish datetime
-  of a player's first win in the tournament.
-- **First All Rune Win**: This category is ranked by the finish datetime of a
-  player's first all rune win in the tournament.
+- **Tournament Win Order**: Makhleb will also rank those speed demons who are
+  the fastest to win a game in the tournament. This category is ranked by the
+  finish datetime of a player's first win in the tournament.
+- **Tournament All Rune Win Order**: This category is ranked by the finish
+  datetime of a player's first all rune win in the tournament.
+- **Winning**: The Shining One values perserverence and courage in the face of
+  adversity. In this category, TSO will rank players 1 if they win two distinct
+  character combos, 2 for winning their first combo, and ∞ otherwise.
 - **Win rate**: Cheibriados believes in being slow and steady, and will
   recognize players who are careful enough to excel consistently. This category
   ranks players by their win percentage.
-- **Banner score**: The other DCSS gods are too busy with divine affairs to
-  rank an entire category, but every DCSS god reward players for certain
-  achievements with tiered bannners. See the section "Banners" for how to score
-  points in this category. This category is ranked by a player's total banner
-  score.
 - **Exploration**: Ashenzari wants players to explore the dungeon and seek out
   runes of Zot. In this category, players earn 3 points per distinct rune of
   Zot collected; 1 point each for distinct branch entry and ends; and are
@@ -80,6 +80,11 @@ rating of ∞ and will tie for last place in the overall standings.
   and will rank players by the number of Ziggurat floors they reach in a single
   game. Exiting a Ziggurat from the lowest floor counts as "reaching a floor"
   for scoring in this category: completing two Ziggurats counts as 56 floors.
+- **Banner score**: The other DCSS gods are too busy with divine affairs to
+  rank an entire category, but every DCSS god reward players for certain
+  achievements with tiered bannners. See the section "Banners" for how to score
+  points in this category. This category is ranked by a player's total banner
+  score.
 
 ## Clans
 
@@ -95,15 +100,16 @@ related to the individual categories.
    points.)
 - **Clan Nemelex' Choices**: Clans receive points in this category for each
    members' Nemelex' choice points, but only one point per combo.
+- **Clan Exploration Score**: The average of the members' exploration scores.
+- **Clan Wins**: Clans are ranked by the number of distinct combo wins
+  (capped at two per player).
+- **Clan Piety Score**: The clan is awarded points in the same way as an
+  individual piety score using all of the members' games.
+- **Clan Unique Harvesting**: The distinct unique and ghost kills are counted
+  over all of the members' games.
 - **Clan Banner Score**: Clans are awarded banners and banner points based on
   all of the members' games. (Cheibriados' banner is based on indvidual member
   streaks.)
-- **Clan Exploration Score**: The sum of the members' exploration scores.
-- **Clan Win Rate**: Clans are ranked by the clan win percentage.
-- **Clan Piety Score**: The clan is awarded points in the same way as an
-  individual piety score using all of the members' games.
-- **Clan Unique Harvesting**: The unique and ghost kills are counted over all
-  of the members' games.
 
 Additionally, the best member rank from each of the following categories is
 used to calculate the clan's overall rating.
@@ -129,7 +135,7 @@ category will need to impress the entire pantheon.
 ### Explorer (Ashenzari)
 
 - Tier 1: enter a rune branch
-- Tier 2: collect 5 runes
+- Tier 2: collect 5 distinct runes 
 - Tier 3: collect all 17 runes
 
 ### Heretic (Beogh)
@@ -149,7 +155,8 @@ category will need to impress the entire pantheon.
 - Tier 1: Steal a combo high score that was previously of at least 1,000
   points.
 - Tier 2: Steal a combo high score for a previously won combo.
-- Tier 3: Steal a species or background high score that was previously of at least 10,000,000 points.
+- Tier 3: Steal a species or background high score that was previously of at
+  least 10,000,000 points.
 
 ### Pious (Elyvilon)
 
@@ -242,7 +249,7 @@ Gnolls are ineligible.
 
 - Tier 1: Reach the Ecumenical Temple without using any potions or scrolls.
 - Tier 2: Reach the last level of the Lair of Beasts without using any potions or scrolls.
-- Tier 3: Find your first rune of a game without using any potions or scrolls.
+- Tier 3: Collect a rune without using any potions or scrolls.
   This rune cannot be the slimy or abyssal rune: Ru requires you to undergo
   this sacrifice for longer.
 
@@ -274,10 +281,15 @@ Can't be done as an Ash worshipper or a Gnoll.
 
 ### Ruthless Efficiency (Vehumet)
 
+Waiting around for an ancestor to return from memory is inefficient, so games
+where Hepliaklqana is worshipped do not count for this banner. 
+
 - Tier 1: Reach the last level of the Lair as a non-formicid before reaching
-  experience level 12.
-- Tier 2: Find a rune before reaching experience level 14.
-- Tier 3: Win the game before reaching experience level 19.
+  experience level 12, without worshipping Hepliaklqana.
+- Tier 2: Find a rune before reaching experience level 14, without worshipping
+  Hepliaklqana.
+- Tier 3: Win the game before reaching experience level 19, without worshipping
+  Hepliaklqana.
 
 ### Sifu (Wu Jian)
 
