@@ -27,6 +27,8 @@ combat with no downside other than the mp cost. These are:
 - Infusion (1 mp is a limit on usefulness, but once cast one starts swinging
   and stops casting): Remove, rip to a real one
 - Battlesphere: Could work as an amulet, see below
+- Spectral Weapon: The melee version of Battlesphere
+- Not a Charm But: Darkness
 
 ### The "good" charms
 
@@ -76,12 +78,13 @@ Cloaks:
 
 ## Revision direction
 
-There are too many amulets, and not enough scarves. Some of the amulets (Harm
-is the big sore spot here) have awkward swap preventions that in practice don't
-disincentivize tactical swapping. Others are just old ID screws.
+There are too many amulets, and not enough interesting scarves. Some of the
+amulets (Harm is the big sore spot here) have awkward swap preventions that in
+practice don't disincentivize tactical swapping. Others are just old ID screws.
 
 The desire to preserve some of the "bad" charms as items provides a wealth of
-new possible amulet egos. These two issues can be addressed simultaneously.
+new possible amulet item slot items. These two issues can be addressed
+simultaneously.
 
 Additionally, a few other rough edges can be smoothed out: invisibility is far
 and away the best cloak ego.
@@ -94,6 +97,7 @@ Charms:
 - Ring of Flames
 - Infusion
 - Battlesphere
+- Darkness
 
 Amulets:
 
@@ -103,9 +107,6 @@ Amulets:
   make this a no-brainer swap in the proposed revision)
 - Harm (\*Drain is not sufficient disincentive for tactical swapping; Harm as
   an ego is more interesting on slots with delay)
-- Acrobat(?) (Could go either way, good swap penalty, but compared to faith,
-  regen, spirit, or mp regen it's hard to compete)
-- Rage (Making amulets a "mostly wizardly" slot. Could come back as a scarf.)
 
 Scarves:
 
@@ -122,26 +123,34 @@ Cloaks:
 Excruciating wounds: add -Wiz (or -Cast) and prevent weapon swapping for the
   duration.
 
-### New amulet egos
+### New item type: charms (use the amulet slot)
 
-All of the following amulets are intended as wizardly items, hated by Trog,
+To distinguish wizardly items and keep them in particular item categories,
+introduce a new item type: the charm, that gets equipped in the amulet slot.
+
+Charms are wizardly items, hated by Trog,
 and their effects scale with skill (for now just through the old spellpower
 formulas).
 
 In common they all become active when the player is at full MP; when the effect
-is dismissed, they drain MP (equal to the old spell level) and do not activate
+is dispelled, they drain MP (equal to the old spell level) and do not activate
 again until the player returns to full MP.
 
-- Amulet of Golubria: Creates a shroud, power is adjusted to be at the current
-  spellower; dismisses when the shroud collapses.
-- Amulet of Battle: Spawns a battlesphere when danger is present. Dismisses if
-  the battlesphere is killed or runs out of charges (not on battlesphere
-  timeout). The staff of battle uses a similar effect, but without the MP
-  dismissal and taking a different slot remains a good unrand.
-- *Vague sketch, maybe a bad idea* Amulet of Flames: RoF's effect (rF++, rC--,
-  clouds, fire enhancer), effects of spellpower and dismissal conditions tbd.
-- *sketch* Amulet of Thorns: gives spines (scaling w/ Charms) that
-  dismiss on sufficiently hard melee hit
+- Charm of Golubria: Creates a shroud whose deflection strength scales on
+  spellpower, power is adjusted to be at the current
+  spellower; dispelled when the shroud collapses.
+- Charm of Iskenderun: Spawns a battlesphere when danger is present. Dispells
+  if the battlesphere is killed or runs out of charges (not on battlesphere
+  timeout). The staff of battle uses a similar effect, but without the MP on
+  dispell and taking a different slot remains a good unrand.
+- Charm of Battle: Spawns a spectral weapon when danger is present. Dispells
+  if the spectral weapon is killed. SW scaled as in old spectral.
+- *Vague sketch, maybe a bad idea* Charm of Flames: RoF's effect (rF++, rC--?,
+  clouds, fire enhancer), has a chance of counting as an enhancer for fire
+  spells (above the enhancer cap) dispelled on casting a
+  non-fire spell.
+- *sketch* Charm of Thorns: gives spines (scaling w/ Charms) that
+  dismiss on sufficiently hard melee hit.
 
 ### New scarf egos
 
@@ -149,22 +158,17 @@ Some of the old amulet egos come back here, where they fit better.
 
 - Harm
 - Invis (Invis is strong enough on its own to compete against cloak ac)
-- Rage (more about shuffling +Rage, could also remove rage amulets)
-- Acrobat(?) (If this moves off an amulet, maybe it works better as a cloak?
-  Otherwise cloak egos are a bit thin).
+- Darkness (steps on robe of the night a bit except for that stacking
+  opportunity)
 
 ### New Cloak egos
 
 Cloak egos end up relatively thin in this shuffle. Maybe that's ok, as the
 cloak slot has become a trade between ac (and a bit of resist) and a fancy
-effect. If not, some ideas:
-
-- Acrobat (here instead of a scarf)
-- Add a few more single resist egos: rC+, rCorr?
+effect. If not, rCorr and stealth are flavorful ideas that aren't too strong
+with the AC.
 
 ### Resultant spell and ego list
-
-Wizardly items indicated in italics.
 
 Amulets:
 
@@ -172,8 +176,11 @@ Amulets:
 - Regen
 - MP Regen
 - Spirit
+- Acrobat
+
+Charms: 
+
 - *Golubria*
-- *Deflection*
 - *Battle*
 - *Flames* ?
 - *Thorns* ?
@@ -181,33 +188,35 @@ Amulets:
 Scarves:
 
 - RMsl
-- Spirit
 - Harm
 - Invis
-- Rage
 - Resistance
-- Acrobat (?)
+- Darkness
 
 Cloaks:
 
 - rPois
 - MR+
-- Acrobat (?)
-- rC+ (?) rCorr(?)
+- Stealth
+- rCorr
 
 Charms spells:
 
 - Song of Slaying
 - Swiftness
 - Ozocubu's Armour
-- Spectral Weapon
 - Excruciating Wounds
 - Death's Door
 
-
 ### Change to Skald start
 
-The skald book starts to get a bit thin, adding Swiftness is reasonable, for a
-4 spell book. Additionally, Skalds can start with an amulet of Golubria. If the
-loss of Infusion makes the start too weak (even with a shroud available from
-turn 0) the starting weapon plus can be increased.
+The skald book starts to get a bit thin, adding Swiftness is reasonable,
+results in a 3 spell book (Song, Swift, Ozo's;) EW could be added. Additionally, Skalds can start
+with a charm of Golubria. If the loss of Infusion makes the start too weak
+(even with a shroud available from turn 0) the starting weapon plus can be
+increased.
+
+### Change to magical staves
+
+Currently they scale on school + evo; consider changing to school + charms, so
+that charms is the school of "interact with wizardly items".
