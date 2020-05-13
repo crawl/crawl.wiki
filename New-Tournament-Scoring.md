@@ -14,14 +14,14 @@ pigeon holing at the high end.
 
 ## Overview
 
-The **overall rating** of a player is determined by taking the [harmonic
+The **overall score** of a player is determined by taking the [harmonic
 mean](https://en.wikipedia.org/wiki/Harmonic_mean) of the player's rank in each
-of several scoring categories. The **overall standings** are determined by the
-overall rating: smaller is better. Players are ranked in the following
-categories, sponsored by some of the DCSS Gods. For ratings clarity, last place
+of several ranking categories. The **overall standings** are determined by the
+overall score: smaller is better. Players are ranked in the following
+categories, sponsored by some of the DCSS Gods. For scoring clarity, last place
 in each category will be ranked ∞ with the definition 1/∞ = 0 used in the
 harmonic mean calculation. A player ranked ∞ in every category gets the overall
-rating of ∞ and will tie for last place in the overall standings.
+score of ∞ and will tie for last place in the overall standings.
 
 Collectively the categories measure winning, while playing diverse combos and
 high quality games, while experiencing the breadth of crawl. They are
@@ -35,7 +35,8 @@ score).
   character combos, 2 for winning their first combo, and ∞ otherwise.
 - **Win rate**: Cheibriados believes in being slow and steady, and will
   recognize players who are careful enough to excel consistently. This category
-  ranks players by their win percentage.
+  ranks players by their adjusted win percentage, calculated as the number of
+  wins divided by the number of games played plus 1.
 
 ### ...With Diverse Combos...
 
@@ -45,8 +46,8 @@ score).
   (whichever is smaller).  Every game in a streak must be the first game you
   start after winning the previous game in the streak. This will always be the
   case if you play all your games on one server.
-- **Nemelex' Choice**: Nemelex Xobeh wants ot see players struggle against
-  randomness and will rate players who perservere with one of several combos
+- **Nemelex' Choice**: Nemelex Xobeh wants to see players struggle against
+  randomness and will rank players who perservere with one of several combos
   randomly chosen and announced throughout the tournament. The first 8 players
   to win a given Nemelex' choice combo earn a point in this category and
   Nemelex will rank players by their score in this category.
@@ -57,7 +58,7 @@ score).
 
 ### ...and High Quality Games...
 
-- **Best High Score**: Okawaru is all about winning, all the time, and will
+- **Best High Score**: Okawaru is all about winning, and will
   rank players based on their best high score.
 - **Lowest Turncount Win**: The Wu Jian Council favours the unquestioned
   excellence and efficient combat of the Sifu. The Council will rank players
@@ -81,21 +82,21 @@ score).
 
 - **Exploration**: Ashenzari wants players to explore the dungeon and seek out
   runes of Zot. In this category, players earn 3 points per distinct rune of
-  Zot collected; 1 point each for distinct branch entry and ends; and are
-  ranked by this score.
+  Zot collected and 1 point each for distinct branch entry and end floor
+  reached.
 - **Piety**: Elyvilon thinks it's important to check out what all the gods have
   to offer. Elyvilon will award 1 point per god championed (\*\*\*\*\*\* piety)
-  and an additional point for a win after chapioning that god and rank players
-  according to this score. Two gods (Gozag and Xom) do not have the usual
-  \*\*\*\*\*\* piety system; to get the points for these gods, you must never
-  worship another god during the game.
+  and an additional point for a win after chapioning that god. Two gods (Gozag
+  and Xom) do not have the usual \*\*\*\*\*\* piety system; to get the points
+  for these gods, you must never worship another god during the game.
 - **Unique Harvesting**: Yredelemnul demands that players kill as many distinct
   uniques and player ghosts as possible, and will rank players based on the
   number of such kills.
 - **Ziggurat Diving**: Xom is entertained by a player's descent into madness,
   and will rank players by the number of Ziggurat floors they reach in a single
   game. Exiting a Ziggurat from the lowest floor counts as "reaching a floor"
-  for scoring in this category: completing two Ziggurats counts as 56 floors.
+  for scoring in this category, and an unlimited number of Ziggurats in a
+  single game count. For example: completing two Ziggurats counts as 56 floors.
 - **Banner score**: The other DCSS gods are too busy with divine affairs to
   rank an entire category, but every DCSS god reward players for certain
   achievements with tiered bannners. See the section "Banners" for how to score
@@ -104,35 +105,39 @@ score).
 
 ## Clans
 
-The **overall clan rating** of a clan is the harmonic mean of the clan's rank
+The **overall clan score** of a clan is the harmonic mean of the clan's rank
 in several categories, as well as the player ranks of its members in some
 categories. The **overall clan standings** are determined by the overall clan
-rating: smaller is better. Clans are ranked in the following categories,
+score: smaller is better. Clans are ranked in the following categories,
 related to the individual categories.
 
 Collectively the clan scores emphasize the same things as the individual
-rating, but are computed to encourage collaboration, coordination, and
+scoring, but are computed to encourage collaboration, coordination, and
 specialization among clan members.
 
 ### Winning...
 
-- **Clan Wins**: Clans are ranked by the number of distinct combo wins
-  (capped at two per player).
+- **Clan Wins**: Clans are ranked by the number of distinct combo wins Wins in
+  this category are capped at twelve, with at most `12 / (clan size)` (rounded
+  up) wins per member counted.
 
 ### ...With Diverse Combos...
 
-- **Clan Nemelex' Choices**: Clans receive points in this category for each
-   members' Nemelex' choice points, but only one point per combo.
-- **Clan Combo High Scores**: Clans receive points in this category for each
-   members' high scores.  (A combo high score gives 1 point in this category; a
-   winning high score 2 points; and a species or background high score 5
-   points.)
-- **Streak Length**: Clans are rated in this category based on the streak of
-  their best player.
+- **Clan Nemelex' Choices**: The clan is awarded points in this category in
+  the same way as the indvidual Nemelex' Choice using all of the members' games
+  (a maximum of one point per combo is awarded).
+- **Clan Combo High Scores**: The clan is awarded points in this category in
+  the same way as the individual Combo High scores category using all of the
+  members' games.  (A combo high score gives 1 point in this category; a
+  winning high score 2 points; and a species or background high score 5
+  points.)
+- **Streak Length**: Clans are ranked in this category based on the streak of
+  their best player, calculated according to the individual Streak Length
+  category.
 
 ### ...and High Quality Games...
 
-Clans are rated in this category based on their best player.
+Clans are ranked in these categories based on their best player.
 
 - **Best High Score**
 - **Low Turncount Win**
@@ -140,16 +145,18 @@ Clans are rated in this category based on their best player.
 
 ### ...While Experiencing the Breadth of Crawl
 
-- **Clan Exploration Score**: The average of the members' exploration scores.
-- **Clan Piety Score**: The clan is awarded points in the same way as an
-  individual piety score using all of the members' games.
-- **Clan Unique Harvesting**: The distinct unique and ghost kills are counted
-  over all of the members' games.
-- **Ziggurat Diving**: Clans are rated in this category based on the Ziggurat
+- **Clan Exploration Score**: The clan is awarded points in the same way as the
+  individual Exploration category using all of the members' games.
+- **Clan Piety Score**: The clan is awarded points in the same way as the
+  individual Piety category using all of the members' games.
+- **Clan Unique Harvesting**: The clan is awarded points in the same way as the
+  individual Unique Harvesting category using all of the members' games.
+- **Ziggurat Diving**: Clans are ranked in this category based on the Ziggurat
   Dive of their best player.
-- **Clan Banner Score**: Clans are awarded banners and banner points based on
-  all of the members' games. (Cheibriados' banner is based on indvidual members
-  best.)
+- **Clan Banner Score**: The clan is awarded banners and banner points based on
+  all of the members' games. Banner points are awarded in the same way as the
+  individual banner points with one exception: the clan award for Cheibriados'
+  banner is based on an indvidual member's streak.
 
 ## Banners
 
@@ -172,8 +179,8 @@ category will need to impress the entire pantheon.
 ### Heretic (Beogh)
 
 - Tier 1: Abandon and mollify one god
-- Tier 2: Abandon and mollify 3 gods
-- Tier 3: Abandon and mollify 9 gods
+- Tier 2: Abandon and mollify 3 gods in 3 different games
+- Tier 3: Abandon and mollify 9 gods in 9 different games
 
 ### Slow & Steady (Cheibriados)
 
@@ -209,8 +216,6 @@ category will need to impress the entire pantheon.
 - Tier 3: Find the iron rune before entering Pandemonium or any branch of the
   dungeon containing any other rune. This means that
   only Temple, Lair, Orc, Elf, Depths, Abyss, Hell, and Dis can be entered.
-
-
 
 ### Inheritor (Hepliaklqana)
 
