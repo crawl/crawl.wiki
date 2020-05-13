@@ -51,10 +51,10 @@ score).
   randomly chosen and announced throughout the tournament. The first 8 players
   to win a given Nemelex' choice combo earn a point in this category and
   Nemelex will rank players by their score in this category.
-- **Combo High Scores**: Dithmenos appreciates the subtlety of a politician,
-  and is ranking players by the combo high scores they can acquire and defend
-  from rivals. A combo high score gives 1 point in this category; a winning
-  high score 2 points; and a species or background high score 5 points.
+- **Combo High Scores**: Dithmenos is ranking players by the combo high scores
+  they can acquire and defend from rivals. A combo high score gives 1 point in
+  this category; a winning high score 2 points; and a species or background
+  high score 5 points.
 
 ### ...and High Quality Games...
 
@@ -66,7 +66,7 @@ score).
 - **Fastest Real Time Win**: Makhleb wants to see bloodshed as quickly as
   possible and will rank players accordingly, ranking players according to
   their fastest win.
-- **Lowest XL Win**: Vehumet values rutheless efficiency, and will recognize
+- **Lowest XL Win**: Vehumet values ruthless efficiency, and will recognize
   the players who win at the lowest XL. Waiting around for an ancestor to
   return from memory is inefficient, so games where Hepliaklqana is worshipped
   do not count in this category. For the purposes of this category,
@@ -84,7 +84,7 @@ score).
   runes of Zot. In this category, players earn 3 points per distinct rune of
   Zot collected and 1 point each for distinct branch entry and end floor
   reached.
-- **Piety**: Elyvilon thinks it's important to check out what all the gods have
+- **Piety**: Elyvilon thinks it's important to evaluate what all the gods have
   to offer. Elyvilon will award 1 point per god championed (\*\*\*\*\*\* piety)
   and an additional point for a win after chapioning that god. Two gods (Gozag
   and Xom) do not have the usual \*\*\*\*\*\* piety system; to get the points
@@ -124,8 +124,10 @@ specialization among clan members.
 ### ...With Diverse Combos...
 
 - **Clan Nemelex' Choices**: The clan is awarded points in this category in
-  the same way as the indvidual Nemelex' Choice using all of the members' games
-  (a maximum of one point per combo is awarded).
+  the same way as the indvidual Nemelex' Choice using all of the members'
+  games: one point to each of the first eight *clans* to win a Nemelex combo.
+  Note: multiple clan members may win a Nemelex combo to deny other individuals
+  Nemelex points, but this will not affect clan Nemelex scoring.
 - **Clan Combo High Scores**: The clan is awarded points in this category in
   the same way as the individual Combo High scores category using all of the
   members' games.  (A combo high score gives 1 point in this category; a
@@ -137,7 +139,10 @@ specialization among clan members.
 
 ### ...and High Quality Games...
 
-Clans are ranked in these categories based on their best player.
+Clans are ranked in these categories based on their best player. The clan
+ranking is separate from the individual ranking; if Clan A has the no. 1 and
+no. 2 real-time players, and Clan B has the  no. 3, then Clan A's clan
+real-time rank is 1 and Clan B's clan real-time rank is 2.
 
 - **Best High Score**
 - **Low Turncount Win**
@@ -161,7 +166,7 @@ Clans are ranked in these categories based on their best player.
 ## Banners
 
 While not every god has time to undertake a full category ranking, no one
-wanted to neglect the tournament alltogether. Each god is offering a banner to
+wanted to neglect the tournament altogether. Each god is offering a banner to
 recognize achievement they value. Each banner has a tier, and awards 5, 10, or
 20 points according to the tier achieved. Unless specified, all banner criteria
 are scored over the course of the entire tournament.
