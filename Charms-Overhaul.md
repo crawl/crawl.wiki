@@ -8,8 +8,7 @@ Ultimately, these begin to feel much more like items. This points me (ebering)
 in a direction: remove the remaining charms that pose "tedious optimal" issues,
 and re-introduce them as items.
 
-The natural slots for these items are amulets and scarves, so this will
-naturally meander into those as well.
+The natural slots for these items are amulets and scarves, which got a good shuffle in 0.25 and hopefully won't need to be touched further.
 
 ## The current state of things
 
@@ -18,21 +17,21 @@ naturally meander into those as well.
 Bad charms are charms that are optimally cast out of or just before entering
 combat with no downside other than the mp cost. These are:
 
-- Shroud of Golubria: This could become a wizardly amulet
+- Shroud of Golubria: This could become a charm item
 - Excruciating Wounds: If this prevented unwielding and had a downside other than
   noise (something like -Wiz or even -Cast)
 - Deflect Missiles: Got removed in 0.25, sweet freedom
 - Ring of Flames (rC-- is not enough of a restriction, nor is the brief cloud
-  surround after it expires): Remove, or preserve as a (randart?) amulet
+  surround after it expires): Remove, or preserve as a (randart?) charm item
 - Infusion (1 mp is a limit on usefulness, but once cast one starts swinging
   and stops casting): Remove, rip to a real one
-- Battlesphere: Could work as an amulet, see below
+- Battlesphere: Could work as a charm item, see below
 - Spectral Weapon: The melee version of Battlesphere
-- Not a Charm But: Darkness
+- Not a Charm But: Darkness. Hard to 
 
 ### The "good" charms
 
-These are worth keeping, though some are borderline:
+These are worth keeping, though some are borderline: perhaps they can become single school so that Charms as a skill is only for items.
 
 - Song of Slaying (noise ramp up and reset. might not be in the best place but
   is at least workable)
@@ -42,52 +41,9 @@ These are worth keeping, though some are borderline:
   some thinking not an always on charm)
 - Death's Door (def. not always on)
 
-### Amulets and Scarves
-
-These are natural target for moving charm effects to: Repel Missiles already
-did very well as a scarf. Amulets aim to impose a swap penalty, the best of
-these implement a "don't activate until full hp or mp". Others need some work
-or removal. For the purposes of this overhaul, all scarf cloak and amulet egos
-are on the table for shuffling.
-
-Amulets:
-
-- Acrobat
-- Faith
-- Spirit
-- Gourmand
-- Harm
-- Inacc
-- MP Regen
-- Rage
-- Reflection
-- Regen
-
-Scarves:
-
-- Resistance
-- Spirit Shield
-- Cloud Immunity
-- RMsl
-
-Cloaks:
-
-- rPois
-- Invis
-- MR+
-
 ## Revision direction
 
-There are too many amulets, and not enough interesting scarves. Some of the
-amulets (Harm is the big sore spot here) have awkward swap preventions that in
-practice don't disincentivize tactical swapping. Others are just old ID screws.
-
-The desire to preserve some of the "bad" charms as items provides a wealth of
-new possible amulet item slot items. These two issues can be addressed
-simultaneously.
-
-Additionally, a few other rough edges can be smoothed out: invisibility is far
-and away the best cloak ego.
+The current state of these notes has some charms spells remain as active spells, and moves others to items. This leaves "Charms" in an awkward place; moving the remaining charm spells out of the school (by single schooling them) and making "Charms" a magic skill for driving passives granted by items.
 
 ### The removals
 
@@ -98,25 +54,6 @@ Charms:
 - Infusion
 - Battlesphere
 - Darkness
-
-Amulets:
-
-- Inacc (id screw only, sometimes cool on (un)rands)
-- Gourmand (remove food)
-- Reflection (reflection is a "fun" effect, but +1-6 sh without a wind-up would
-  make this a no-brainer swap in the proposed revision)
-- Harm (\*Drain is not sufficient disincentive for tactical swapping; Harm as
-  an ego is more interesting on slots with delay)
-
-Scarves:
-
-- Cloud Immunity (too niche, but the niches are really good so there are
-  incentives for carrying one or scurrying back to one in stash)
-
-Cloaks:
-
-- Invis (no brainer best cloak ego; Invis is very strong, and would do fine on
-  a scarf)
 
 ### Revised Charm spells
 
@@ -151,55 +88,12 @@ again until the player returns to full MP.
   non-fire spell.
 - *sketch* Charm of Thorns: gives spines (scaling w/ Charms) that
   dismiss on sufficiently hard melee hit.
-
-### New scarf egos
-
-Some of the old amulet egos come back here, where they fit better.
-
-- Harm
-- Invis (Invis is strong enough on its own to compete against cloak ac)
-- Darkness (steps on robe of the night a bit except for that stacking
-  opportunity)
-
-### New Cloak egos
-
-Cloak egos end up relatively thin in this shuffle. Maybe that's ok, as the
-cloak slot has become a trade between ac (and a bit of resist) and a fancy
-effect. If not, rCorr and stealth are flavorful ideas that aren't too strong
-with the AC.
-
-### Resultant spell and ego list
-
-Amulets:
-
-- Faith
-- Regen
-- MP Regen
-- Spirit
-- Acrobat
-
 Charms: 
 
 - *Golubria*
 - *Battle*
 - *Flames* ?
 - *Thorns* ?
-
-Scarves:
-
-- RMsl
-- Harm
-- Invis
-- Resistance
-- Darkness
-
-Cloaks:
-
-- rPois
-- MR+
-- Stealth
-- rCorr
-
 Charms spells:
 
 - Song of Slaying
