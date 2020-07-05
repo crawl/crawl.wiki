@@ -27,23 +27,24 @@ combat with no downside other than the mp cost. These are:
   and stops casting): Remove, rip to a real one
 - Battlesphere: Could work as a charm item, see below
 - Spectral Weapon: The melee version of Battlesphere
-- Not a Charm But: Darkness. Hard to 
+- Not a Charm But: Darkness. Hard to figure an item version that isn't just robe of the night.
+- Not a Charm but: Invisibility. See Darkness? Has a good brake in the form of Contam so maybe it can be left alone.
 
 ### The "good" charms
 
-These are worth keeping, though some are borderline: perhaps they can become single school so that Charms as a skill is only for items.
+These are worth keeping, though some are borderline: perhaps they can become single school so that Charms as a skill is only for items. For these dual school spells if the single school version is too strong they can gain a level bump.
 
 - Song of Slaying (noise ramp up and reset. might not be in the best place but
-  is at least workable)
+  is at least workable). Hardest to move out of the Charms school.
 - Swiftness (not an all the time spell that requires some thinking about when
-  to use it)
+  to use it).
 - Ozo's Armour (breaks on movement, limits to lighter armor, again requires
-  some thinking not an always on charm)
-- Death's Door (def. not always on)
+  some thinking not an always on charm).
+- Death's Door (def. not always on). 
 
 ## Revision direction
 
-The current state of these notes has some charms spells remain as active spells, and moves others to items. This leaves "Charms" in an awkward place; moving the remaining charm spells out of the school (by single schooling them) and making "Charms" a magic skill for driving passives granted by items. In this direction, limiting charms to a single slot seems a bit too strong for a single skill. 
+The current state of these notes has some charms spells remain as active spells, and moves others to items. This leaves "Charms" in an awkward place; moving the remaining charm spells out of the school (by single schooling them) and making "Charms" a magic skill for driving passives granted by items. In this direction, limiting charms to a single slot seems a bit too tight for a single skill; however Shields does that and it's fine.
 
 ### The removals
 
