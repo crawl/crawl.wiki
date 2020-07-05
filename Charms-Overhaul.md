@@ -43,7 +43,7 @@ These are worth keeping, though some are borderline: perhaps they can become sin
 
 ## Revision direction
 
-The current state of these notes has some charms spells remain as active spells, and moves others to items. This leaves "Charms" in an awkward place; moving the remaining charm spells out of the school (by single schooling them) and making "Charms" a magic skill for driving passives granted by items.
+The current state of these notes has some charms spells remain as active spells, and moves others to items. This leaves "Charms" in an awkward place; moving the remaining charm spells out of the school (by single schooling them) and making "Charms" a magic skill for driving passives granted by items. In this direction, limiting charms to a single slot seems a bit too strong for a single skill. 
 
 ### The removals
 
@@ -60,10 +60,10 @@ Charms:
 Excruciating wounds: add -Wiz (or -Cast) and prevent weapon swapping for the
   duration.
 
-### New item type: charms (use the amulet slot)
+### New item type: charms (use the amulet slot, possibly others)
 
 To distinguish wizardly items and keep them in particular item categories,
-introduce a new item type: the charm, that gets equipped in the amulet slot.
+introduce a new item type: the charm, that gets equipped in the amulet slot (?).
 
 Charms are wizardly items, hated by Trog,
 and their effects scale with skill (for now just through the old spellpower
@@ -88,12 +88,14 @@ again until the player returns to full MP.
   non-fire spell.
 - *sketch* Charm of Thorns: gives spines (scaling w/ Charms) that
   dismiss on sufficiently hard melee hit.
+
 Charms: 
 
 - *Golubria*
 - *Battle*
 - *Flames* ?
 - *Thorns* ?
+
 Charms spells:
 
 - Song of Slaying
