@@ -81,6 +81,7 @@ again until the player returns to full MP.
   if the battlesphere is killed or runs out of charges (not on battlesphere
   timeout). The staff of battle uses a similar effect, but without the MP on
   dispell and taking a different slot remains a good unrand.
+  - I'm not sure that Battlesphere would work very well as something tied to a general piece of equipment - after the spell targeting changes the number of characters that would use it is much smaller, so it'd be a pretty narrow effect. If it's removed as a spell it could probably remain exclusive to the staff of battle (and could be removed as a monster spell too? I don't think it's a great monster spell regardless). - kate
 - Charm of Battle: Spawns a spectral weapon when danger is present. Dispells
   if the spectral weapon is killed. SW scaled as in old spectral.
 - *Vague sketch, maybe a bad idea* Charm of Flames: RoF's effect (rF++, rC--?,
