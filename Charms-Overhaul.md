@@ -1,41 +1,54 @@
 
-Deflect Missiles was left as is after the removal of RMsl with the hopes of a
-coming charms revision. That was a while ago, in the interleaving time several
-forks have experimented with a variety of "permabuff" systems. These reduce
-MaxMP to have a charm on, which possibly drains MP when the effect happens;
-spell failure and power are factored in when the spell effect happens somehow.
-Ultimately, these begin to feel much more like items. This points me (ebering)
-in a direction: remove the remaining charms that pose "tedious optimal" issues,
-and re-introduce them as items.
+*This is a second draft of this design doc, based on feedback and conversations
+spurred by the first and channges in 0.25. See the revision history for the
+earlier work.*
 
-The natural slots for these items are amulets and scarves, which got a good shuffle in 0.25 and hopefully won't need to be touched further.
+Deflect Missiles was left as is after the removal of RMsl with the hopes of a
+coming charms revision, until finally being removed in 0.25. The future charms
+revision was promised a while ago, in the interleaving time several forks have
+experimented with a variety of "permabuff" systems. These reduce MaxMP to have
+a charm on, which possibly drains MP when the effect happens; spell failure and
+power are factored in when the spell effect happens somehow.  Ultimately, these
+begin to feel much more like items. This points me (ebering) in a direction:
+remove the remaining charms that pose "tedious optimal" issues, and
+re-introduce them as items.
+
+Based on discussions in `##crawl-dev` and elsewhere regarding an earlier draft
+of this document, the following design principles have emerged:
+
+- The current list of Charms spells is more a historical relic than the result
+  of intensionality. The fact that they are grouped together now should not be
+  used to guide this overhaul.
+- Having Charms be a skill that's a mix of "these items and these spells" is
+  not good.
 
 ## The current state of things
 
 ### The "bad" charms
 
 Bad charms are charms that are optimally cast out of or just before entering
-combat with no downside other than the mp cost. These are:
+combat with no downside other than the mp cost (or a downside that's easily
+mitigated). These are:
 
-- Shroud of Golubria: This could become a charm item
-- Excruciating Wounds: If this prevented unwielding and had a downside other than
-  noise (something like -Wiz or even -Cast)
-- Deflect Missiles: Got removed in 0.25, sweet freedom
+- Shroud of Golubria
+- Excruciating Wounds
 - Ring of Flames (rC-- is not enough of a restriction, nor is the brief cloud
-  surround after it expires): Remove, or preserve as a (randart?) charm item
+  surround after it expires)
 - Infusion (1 mp is a limit on usefulness, but once cast one starts swinging
-  and stops casting): Remove, rip to a real one
-- Battlesphere: Could work as a charm item, see below
-- Spectral Weapon: The melee version of Battlesphere
-- Not a Charm But: Darkness. Hard to figure an item version that isn't just robe of the night.
-- Not a Charm but: Invisibility. See Darkness? Has a good brake in the form of Contam so maybe it can be left alone.
+  and stops casting)
+- Battlesphere (elliptic points out that the MP cost is somewhat more relevant
+  than other charms as it's a tradeoff between this and spells)
+- Spectral Weapon (unwielding to avoid damage sharing)
+- Not a Charm But: Darkness.
+- Not a Charm but: Invisibility. Not quite a bad charm because of the Contam
+  brakes.
 
 ### The "good" charms
 
-These are worth keeping, though some are borderline: perhaps they can become single school so that Charms as a skill is only for items. For these dual school spells if the single school version is too strong they can gain a level bump.
+These are worth keeping, perhaps they can become single school so that Charms as a skill is only for items. For these dual school spells if the single school version is too strong they can gain a level bump.
 
 - Song of Slaying (noise ramp up and reset. might not be in the best place but
-  is at least workable). Hardest to move out of the Charms school.
+  is at least workable).
 - Swiftness (not an all the time spell that requires some thinking about when
   to use it).
 - Ozo's Armour (breaks on movement, limits to lighter armor, again requires
@@ -44,77 +57,140 @@ These are worth keeping, though some are borderline: perhaps they can become sin
 
 ## Revision direction
 
-The current state of these notes has some charms spells remain as active spells, and moves others to items. This leaves "Charms" in an awkward place; moving the remaining charm spells out of the school (by single schooling them) and making "Charms" a magic skill for driving passives granted by items. In this direction, limiting charms to a single slot seems a bit too tight for a single skill; however Shields does that and it's fine.
+Based on the above guiding principles, each charm spell will get separate
+consideration and either be moved out of the school, turned into an item
+effect, or removed. The current draft divides these into "revise significantly"
+and "make single school" with an "undecided" section for things that are
+unclear. Before getting into details, moving charm-effects to items leaves the
+question of what to do with the charms skill.
 
-### The removals
+### Charms skill
 
-Charms:
+With no Charms spells, Charms doesn't make sense as a "school of magic". The
+items are still in flux, but for those where the effect makes sense to scale
+with a skill level (if there are any) there's a decision to make. Either Charms
+becomes another "interact with magical items" skill, or we use Evocations.
 
-- Shroud of Golubria
-- Ring of Flames
-- Infusion
-- Battlesphere
-- Darkness
+In the case that Charms is retained as a skill for interacting with items, a
+clear dividing line is needed: either Charms is for *passives* or Charms is for
+*equipped items*; leaving Evocations for either *activated items* or *devices
+in inventory*. This decision depends somewhat on what the final set of items
+looks like so for now those items that require skill scaling will simply say
+"skill". n.b. in the current list below has only one definite design that
+scales with skill and one that might tentatively, which points to using only
+Evocations.
 
-### Revised Charm spells
+### Charms to revise significantly
 
-Excruciating wounds: add -Wiz (or -Cast) and prevent weapon swapping for the
-  duration.
+#### Infusion
 
-### New item type: charms (use the amulet slot, possibly others)
+The obvious answer here is removal. Another possibility is an amulet or
+ring of infusion that provides the infusion effect (scaled with skill?)
+decrementing MP with melee attacks. This would be a tradeoff with other
+alternatives in the different equipment slots. It's not a good weapon
+ego: we already have a skill scaling damage ego (pain) and plenty of
+non-scaling damage egos (it would need to be stronger than them to justify the
+MP cost, but then would incentivise swapping when out of MP).
 
-To distinguish wizardly items and keep them in particular item categories,
-introduce a new item type: the charm, that gets equipped in the amulet slot (?).
+An amulet of infusion would offer a tradeoff between extra early-fight damage
+at the cost of MP and the other possible amulets; now that amulet swapping is
+slow switching away when out of MP wouldn't be an issue like there would be
+with a ring of infusion. Skill scaling again steers towards pain, but without
+it the amulet probably would not be viable long term (which could be ok).
 
-Charms are wizardly items, hated by Trog,
-and their effects scale with skill (for now just through the old spellpower
-formulas).
+I (ebering) am not wholly convinced of the merits of this amulet.
 
-In common they all become active when the player is at full MP; when the effect
-is dispelled, they drain MP (equal to the old spell level) and do not activate
-again until the player returns to full MP.
+#### Shroud of Golubria
 
-- Charm of Golubria: Creates a shroud whose deflection strength scales on
-  spellpower, power is adjusted to be at the current
-  spellower; dispelled when the shroud collapses.
-- Charm of Iskenderun: Spawns a battlesphere when danger is present. Dispells
-  if the battlesphere is killed or runs out of charges (not on battlesphere
-  timeout). The staff of battle uses a similar effect, but without the MP on
-  dispell and taking a different slot remains a good unrand.
-  - I'm not sure that Battlesphere would work very well as something tied to a general piece of equipment - after the spell targeting changes the number of characters that would use it is much smaller, so it'd be a pretty narrow effect. If it's removed as a spell it could probably remain exclusive to the staff of battle (and could be removed as a monster spell too? I don't think it's a great monster spell regardless). - kate
-- Charm of Battle: Spawns a spectral weapon when danger is present. Dispells
-  if the spectral weapon is killed. SW scaled as in old spectral.
-- *Vague sketch, maybe a bad idea* Charm of Flames: RoF's effect (rF++, rC--?,
-  clouds, fire enhancer), has a chance of counting as an enhancer for fire
-  spells (above the enhancer cap) dispelled on casting a
-  non-fire spell.
-- *sketch* Charm of Thorns: gives spines (scaling w/ Charms) that
-  dismiss on sufficiently hard melee hit.
+Remove. As an item the shroud effect becomes effectively either a straight +HP
+item or, if there's some use of MP, trading MP for effective +HP. We don't have
+many +HP items, and guardian spirit does a much better job in the second
+category.
 
-Charms: 
+#### Song of Slaying
 
-- *Golubria*
-- *Battle*
-- *Flames* ?
-- *Thorns* ?
+I (ebering) am currently unsure of what to do with this one. It could be moved
+to a different school (though thematic fits are hard to find—perhaps a
+transmutations reflavor?) but the effect is active and has a drawback which
+doesn't make for a good passive item. It could work as an activated item but
+the effect doesn't seem more compelling than alternatives in any item slot.
 
-Charms spells:
+#### Spectral Weapon
 
-- Song of Slaying
+Spectral Weapons are *cool*, but as a pure Hex spell they would retain the
+"cast in almost every fight" problem. The staff of Battle has shown that tying
+a battlesphere to an item works nicely, so let's use this approach. As an item
+effect, the spectral property would automatically call the spectral weapon
+(scaled with skill) when needed. This could be either an amulet or an ego
+(restricted to certain weapon types, elliptic suggested staves or short
+blades).
+
+ebering after more thought: staff-unique weapon ego feels like the way to go
+here.
+
+#### Ring of Flames
+
+Make this into an (unrand?) amulet fire enhancer with rF++ rC-- and the cloud
+trail. Cool! Fun! The slow amulet swapping makes for tradeoffs wrt cold
+vulnerability!
+
+#### Darkness
+
+This isn't a Charm but does have some "maybe always up issues". Make it into an
+amulet/scarf/cloak of shadows with a spell de-enhancer (like the old lantern!).
+
+### Charms to make single school
+
+Each of these has a good mechanic and is dual school, they could all work
+single-school with a possible level adjustment.
+
 - Swiftness
-- Ozocubu's Armour
-- Excruciating Wounds
+- Ozocubu's Armour (separately kate- has discussed making the AC scale with
+  armour weight instead of a hard cutoff)
+- Excruciating Wounds. Instead of a level adjustment, could get -Wiz in place
+  of or in addition to its noise cost since the noise cost is mitigated well
+  with stairs.
 - Death's Door
+
+### Undecided
+
+#### Battlesphere
+
+From `##crawl-dev` while discussing an earlier draft:
+
+```
+10:34:51 <elliptic> ebering: I think battlesphere is a bit different from the other charms you list because it is used on characters for which running out of MP in a battle is a serious concern, and depending on the layout of the battle it can easily be a wasted cast (because it can't reach the enemies) or die before doing much
+10:34:51 <elliptic> and then the MP you spent on it is an actual cost
+10:35:27 <elliptic> it's different from spectral weapon in that the spectral weapon users aren't going to be using MP after casting spectral weapon regardless, so it's not a cost if the spectral weapon doesn't turn out to be useful in the given fight
+```
+
+This was in response to the earlier draft, which proposed:
+
+- Charm of Iskenderun: Spawns a battlesphere when danger is present. 
+
+In a different direction kate wrote:
+
+> I'm not sure that Battlesphere would work very well as something tied to a general piece of equipment - after the spell targeting changes the number of characters that would use it is much smaller, so it'd be a pretty narrow effect. If it's removed as a spell it could probably remain exclusive to the staff of battle (and could be removed as a monster spell too? I don't think it's a great monster spell regardless). - kate
+
+In light of the positional spell changes, removing battlesphere (leaving it on
+the staff of battle) or making it pure conjurations seem to be the best two
+options, but it's not immediately clear which of the two is better. 
+
+#### Invisibility
+
+A powerful effect provided as a potion, an evocable, and a spell! It has a good
+brake, but perhaps we should cut down on the sources of it. No firm plans as of
+yet.
 
 ### Change to Skald start
 
-The skald book starts to get a bit thin, adding Swiftness is reasonable,
-results in a 3 spell book (Song, Swift, Ozo's;) EW could be added. Additionally, Skalds can start
-with a charm of Golubria. If the loss of Infusion makes the start too weak
-(even with a shroud available from turn 0) the starting weapon plus can be
-increased.
+Change here is generous. The resulting Skald book, such as it is, lacks a
+unifying spell school and much at all in the way of spells (Ozo's armour and
+possibly SoS the survivors). In light of these changes they've sung their last.
+If any of the resulting items aren't too overpowered at D:1 they could be added
+to a rare Wanderer roll.
 
 ### Change to magical staves
 
-Currently they scale on school + evo; consider changing to school + charms, so
-that charms is the school of "interact with wizardly items".
+If Charms is retained as the "use equipped magical devices" skill, these should
+use Charms in place of Evocations.
