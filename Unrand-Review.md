@@ -40,7 +40,7 @@ For unrands that need a rework of their central ideas due to being uninteresting
 - *storm bow*:
   - (kitchen_ace): In [PR 995](../pull/995) it is suggested that the storm bow gain piercing and piercer be removed. This is to differentiate storm from any old electric longbow.
 
-### Completed in Trunk
+### Completed in 0.25
 
 - *the Elemental Staff* Make it an enhancer to all elemental schools. Implemented by sdynet
 - *Bloodbane* and *Leech*:
@@ -49,6 +49,10 @@ For unrands that need a rework of their central ideas due to being uninteresting
   - (kate) The flavour for these doesn't really feel right on a pair of boots. Turned them into a hat (hood of the Assassin), although this does mean there are now no unrand boots, and a lot of unrand hats.
 - *Maxwell's etheric cage*
   - (kate) Removed in trunk - feels like a very underwhelming effect, especially since MP regen is now just a standard amulet. Multiplying contamination received also isn't very relevant with the Haste spell removed.
+
+### Completed in Trunk
+
+- *salamander hide armour*: Now the armour gives the effect of the old ring of flames spell.
 
 ### Under Consideration
 
@@ -61,8 +65,6 @@ For unrands that need a rework of their central ideas due to being uninteresting
     - Borg's permanent HP cost. Lose ~10% of MHP (maybe modulated by necro skill) on unwield.
   - (Lasty): Borg's Vile Clutch (full area like Devastator) on hit, but short duration.
   - other ideas: drain + pain (meh), +Cats (such flavor)
-- *Salamander Hide Armour*:
-  - (CanOfWorms): Have it grant additional aux attacks and reflavour the armour to a more generic monster source (possibly mutant beasts?). The specific aux attacks could be the ones that can be obtained through mutations, i.e. Horns/Beak/Talon/Hooves, or possibly include some species specific ones like Fangs and Tentacle.
 - *amulet of Vitality*:
   - (CanOfWorms): Have it grant Divine Vigour (i.e. extra HP/MP) using a Wyrmbane-like scaling mechanic. The variable would substitute for Invocations (or possible Invocations*1.5 for a greater effect if necessary.) Could force the player to commit to wearing it by having the bonus reset if the amulet is unequipped.
   - (Lasty): A more extreme version of the original idea is to have it scale HP by a fairly large percentage, and penalize other defensive stats (AC/EV/SH) by a proportional amount.
@@ -76,6 +78,8 @@ We don't have any specific ideas for these yet.
   - (kate) Decent but boring, could probably be removed? The glaive of Prune is another plain strong-but-boring unrand glaive, but it at least has much better flavour.
 - *cloak of Starlight*
   - (kate) Also decent but boring, could probably be removed? There are already two other good cloak unrands in cloak of the Thief and ratskin cloak.
+- *shroud of Golubria* The spell was removed, freeing the name for some sweet unrand flavour. 
+  - (ebering) A (robe/cloak/scarf) that does distortion effects on melee (hit/dodge)
 
 ## Fixes and Rebalancing
 These have a fine basic idea but may be too strong or have technical issues. 
