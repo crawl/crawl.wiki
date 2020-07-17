@@ -66,9 +66,24 @@ For unrands that need a rework of their central ideas due to being uninteresting
   - (Lasty): Borg's Vile Clutch (full area like Devastator) on hit, but short duration.
   - other ideas: drain + pain (meh), +Cats (such flavor)
 - *amulet of Vitality*:
-  - (CanOfWorms): Have it grant Divine Vigour (i.e. extra HP/MP) using a Wyrmbane-like scaling mechanic. The variable would substitute for Invocations (or possible Invocations*1.5 for a greater effect if necessary.) Could force the player to commit to wearing it by having the bonus reset if the amulet is unequipped.
+  - (CanOfWorms): Have it grant Divine Vigour (i.e. extra HP/MP) using a Wyrmbane-like scaling mechanic. The variable would substitute for Invocations (or possible Invocations x 1.5 for a greater effect if necessary.) Could force the player to commit to wearing it by having the bonus reset if the amulet is unequipped.
   - (Lasty): A more extreme version of the original idea is to have it scale HP by a fairly large percentage, and penalize other defensive stats (AC/EV/SH) by a proportional amount.
   - (CanOfWorms): A necromancy themed effect: Whenever the player's HP drops to a sufficiently low amount (<30 HP?), the amulet has a chance of casting Death's Door.
+- *Sword of Power*:
+  - (kate): fire an energy bolt in the direction of your attack with chance to activate based on your HP%, and to only activate when actually swinging at a monster, not at empty space.
+- *Maijin Bo*:
+  - (ebering) Give it some form of spell vampirism.
+- *Zephyr*: In a fine place, but we could make it a shortbow since we don't
+  have any unrand shortbows.
+- *shield of Resistance*: Buff to 2 pips, being a resist ego shield with a pip
+  of MR isn't that exciting.
+
+### New Ideas
+
+- *runesmith gloves*: spectral weapon as a 2h only ego means losing out on a
+  different brand; these gloves would spectralize anything wielded
+- *shroud of Golubria* The spell was removed, freeing the name for some sweet unrand flavour. 
+  - (ebering) A (robe/cloak/scarf) that does distortion effects on melee (hit/dodge) (can we find a way to flavour them as boots?)
 
 ### To Be Looked At
 We don't have any specific ideas for these yet.
@@ -78,11 +93,14 @@ We don't have any specific ideas for these yet.
   - (kate) Decent but boring, could probably be removed? The glaive of Prune is another plain strong-but-boring unrand glaive, but it at least has much better flavour.
 - *cloak of Starlight*
   - (kate) Also decent but boring, could probably be removed? There are already two other good cloak unrands in cloak of the Thief and ratskin cloak.
-- *shroud of Golubria* The spell was removed, freeing the name for some sweet unrand flavour. 
-  - (ebering) A (robe/cloak/scarf) that does distortion effects on melee (hit/dodge)
+- *captain's cutlass*
 
 ## Fixes and Rebalancing
 These have a fine basic idea but may be too strong or have technical issues. 
+
+- *cloak of the Thief*: Consider a nerf from `+Fog` to `*Fog` (fog on
+  damage/hit)
+- *ratskin cloak*: Consider a nerf from `+Rats` to `*Rats` (rats on damage/hit)
 
 ### Completed in 0.23
 
