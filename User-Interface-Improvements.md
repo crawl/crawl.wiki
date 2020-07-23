@@ -88,10 +88,6 @@ All scrollable screens accessed through `?` should be searchable through `^F` in
 
 Progress has been made on this front, with hex chance displaying, needle chance, and pacification chance (or immunity) shown in the targeter. This should be generalized to display other resists and immunities as relevant.
 
-## Allow `^x` from the targeter
-
-The `^x` display allows setting a target, but once in a spell-targeting interface it's information is not available. From the targeter `^x` should display only monsters, and only those in range. There might be some difficulty for explosion-type spells (fireball, iceblast, e.g.) when it comes to setting the range but that's ok.
-
 ## Filter `^x` with category selectors and `^F` for find
 
 The `^x` display is a useful quick look for console players as well as an important accessibility feature. When there's a lot going on, it can get quite full. Adding menu selectors to toggle the display of monsters, items, and features, as well as search functionality, is desired.
