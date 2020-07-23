@@ -19,10 +19,6 @@ Quaff which potion? (Press ^ for [last potion].) if automenu is not used.
 List the ^ at the very top of the screen if the menu is displayed.
 The advantage of this system is that players have to press fewer letter keys, leading to less screen-keyboard focus switches.
 
-## Force pickup with `;;`
-
-The `;` command picks up autopickupable stuff at your location, provided there are no monsters nearby. If there are, only the contents are shown. Instead, if monsters are visible it should display the line and a second press of `;` should force the pick-up, regardless of the monsters. There should be a message to that effect. (`Things that are here: (Press ; to force pick-up.)`)
-
 ## Shortcuts for `R` and don't display a menu
 
 When `R`emoving jewellery the screen should only show equipped jewellery and accept both item letters and `"<>` shortcuts for amulet, left, and right hand (or tentacle numbers for Octopode). This can probably be put in the message channel and not use a menu, like the prompt when replacing a jewellery item; in this case the prompt should only use the shortcuts.
@@ -95,3 +91,7 @@ Progress has been made on this front, with hex chance displaying, needle chance,
 ## Allow `^x` from the targeter
 
 The `^x` display allows setting a target, but once in a spell-targeting interface it's information is not available. From the targeter `^x` should display only monsters, and only those in range. There might be some difficulty for explosion-type spells (fireball, iceblast, e.g.) when it comes to setting the range but that's ok.
+
+## Filter `^x` with category selectors and `^F` for find
+
+The `^x` display is a useful quick look for console players as well as an important accessibility feature. When there's a lot going on, it can get quite full. Adding menu selectors to toggle the display of monsters, items, and features, as well as search functionality, is desired.
