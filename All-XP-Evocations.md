@@ -61,6 +61,12 @@ The discussion of [PR 1310](https://github.com/crawl/crawl/pull/1310) also conta
 
 Depending on what the result of the polymorph re-think is, it may need to move to a misc item instead of a wand. Some kind of shape-shifting thread modifying effect is desirable in evocations scale quantities, so this will need further work. gammafunk has promised some further elaboration here.
 
+### Dig
+
+XP-gated access to unlimited digging is uncomfortably close to unlimited digging, but with a small charge count might actually be better than the current situation (only having 2-3 digs in a given tactical situation where those digs are critical). I (ebering) am not worried about luring to pre-dug corridors on different levels that much; if the crowd being lured is large enough that the pre-dug location on a different floor is the best terrain to get there, it's not likely to be an easy crowd to lead through the stairs.
+
+If XP-gated digging ends up being too many digging charges, digging can become a consumable again.
+
 ### Evoked equipment
 
 Actively evoked equipment can remain as-is since it must be equipped to get an effect. There is some desire from ebering to try to move these things to passives but it's not urgent and there aren't concrete plans at present.
