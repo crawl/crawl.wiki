@@ -1,5 +1,7 @@
 The following topics are areas where crawl's UI can be unambiguously improved. Pull requests implementing ideas on this page are particularly welcome. If you are working on one of these for an upcoming release, move it to that release plan.
 
+Many of these improvements have added benefits for players with visual or motor impairments. Some of these are explicitly added as accessibility goals, and these are highest priority interface improvements. They are marked as such. [[Accessible Crawl]] has general considerations, external resources, and longer term goals that have significant technical hurdles.
+
 # Item interaction
 
 ## Item shortcuts in interaction screens
@@ -43,7 +45,7 @@ The base damage and accuracy numbers are provided, and a spoiled player can look
 
 # Map, overview, and travel
 
-## More verbose travel stop messages
+## More verbose travel stop messages **Accessibility Improvement**
 
 Instead of “Sorry, I don't know how to get there.” print a reason, something like “Sorry, I don't know how to get there: reason why”. For example:
 
@@ -52,11 +54,11 @@ Instead of “Sorry, I don't know how to get there.” print a reason, something
 - can't find stairs up on D:5.
 - can't reach stairs up on Orc:2.
 
-## More verbose/accurate auto explore stop messages.
+## More verbose/accurate auto explore stop messages **Accessibility Improvement**
 
 Instead of "Partially explored, couldn't reach some places" explain what can't be reached. There is some of this for runed doors and unvisited transporters, but not if auto explore failed to find all three stairs. Related mantis bugs [2748](https://crawl.develz.org/mantis/view.php?id=2748) [11831](https://crawl.develz.org/mantis/view.php?id=11813) [11764](https://crawl.develz.org/mantis/view.php?id=11764)
 
-## Allow continuing autotravel with G in portal vaults
+## Allow continuing autotravel with G in portal vaults **Accessibility Improvement**
 
 Currently all use of the inter-level travel command `G` is blocked in portal vaults to protect the player from accidentally leaving the level. There are still safe and useful uses though: continuing interrupted travel commands on the same level (issued via `X`, should be `G+return` as usual), and going to the nearest exit (could be `G+<` or `G+e`).
 
@@ -65,6 +67,10 @@ Currently all use of the inter-level travel command `G` is blocked in portal vau
 ### Differentiate between found and reachable altars
 
 It can happen that you have all altars to some god are unreachable (because of fog, glass, water, lava). It would be good to display this on the Ctrl-O display, ideally with colours: unknown altar = darkgrey, reachable altar = white, all altars unreachable = lightgrey.
+
+### Symbolic altar status display **Accessibility Improvement**
+
+Altars displayed in the Ctrl-O display have their status communicated entirely with colour. Add annotation symbols to this display along side the colours and a key for these symbols.
 
 ### Help screen
 
@@ -78,7 +84,7 @@ Pressing `!` in the Ctrl-O screen should bring up a small dialogue (only five li
 
 # Messages
 
-## Enable searching in the manual and the message log
+## Enable searching in the manual and the message log **Accessibility Improvement**
 
 All scrollable screens accessed through `?` should be searchable through `^F` in game (yes they're text files but these aren't readily available to an online player). This should also be extended to the message log `^P`.
 
@@ -88,6 +94,6 @@ All scrollable screens accessed through `?` should be searchable through `^F` in
 
 Progress has been made on this front, with hex chance displaying, needle chance, and pacification chance (or immunity) shown in the targeter. This should be generalized to display other resists and immunities as relevant.
 
-## Filter `^x` with category selectors and `^F` for find
+## Filter `^x` with category selectors and `^F` for find **Accessibility Improvement**
 
 The `^x` display is a useful quick look for console players as well as an important accessibility feature. When there's a lot going on, it can get quite full. Adding menu selectors to toggle the display of monsters, items, and features, as well as search functionality, is desired.
