@@ -62,6 +62,10 @@ Instead of "Partially explored, couldn't reach some places" explain what can't b
 
 Currently all use of the inter-level travel command `G` is blocked in portal vaults to protect the player from accidentally leaving the level. There are still safe and useful uses though: continuing interrupted travel commands on the same level (issued via `X`, should be `G+return` as usual), and going to the nearest exit (could be `G+<` or `G+e`).
 
+## Auto-travel to non-traversable squares adjacent to traversable ones *Accessibility Improvement*
+
+
+
 ## Dungeon overview (`^O`)
 
 ### Differentiate between found and reachable altars
@@ -97,3 +101,9 @@ Progress has been made on this front, with hex chance displaying, needle chance,
 ## Filter `^x` with category selectors and `^F` searching *Accessibility Improvement*
 
 The `^x` display is a useful quick look for console players as well as an important accessibility feature. When there's a lot going on, it can get quite full. Adding menu selectors to toggle the display of monsters, items, and features, as well as search functionality, is desired.
+
+## Better handling of strange disturbances aka detected invisible monsters *Accessibility Improvement*
+
+Currently they appear in the viewport and only the viewport as a single glyph. They should be displayed/selectable everywhere a monster is displayed/selectable if one is present: the monster list, `x` monster cycling, and `^x`. Autofight should consider attacking them, and `z` casting should not claim you can't see anything if one is present.
+
+Technical remark, this probably means re-implementing them as a proper `monster_info` instead of the awful hack they are now. This is a good thing.
