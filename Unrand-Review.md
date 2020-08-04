@@ -100,10 +100,14 @@ These have a fine basic idea but may be too strong or have technical issues.
 
 - *cloak of the Thief*: Consider a nerf from `+Fog` to `*Fog` (fog on
   damage/hit)
-- *ratskin cloak*: Consider a nerf from `+Rats` to `*Rats` (rats on damage/hit)
+
 
 ### Completed in 0.23
 
 - *Arc Blade*: Fix the bug pointed out by minmay, include proper handling of penance.
 - Some god conduct application and ally prompt work.
 - *storm bow*: Remove its flavour clouds.
+
+### Completed in 0.26
+
+- *ratskin cloak*: Nerf from `+Rats` to `*Rats` (rats on damage/hit)
