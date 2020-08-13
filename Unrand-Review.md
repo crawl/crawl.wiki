@@ -50,7 +50,7 @@ For unrands that need a rework of their central ideas due to being uninteresting
 - *Maxwell's etheric cage*
   - (kate) Removed in trunk - feels like a very underwhelming effect, especially since MP regen is now just a standard amulet. Multiplying contamination received also isn't very relevant with the Haste spell removed.
 
-### Completed in Trunk
+### Completed in 0.26
 
 - *salamander hide armour*: Now the armour gives the effect of the old ring of flames spell.
 
@@ -91,15 +91,13 @@ We don't have any specific ideas for these yet.
 - *robe of Augmentation*
 - *glaive of the Guard*
   - (kate) Decent but boring, could probably be removed? The glaive of Prune is another plain strong-but-boring unrand glaive, but it at least has much better flavour.
+  - (ebering) Give it the spectral ego plus its elec ego? Spectral has good guard flavour...
 - *cloak of Starlight*
   - (kate) Also decent but boring, could probably be removed? There are already two other good cloak unrands in cloak of the Thief and ratskin cloak.
 - *captain's cutlass*
 
 ## Fixes and Rebalancing
 These have a fine basic idea but may be too strong or have technical issues. 
-
-- *cloak of the Thief*: Consider a nerf from `+Fog` to `*Fog` (fog on
-  damage/hit)
 
 
 ### Completed in 0.23
@@ -111,3 +109,5 @@ These have a fine basic idea but may be too strong or have technical issues.
 ### Completed in 0.26
 
 - *ratskin cloak*: Nerf from `+Rats` to `*Rats` (rats on damage/hit)
+- *cloak of the Thief*: Nerf from `+Fog` to `*Fog` (fog on
+  damage/hit)
