@@ -53,6 +53,9 @@ For unrands that need a rework of their central ideas due to being uninteresting
 ### Completed in 0.26
 
 - *salamander hide armour*: Now the armour gives the effect of the old ring of flames spell.
+- *Maijin Bo*: Gives spell vampirism instead of archmagi.
+- *shield of Resistance*: Buff to 2 pips, being a resist ego shield with a pip
+  of MR isn't that exciting.
 
 ### Under Consideration
 
@@ -71,12 +74,8 @@ For unrands that need a rework of their central ideas due to being uninteresting
   - (CanOfWorms): A necromancy themed effect: Whenever the player's HP drops to a sufficiently low amount (<30 HP?), the amulet has a chance of casting Death's Door.
 - *Sword of Power*:
   - (kate): fire an energy bolt in the direction of your attack with chance to activate based on your HP%, and to only activate when actually swinging at a monster, not at empty space.
-- *Maijin Bo*:
-  - (ebering) Give it some form of spell vampirism.
 - *Zephyr*: In a fine place, but we could make it a shortbow since we don't
   have any unrand shortbows.
-- *shield of Resistance*: Buff to 2 pips, being a resist ego shield with a pip
-  of MR isn't that exciting.
 
 ### New Ideas
 
