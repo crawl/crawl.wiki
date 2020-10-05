@@ -1,6 +1,8 @@
 # Extended Opinions
 
-## PleasingFungus, Oct 5, 2020
+## Oct 5, 2020
+
+### PleasingFungus
 
 Extended Areas, Ranked
 
@@ -10,7 +12,7 @@ Extended Areas, Ranked
 4. hells. there's the seed of a cool idea here with diving + time pressure but it's too long, the enemy sets are bad, and the time pressure is super weirdly implemented and uneven. maybe chop some floors, think about enemy sets, maybe put more work into making the dive take a relatively consistent time for non-formicids.
 5. pan. i think the idea here is "infinite dungeon for people who just love dungeon!" but, like, i don't think that's a compelling enough idea to stick runes in here. crawl has loads of dungeon. remove the runes, swap in the pan lords for the hell lords as alternate bosses in some games, call it a day. people can pan if they want to.
 
-## Hellmonk
+### Hellmonk
 
 Abyss: it's got a really bad monster set, is extremely annoying to walk through while looking for rune vault, and is pulling double duty as the banishment fun zone.
 
