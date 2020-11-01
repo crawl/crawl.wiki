@@ -38,6 +38,7 @@ The Wrath of Pandemonium should have a branch-wide effect. Below is some brainst
 - All but a single up-stair and down-stair per floor are turned into hatches.
 - Up-stairs seal every time you enter a level if there are at least 9 non-firewood enemies in a connected area. They unlock after 81 turns.
 - As above, but they unlock once you kill 9 enemies instead.
+- You can't read scrolls in this branch.
 - Demons randomly spawn on your head.
 - Wandering jellies eat items.
 - Extra time pressure of some kind?
