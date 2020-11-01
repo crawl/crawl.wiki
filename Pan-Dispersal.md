@@ -24,7 +24,7 @@ When they enter certain branches, the player will be prompted to invoke the wrat
 
 These rune challenges are intended to be risky, but doable for a strong character. They should not require or encourage the player to hold off on the branch until they've gotten enough xp from other areas to trivialize it. Taking one of these challenges should lower winrate for an average player, but they should still feel 'fair'.
 
-### Extra Difficulty
+### Pan Challenges
 
 The Wrath of Pandemonium should have a branch-wide effect. Below is some brainstorming for possible effects. These suggestions are not balanced against each other or, really, at all - they're just initial numbers to get thoughts moving.
 
