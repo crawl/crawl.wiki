@@ -41,6 +41,7 @@ The Wrath of Pandemonium should have a branch-wide effect. Below is some brainst
 - You can't read scrolls in this branch.
 - Demons randomly spawn on your head.
 - Wandering jellies eat items.
+- Teleportitis (stacks with the mut).
 - Extra time pressure of some kind?
 
 Depending on how many of these ideas (or other ideas) are viable, we might just have one of these as the only 'pan effect'. We could alternately assign specific effects to certain branches and/or to certain pandemonium lords. Or, we could fully randomize.
