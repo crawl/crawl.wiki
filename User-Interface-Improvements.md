@@ -80,12 +80,6 @@ Altars displayed in the Ctrl-O display have their status communicated entirely w
 
 Currently there are no commands; but there is religion information in `^O` and it is communicated via colour code. This should be explained in a `?` help for `^O`. Later parts of this section talk about adding commands to `^O` which would of course require a help line.
 
-### Change level annotations from Dungeon Overview (Ctrl-O)
-
-The level annotation (`!`) feature is great, but suffers from the fact that the annotation can be changed only on the level or through the `XG` interface, the latter does not show the current annotation. This leads to annotations becoming out of date.
-
-Pressing `!` in the Ctrl-O screen should bring up a small dialogue (only five lines will be used, and all current annotations are still on-screen). That dialogue looks exactly like the Ctrl-G prompt, with the exception that Enter and . are shortcuts for the current level and that you are allowed to enter any level. (So you could annotate Elf:3 with `Don't die here again!` if you'd like to.) Once you've chosen a level, the game lists the current annotation (if any) and proceeds as with `!`.
-
 # Messages
 
 ## Enable searching in the manual and the message log *Accessibility Improvement*
