@@ -56,6 +56,8 @@ For unrands that need a rework of their central ideas due to being uninteresting
 - *Maijin Bo*: Gives spell vampirism instead of archmagi.
 - *shield of Resistance*: Buff to 2 pips, being a resist ego shield with a pip
   of MR isn't that exciting.
+- *glaive of the Guard*: Give it the spectral ego plus its elec ego? Spectral has good guard flavour. The plus might be too low now; could add a second spectral weapon for it (!)
+- *cloak of Starlight*: Dazzles monsters on dodge, on contrast to the on-hit effects of the other two ran dart cloaks
 
 ### Under Consideration
 
@@ -79,20 +81,13 @@ For unrands that need a rework of their central ideas due to being uninteresting
 
 ### New Ideas
 
-- *runesmith gloves*: spectral weapon as a 2h only ego means losing out on a
-  different brand; these gloves would spectralize anything wielded
 - *shroud of Golubria* The spell was removed, freeing the name for some sweet unrand flavour. 
-  - (ebering) A (robe/cloak/scarf) that does distortion effects on melee (hit/dodge) (can we find a way to flavour them as boots?)
+  - (ebering) A (robe/cloak/scarf) that does distortion effects on melee (hit/dodge) (can we find a way to flavour them as boots? like plane walking boots)
 
 ### To Be Looked At
 We don't have any specific ideas for these yet.
 
 - *robe of Augmentation*
-- *glaive of the Guard*
-  - (kate) Decent but boring, could probably be removed? The glaive of Prune is another plain strong-but-boring unrand glaive, but it at least has much better flavour.
-  - (ebering) Give it the spectral ego plus its elec ego? Spectral has good guard flavour...
-- *cloak of Starlight*
-  - (kate) Also decent but boring, could probably be removed? There are already two other good cloak unrands in cloak of the Thief and ratskin cloak.
 - *captain's cutlass*
 
 ## Fixes and Rebalancing
