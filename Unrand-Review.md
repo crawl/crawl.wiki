@@ -57,7 +57,8 @@ For unrands that need a rework of their central ideas due to being uninteresting
 - *shield of Resistance*: Buff to 2 pips, being a resist ego shield with a pip
   of MR isn't that exciting.
 - *glaive of the Guard*: Give it the spectral ego plus its elec ego? Spectral has good guard flavour. The plus might be too low now; could add a second spectral weapon for it (!)
-- *cloak of Starlight*: Dazzles monsters on dodge, on contrast to the on-hit effects of the other two ran dart cloaks
+- *cloak of Starlight*: Dazzles monsters on dodge, on contrast to the on-hit effects of the other two randart cloaks
+- *Sword of Power*: Fires an energy bolt in the direction of your attack with chance to activate based on your HP%, and to only activate when actually swinging at a monster, not at empty space.
 
 ### Under Consideration
 
@@ -74,8 +75,6 @@ For unrands that need a rework of their central ideas due to being uninteresting
   - (CanOfWorms): Have it grant Divine Vigour (i.e. extra HP/MP) using a Wyrmbane-like scaling mechanic. The variable would substitute for Invocations (or possible Invocations x 1.5 for a greater effect if necessary.) Could force the player to commit to wearing it by having the bonus reset if the amulet is unequipped.
   - (Lasty): A more extreme version of the original idea is to have it scale HP by a fairly large percentage, and penalize other defensive stats (AC/EV/SH) by a proportional amount.
   - (CanOfWorms): A necromancy themed effect: Whenever the player's HP drops to a sufficiently low amount (<30 HP?), the amulet has a chance of casting Death's Door.
-- *Sword of Power*:
-  - (kate): fire an energy bolt in the direction of your attack with chance to activate based on your HP%, and to only activate when actually swinging at a monster, not at empty space.
 - *Zephyr*: In a fine place, but we could make it a shortbow since we don't
   have any unrand shortbows.
 
