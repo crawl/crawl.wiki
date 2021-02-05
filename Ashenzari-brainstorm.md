@@ -1,3 +1,61 @@
+### Current synthesis iteration
+
+- Conduct: cursing slots
+  - Every so often get a choice of 2-3 slots to curse
+    - If you reject curses timer increases until next curse
+  - Cursed slots are locked
+    - If an item is in the slot, it is randartified (no more enchants) with a flavorful Ash name
+      - If already a randart, rename
+      - If an unrand, just curse
+      - inscribe with the skill benefit
+    - Possibly also props are granted, see PF's sketch, plus later commentary
+    - Otherwise, that happens the next time you equip something there
+      - Prevents you from gaming the system by unequipping items before the curse slots are chosen to manipulate which is which
+      - Possibly: require the curse be applied before starting the timer again and only offer curses for slots where at least something has spawned in game to receive the curse
+  - Piety: *s should come from curse level
+    - TBD: Should full piety be available with not all slots cursed?
+    - PFs sketch for normal races aims at 6 total curses approximately (some count twice)
+      - Hard to adapt to weird races, ru interactions
+    - A simple formula to consider: ` round( (cursed_slots / available_slots) * 6, ROUNDING_RULE_TBD)`
+      - Possibly too good for Felids, but then again they don't have much to curse anyway
+      - With rounding up or nearest the first curse always gets to at least one *, rounding down makes it a bit harder on many-slot species
+      - At the top end, round up allows 1 free slot and still 6*
+- Shatter the chains
+  - Once you have at least one curse, you can activate shatter the chains to destroy that item and lose associated piety (and curse offerings start again a bit later, if applicable)
+- Benefits
+  - In the broader context of the crawl pantheon, another all-passive-benefit god would be nice from a design space point of view, this draft has gone in that direction: the only Ash interaction is via (un)cursing.
+  - 0\* trap avoidance
+  - Skill boost, more closely tied to items cursed:
+    - something like base-type/slot type -> skill
+    - skill selected at curse offering time
+      - Rough slot - skill list map for curse offerings for non-weapon slots
+        - Armour slots (including shield?): Armour, dodge, stealth, shield, fighting(? boost grant hp?)
+          - too good for combat skills, big loss for magic skills
+        - Jewellery slots: magic schools plus evocables
+        - Weapon slot: special cased to correspond to the type of the cursed weapon, otherwise too often a useless curse will be offered
+          - maybe interpret "type" as Spellcasting for enhancer staves
+  - total boost scales on piety level as well as the presence of a cursed item granting that boost, so shattering the curse on your only ice-magic boosting ring will be very noticeable, starting from 1\*
+  - 1\* monster detection, radius scaling from 1\*
+  - 2 * sinv
+  - 3 * clarity
+  - passive scrying (always on), scaling from radius 2 at 4* to radius 4 at 6* (rough idea suggested by mdonais)
+    - could present technical problems with autoexplore but should be solvable
+- Abandon:
+  - All cursed items SHATTERED.
+  - Plus the rest of Ash wrath.
+
+### Some ebering commentary based on the initial rough notes
+
+- **Slot bad props**
+  - There's some concern this steps on Ru, but Ru's downsides are permanent, Ash downsides can be wriggled out of
+  - Item props are (mostly) less extreme than Ru downsides (exceptions -Cast, -Tele)
+  - This seems like it could generate a lot of noise and make the decisions more obscure
+  - A locked, unenchantable slot is quite a downside, especially if a *shatter the curse*-type destruction+timer increase is in play
+  - the "Curse - Bad" flavor is strong, so might be a shame to lose; however for Ash Curses are a proxy for a kind of religious asceticism (bind yourself to receive secret knowledge)
+
+- Not convinced the current skill buff system is something to emulate - should every ash character be a jack of all trades? Is there something more interesting we can do with skill buffs?
+  - The skill boost system still requires training to take advantage of (though it reduces the requirement)
+  - Making the skill boost more focused (e.g. each curse offered will boost particular skills, instead of the current slot->skills mapping system) could tighten the binding->knowledge flavor while making the system a bit more of a trade off
 
 ### ebering's rough notes
 
