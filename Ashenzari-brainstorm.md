@@ -24,7 +24,12 @@
   - Once you have at least one curse, you can activate shatter the chains to destroy that item and lose associated piety (and curse offerings start again a bit later, if applicable)
 - Benefits
   - In the broader context of the crawl pantheon, another all-passive-benefit god would be nice from a design space point of view, this draft has gone in that direction: the only Ash interaction is via (un)cursing.
-  - 0\* trap avoidance
+  - 0\* Ashenzari wealth of knowledge
+    - portal detection
+    - passive mapping scale w/ piety
+    - monster detection, radius scales w/ piety
+    - item detection,
+    - trap avoidance
   - Skill boost, more closely tied to items cursed:
     - something like base-type/slot type -> skill
     - skill selected at curse offering time
@@ -35,7 +40,6 @@
         - Weapon slot: special cased to correspond to the type of the cursed weapon, otherwise too often a useless curse will be offered
           - maybe interpret "type" as Spellcasting for enhancer staves
   - total boost scales on piety level as well as the presence of a cursed item granting that boost, so shattering the curse on your only ice-magic boosting ring will be very noticeable, starting from 1\*
-  - 1\* monster detection, radius scaling from 1\*
   - 2 * sinv
   - 3 * clarity
   - passive scrying (always on), scaling from radius 2 at 4* to radius 4 at 6* (rough idea suggested by mdonais)
