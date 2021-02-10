@@ -8,7 +8,6 @@
       - If already a randart, rename
       - If an unrand, just curse
       - inscribe with the skill benefit
-    - Possibly also props are granted, see PF's sketch, plus later commentary
     - Otherwise, that happens the next time you equip something there
       - Prevents you from gaming the system by unequipping items before the curse slots are chosen to manipulate which is which
       - Possibly: require the curse be applied before starting the timer again and only offer curses for slots where at least something has spawned in game to receive the curse
