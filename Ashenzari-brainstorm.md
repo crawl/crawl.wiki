@@ -1,4 +1,42 @@
-### Current synthesis iteration
+### Implementation decisions (approximately tracking the PR)
+
+- Conduct: cursing slots
+  - Every so often get offered a curse: bind a slot with a curse and associate a skill to it
+  - Skills chosen at random weighted by something (current training? apt? mix? neither?)
+  - Offer remains until new curse is generated
+  - Cursed slots are locked
+      - If already a randart, rename
+      - If an unrand, just curse
+      - inscribe with the skill benefit
+  - Free choice of slot to curse, but an item must be there (no cursing an empty slot)
+- Piety: *s come from curse level proportional to the players curse fraction: cursed slots / available slots
+  - No faith (not sure how to make this go; weird incentives with accelerating the curse timer but being useless at 6*...)
+  - Players with fewer slots have an easier time with piety, but will get fewer skill boosts
+  - Monk/Ecu altar: get a curse right away
+- Shatter the chains
+  - Once you have at least one curse, you can activate shatter the chains to destroy that item and lose associated piety
+  - Also lose the currently offered curse (if any); want to be sure shattering is felt
+  - Undecided (ebering leaning no): add a delay to the curse timer before the next one
+- Benefits
+  - In the broader context of the crawl pantheon, another all-passive-benefit god would be nice from a design space point of view, this draft has gone in that direction: the only Ash interaction is via (un)cursing.
+  - 0\* Ashenzari wealth of knowledge
+    - portal detection
+    - passive mapping scale w/ piety
+    - monster detection, radius scales w/ piety
+    - item detection and identification
+    - trap avoidance
+  - 1 * Skill boost, boosted skills tied directly to the "curse" applied in each slot
+    - total boost scales on piety level as well as the number of cursed items granting that boost, so shattering the curse on your only ice-magic boosting ring will be very noticeable
+  - 2 * sinv
+  - 3 * clarity
+  - passive scrying (always on), scaling from radius 2 at 4* to radius 4 at 6* (rough idea suggested by mdonais)
+    - could present technical problems with autoexplore but does not do any worse than vaults with transparency
+- Abandon:
+  - All cursed items SHATTERED.
+  - Plus the rest of Ash wrath.
+
+
+### Pre-implementation notes synthesis
 
 - Conduct: cursing slots
   - Every so often get a choice of 2-3 slots to curse
