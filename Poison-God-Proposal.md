@@ -12,13 +12,13 @@ On worship, Ithoriphede strips away the player's rPois and/or poison immunity (i
 
 Likewise, Ithoriphede prevents potions of curing from curing poison. (They can still heal and get rid of confusion.) This prevents players from using them as mega-healing potions later on, and it has to apply at 0* to prevent weird piety disincentives (drop your piety quickly to avoid dying!)
 
-It's unfortunate for a god to start out 'worse than atheist', though there are a limited number of characters that have rPois early on. Still, we'll need the 1* effect to be good to compensate.
+Finally, the flagship passive kicks in here. A fraction of incoming non-poison damage the player takes turns into poison - initially 50%, ramping up to 100% of damage at max piety. This is slightly good inherently, since it lets players regen a bit before the damage hits, but it's also useful for the god's abilities.
+
+It's unfortunate for a god to start out mostly 'worse than atheist', though there are a limited number of characters that have rPois early on. Still, we'll need the 1* effect to be good to compensate.
 
 ### 1*
 
-The flagship passive kicks in here. A fraction of incoming non-poison damage the player takes turns into poison - initially 50%, ramping up to 100% of damage at max piety. This is slightly good inherently, since it lets players regen a bit before the damage hits, but it's also useful for the god's abilities.
-
-Speaking of which, Ithoriphede's first active ability is also unlocked at 1*. Expel Venom (name TBD) consumes all poison currently in the player's system (reducing their HP to the point shown on the HP bar) and uses it to power an attack, scaling in strength with the amount of poison used and the player's Invocations.
+Ithoriphede's first active ability is unlocked at 1*. Expel Venom (name TBD) consumes all poison currently in the player's system (reducing their HP to the point shown on the HP bar) and uses it to power an attack, scaling in strength with the amount of poison used and the player's Invocations.
 
 Piety cost of the active should be very low to nil - we want this to be something the player uses very often. Details of the attack TBD - could be Poison Arrow, Venom Bolt, a smitey venom attack, or an untargeted attack of some kind (eg AZ targeting). Since we want this used heavily, the latter might be best.
 
