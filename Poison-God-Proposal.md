@@ -52,7 +52,17 @@ Abandoning Ithoriphede immediately applies all poison as damage to you, meaning 
 
 Lasty suggested that we don't actually need to use poison here. Quoting:
 
-    The interaction with actual poison might be ungood -- it might be better to use a not-poison that works similarly so that you can implement it in the way that works best for gameplay. Overloading poison means this god could unhelpfully 1) make player seek/avoid rPois to game the god's powers; 2) encourage the player seek self-poisoning and/or lure poisoning monsters into specific situations; 3) make it hard to adjust poison mechanics w/o also changing this god's power level, or hard to change god's power level w/o impacting poison mechanics, or force special-casing all poison while under this god, making it all more/less impactful.
+    The interaction with actual poison might be ungood --
+    it might be better to use a not-poison that works similarly
+    so that you can implement it in the way that works best for
+    gameplay. Overloading poison means this god could unhelpfully
+    1) make player seek/avoid rPois to game the god's powers;
+    2) encourage the player seek self-poisoning and/or lure poisoning
+    monsters into specific situations; 3) make it hard to adjust
+    poison mechanics w/o also changing this god's power level, or
+    hard to change god's power level w/o impacting poison mechanics,
+    or force special-casing all poison while under this god,
+    making it all more/less impactful.
 
 It's true that the god might be simpler if you just get a "damage taken" resource (displayed as a numerical status ala Flay) that ebbs over time and that you can spend as a resource. That would certainly interact with fewer of the game's systems, for better or worse. I don't currently have a decisive opinion on this.
 
