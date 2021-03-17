@@ -75,3 +75,7 @@ Death by poison might feel really bad if you can see death coming but absolutely
 ## Offensive Venom vs Self-Venom
 
 This design has gone very hard into the poison aspect, but you can imagine taking another path with the core idea ('damage to you turns into poison') that doesn't also involve poisoning monsters.
+
+## Deep Dwarf Damage Shaving
+
+We'd need to do some work to avoid deep dwarves 'double dipping' on normal damage shaving + poison psuedo-damage-shaving. A headache...
