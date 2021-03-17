@@ -66,6 +66,8 @@ Lasty suggested that we don't actually need to use poison here. Quoting:
 
 It's true that the god might be simpler if you just get a "damage taken" resource (displayed as a numerical status ala Flay) that ebbs over time and that you can spend as a resource. That would certainly interact with fewer of the game's systems, for better or worse. I don't currently have a decisive opinion on this.
 
+A theme for this approach could be something like 'God of Suffering', with Pain(x) being the resource you get for having taken damage. (Though the overlap with the brand isn't ideal...)
+
 ## Death By Poison
 
 Death by poison might feel really bad if you can see death coming but absolutely can't do anything about it. Not sure what the best solution is here (other than not using poison, as above). We could make poison never actually kill you under this god (only reduce you to 1 hp) and/or make the "turn damage into poison" effect stop working when you already have enough poison to drop you to 1 hp?
