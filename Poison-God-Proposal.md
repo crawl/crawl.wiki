@@ -79,3 +79,22 @@ This design has gone very hard into the poison aspect, but you can imagine takin
 ## Deep Dwarf Damage Shaving
 
 We'd need to do some work to avoid deep dwarves 'double dipping' on normal damage shaving + poison psuedo-damage-shaving. A headache...
+
+# Lasty's Alternate Suggestion
+
+All abilities deal non-typed damage.
+0: damage into poison
+1: toggle-able ability that spends your stacked poison as an irradiate-type short-range AOE when you hit an enemy in melee. Scales from light to moderate damage based on Invo, no piety cost.
+2: active ability: pull enemy near you and stun it, take some self-damage, light piety cost. 
+3: active ability: Current 1* ability.
+4: poison damage procs half as fast on you.
+5: transform if you die.
+
+On death, come back as poison lich. Can no longer drink or read. Health is reduced by 30%.
+1: AOE range goes to 2, damage scales from moderate to heavy.
+2: stun length and self-damage doubled.
+3: damage increased, piety cost increased.
+4: poison damage procs 1/4th as fast on you.
+5*: passive: when damaged by an enemy, deal damage proportional to current poison level to all enemies in LOS.
+
+Perhaps there could be a heal-on-kill for the poison lich form, though that steps on Makhleb . . .
