@@ -25,16 +25,10 @@ Features which might be considered for future versions but are not realistic tar
   - **Remove pan tags** and make DEPTH: actually work instead, for inter-branch coding consistency.
   - **Adjust vault placement code and level transparency** to reduce <del>loading time and</del> levels/given vaults veto'd due to placement code rather than vault design.
   - **Full all-vaults review** (Lair done for 0.21)
- 
-## Permanent and temporary allies ##
-  - Smarter handling of missiles.
-  - (Beogh) bless allies with random resistances.
-  - (Beogh) Named follower menu, Recall named followers?
 
 ## Melee balance ##
   - **Nerf all weapon speed** to shut down weapon skill magic numbers. They all reach min delay at skill 27.
     - Note that thorough discussion ([thread](https://crawl.develz.org/tavern/viewtopic.php?f=8&t=5148)) showed that a lot of careful weapon stat re-balancing would be needed with this to not make two-hand weapons grossly overpower one-handed weapons.
-  - **Increase the effect of stats**
 
 ### Balance tools ###
 One of the first two is needed before any serious weapon and fighting rebalance. The rest would be convenient.
