@@ -1,7 +1,7 @@
 Features which might be considered for future versions but are not realistic targets for the next release. Features from here can be moved to development plans if interest is shown by devs or after further discussion/planning.
 
 ## Monsters ##
-  - **Immobile monster redesign**: Deal with out-of-LOS attacks / completely safe attrition / completely ignoring almost all uses
+  - **Immobile monster redesign**: Deal with out-of-LOS attacks / completely ignoring almost all uses.
 
 ## Branches ##
   - Smoothen excessively sharp difficulty jumps between branches and their ends (Shoals, Elf, other branches?)
