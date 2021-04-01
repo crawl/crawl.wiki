@@ -5,7 +5,6 @@ Features which might be considered for future versions but are not realistic tar
 
 ## Branches ##
   - Smoothen excessively sharp difficulty jumps between branches and their ends (Shoals, Elf, other branches?)
-  - **Differentiate D and Vaults monster sets** more (remove orc bands?)
   - **Ziggurat variety**: 
     - Occasionally, scaled with depth, spread out monsters and loot around the border and start in the center to nerf mass-conjurations abuse
     - increase floor variety, increase other strategy viabilities
@@ -57,11 +56,3 @@ One of the first two is needed before any serious weapon and fighting rebalance.
 
 ## Other ##
   - Try to teach tactics in tutorials?
-
-## Gods ##
-List compiled by dpeg.
-
-  - Minor changes
-    - **Okawaru gifts**: more rarely, better quality (no duds), temporary and duration can be increased (up to permanency) if used properly in battle
-    - Lugonu piety revamp: give much bonus piety for desecrating altars to other gods (this can replace some of killing and/or corpse piety); wraths to add up
-    - Dithmenos: discuss (1) xp gain for spotting monsters and (2) bonus piety for kills with unaware target (stabbing but also conjurations)
