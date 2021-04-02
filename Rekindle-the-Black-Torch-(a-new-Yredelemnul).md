@@ -51,7 +51,18 @@ Carry the black torch! Rouse the idle dead!
 
 Since piety is just a proxy for zombie count, Yred abilities are priced in zombies. (Flavour: you offer up your harvest to the glory of the Dark god.)
 
-- 0\* or 1\* Recall. For the Enslaved Soul/QoL within the level/Does have some cool tactical uses with repositioning slow Zs
-- 3\* Light the Black Torch. Exchange some zombies for a temporary Yred gift (summon duration 6, quality scaled with Invo).
-- 4\* Drain Life. 
-- 5\* Enslave Soul. Should be rather expensive zombie-wise (all of them?), kind of a "challenge a monster without your horde to keep their soul" vibe. Works the same as the current Enslaved Soul.
+- 0\* Recall. For the Enslaved Soul/QoL within the level/Does have some cool tactical uses with repositioning slow Zs. This ability isn't the shine at 0\*, the passive reaping is the exciting thing.
+
+- 3\* Light the Black Torch. Exchange some zombies for a temporary Yred-gift-monster (summon duration 5 or 6, quality scaled with Invo). This was written with the assumption that zombies would be permanent, so what follows doesn't quite make sense if the zombies are temporary. This ability is a trade: sacrifice part of the permanent momentum built up for the floor for a shorter-lived but more concentrated bit of force. Plus, allied bone dragons and profane servitors are cool and it would be a shame to lose them.
+
+- 4\* Drain Life. This doesn't fit as well with the zombie/allies/sombie powered allies and maybe there's something better to put here. Moderate zombie cost.
+
+- 6\* Enslave Soul. Should be rather expensive zombie-wise (all of them?), kind of a "challenge a monster without your horde to keep their soul" vibe. Works the same as the current Enslaved Soul, and can follow the player around through levels and all that. Unlocking an Enslaved Soul would make for a "bridge" point in a Yred game, where the player has been able to make a strong enough momentum run to reach 6\* piety, and then finish off a big tough good enslave target alone. Once achieved the Enslaved Soul will make it easier to get a momentum play off the ground.
+
+## Alternate Recall
+
+The recall ability could only be available for and work on an Enslaved soul, since it's the only interlevel traveling ally. In this case it would not be a 0* ability but added when the player was keeping an Enslaved Soul around. Within a single floor this could mean being separated from allies by a teleport, but would solve any remaining issues with recall timing.
+
+## Other notes
+
+The whole design is very sad in places without zombies. Tough, those aren't good places to have brought the black torch. Use your Enslaved Soul friend and fight through. 
