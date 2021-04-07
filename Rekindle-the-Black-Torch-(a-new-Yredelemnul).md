@@ -43,7 +43,7 @@ This design sketch centers around a "medium-scale" alternative piety system filt
 Carry the black torch! Rouse the idle dead! Thanks to sdynet for the initial suggestion that zombies be used for an alternate piety system.
 
 - Yredelemnul grants passive reaping of the living, with reaping chance scaling on invocations skill. Zombies reaped in this way are either permanent^\* or have a summon duration of 6. Permanent (or very long lived) allies are easier to snowball with than Necromancy magic; their types are restricted, so the player will only be able to treat them as supplements.
-- Yredelemnul piety is proportional to the (number of | total hd of | some other function of) zombies (on the level | in sight). Zombies on the level is easier here from the point of view of quality of life and minimizing ally shuffling micromanagement. However, zombies in sight promotes different tactics (seek open areas with long nightlines).
+- Yredelemnul piety is proportional to the (number of | total hd of | some other function of) zombies in sight. Zombies on the level is easier from a micromanagement point of view but incentivizes leaving them in a closet most of the time. Zombies in sight also has significant tactical implication, working much better out in the open.
 - Abilities cost zombies, so there's a tradeoff between raw snowball power and using the abilities.
 - **Zombies expire when you leave the level** this should be the case even if they are otherwise permanent. The momentum doesn't last and the new level starts fresh each time.
 
@@ -57,7 +57,7 @@ Since piety is just a proxy for zombie count, Yred abilities are priced in zombi
 
 - 3\* Light the Black Torch. Exchange a moderate collection of zombies for a temporary Yred-gift-monster (summon duration 4 or 5, quality scaled with Invo). This was written with the assumption that zombies would be permanent, so what follows doesn't quite make sense if the zombies are temporary. This ability is a trade: sacrifice part of the permanent momentum built up for the floor for a shorter-lived but more concentrated bit of force. Plus, allied bone dragons and profane servitors are cool and it would be a shame to lose them.
 
-- 4\* Drain Life. This doesn't fit as well with the zombie/allies/sombie powered allies and maybe there's something better to put here. Moderate zombie cost.
+- 4\* Drain Life. This doesn't fit as well with the zombie/allies/sombie powered allies and maybe there's something better to put here. Moderate zombie cost. Also heals an enslaved soul (if you have one and its in sight).
 
 - 6\* Enslave Soul. Should be rather expensive zombie-wise (all of them?), kind of a "challenge a monster without your horde to keep their soul" vibe. Works the same as the current Enslaved Soul, and can follow the player around through levels and all that. Unlocking an Enslaved Soul would make for a "bridge" point in a Yred game, where the player has been able to make a strong enough momentum run to reach 6\* piety, and then finish off a big tough good enslave target alone. Once achieved the Enslaved Soul will make it easier to get a momentum play off the ground. 
 
