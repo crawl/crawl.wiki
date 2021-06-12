@@ -88,6 +88,10 @@ All scrollable screens accessed through `?` should be searchable through `^F` in
 
 # Targeter
 
+## Use `L` to display the line of sight of the targeted monster
+
+Currently, players curious about the line of sight of a given enemy (for the purposes of breaking it or what have you) use travel exclusions to get a display of LOS. This works (except in the abyss) but is a clunky hack and should instead be offered as a real feature.
+
 ## Display relevant information when targeting
 
 Progress has been made on this front, with hex chance displaying, needle chance, and pacification chance (or immunity) shown in the targeter. This should be generalized to display other resists and immunities as relevant.
