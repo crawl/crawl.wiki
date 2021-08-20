@@ -12,11 +12,11 @@ This is a list of tasks that generally need to be completed for any release to h
   * **Release schedule**
   * **Mantis administration** - closing and/or fixing hundreds of old bugs and FRs
 
-## Tasks for completion 
-These are features not yet int trunk which have which should have a simple path to implementation and where there isn't any known disagreement of the benefits. If any of these turn out to be more complicated or warrant more discussion, they can be moved to the Under Consideration section.
-
 ## Testing and feedback 
 These are features which have been implemented in some fashion and are in trunk builds for testing / feedback / polishing. They are likely to be included in the release if they are ready by that stage.
+
+## Tasks for completion 
+These are features not yet int trunk which have which should have a simple path to implementation and where there isn't any known disagreement of the benefits. If any of these turn out to be more complicated or warrant more discussion, they can be moved to the Under Consideration section.
 
 ## Under Consideration 
 These features are not yet in trunk but are being actively worked on or considered by one or more devs (but still may not make it into the next release or any release for that matter).
