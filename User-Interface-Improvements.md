@@ -43,6 +43,8 @@ Accuracy, Damage, and Speed would be skill and stat adjusted. Speed can be displ
 
 The base damage and accuracy numbers are provided, and a spoiled player can look up the (complicated) formulas. Players regularly ask questions about "which weapon is better" and more regularly get misled by weapon plus, artifact status, &c. Some of this can be learned with experience, but the process is slowed by the game being obtuse here.
 
+Part of the game's obtuseness is impacted by the nature of the damage formula: it is not a simple dice distribution, but a product of uniform distributions. See the discussion in [issue 2007](https://github.com/crawl/crawl/issues/2007) for some concrete examples of the challenges in clearly summarizing the behavior of this random variable in a way that helps the player make a good decision.
+
 # Map, overview, and travel
 
 ## More verbose travel stop messages *Accessibility Improvement*
