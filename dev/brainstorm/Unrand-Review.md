@@ -16,7 +16,8 @@
   - At least one needs the above and rebalancing, but there may be others that are too strong presently.
 
 ## Reworks
-For unrands that need a rework of their central ideas due to being uninteresting or too weak.
+
+For unrands that need a rework of their central ideas due to being uninteresting or too weak. Historical reworks are preserved here to help brainstormers get an idea of what is an appropriate revision.
 
 ### Completed in 0.22
 
@@ -44,7 +45,7 @@ For unrands that need a rework of their central ideas due to being uninteresting
 
 - *the Elemental Staff* Make it an enhancer to all elemental schools. Implemented by sdynet
 - *Bloodbane* and *Leech*:
-  - (kate) Both are +8 demon blades - they've now been merged to have Leech's always-effective vampiricism and Bloodbane's */+Rage.
+  - (kate) Both are +8 demon blades - they've now been merged to have Leech's always-effective vampiricism and Bloodbane's \*/+Rage.
 - *boots of the Assassin*:
   - (kate) The flavour for these doesn't really feel right on a pair of boots. Turned them into a hat (hood of the Assassin), although this does mean there are now no unrand boots, and a lot of unrand hats.
 - *Maxwell's etheric cage*
@@ -60,10 +61,25 @@ For unrands that need a rework of their central ideas due to being uninteresting
 - *cloak of Starlight*: Dazzles monsters on dodge, on contrast to the on-hit effects of the other two randart cloaks
 - *Sword of Power*: Fires an energy bolt in the direction of your attack with chance to activate based on your HP%, and to only activate when actually swinging at a monster, not at empty space.
 
+### Completed in 0.27
+
+- *The amulet of the Air*: loses the EV bonus, becomes an Air enhancer
+- *the Wrath of Trog*: extends berserk (like bloodlust) and gains Rampage, as
+  well as berserk penalties on swap.
+- *the Robe of Folly*: permanent brilliance, Int +8, and +4 enchant, sets
+  willpower to 0.
+
+### Completed in 0.28
+
+- *the hat of the bear spirit*: now \*Rage, doubles berserk HP bonus, and
+  reduces slow duration
+- *the ring of the Mage*: now grants Archmagi and Wizardry, losing Will++ and
+  Int+3.
+
 ### Under Consideration
 
 - *Morg*:
-  - (ebering/mikee): Give it effective 1.5*Necro for its pain brand, and Harm. Remove the Int+5 and MR+. This is more in the 'interesting' direction than the 'good' direction, and considering the extent to which players dislike harm might even be bad.
+  - (ebering/mikee): Give it effective 1.5\*Necro for its pain brand, and Harm. Remove the Int+5 and MR+. This is more in the 'interesting' direction than the 'good' direction, and considering the extent to which players dislike harm might even be bad.
   - (gammafunk): Give it either miasma cloud on hit or a chance to summon a scarab on kill. This is more decisively good, (depending on the scarab chance could easily become too good). Sticks out slightly less as there are other cloud and summon unrands.
   - (boris): Something wacky with lichform. Specifically, when wielded it gives you uncancellable untransformable lichform. Nothing happens to undead. The unwield penalty for living characters is severe (no penalty for undead). Three possibilities are:
     - Never unwield. This probably introduces all sorts of weird bugs, or is maybe too severe.
@@ -88,19 +104,3 @@ We don't have any specific ideas for these yet.
 
 - *robe of Augmentation*
 - *captain's cutlass*
-
-## Fixes and Rebalancing
-These have a fine basic idea but may be too strong or have technical issues. 
-
-
-### Completed in 0.23
-
-- *Arc Blade*: Fix the bug pointed out by minmay, include proper handling of penance.
-- Some god conduct application and ally prompt work.
-- *storm bow*: Remove its flavour clouds.
-
-### Completed in 0.26
-
-- *ratskin cloak*: Nerf from `+Rats` to `*Rats` (rats on damage/hit)
-- *cloak of the Thief*: Nerf from `+Fog` to `*Fog` (fog on
-  damage/hit)
