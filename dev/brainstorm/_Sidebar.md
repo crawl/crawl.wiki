@@ -1,4 +1,5 @@
 - [[Home]]
 - [Guide and FAQ for contributing to crawl](https://github.com/crawl/crawl/blob/master/crawl-ref/docs/develop/contribution-process.md)
+- [[Wont Do|Won't Do]]
 - [[Current Brainstorming]]
 - [[Brainstorming Archive]]
