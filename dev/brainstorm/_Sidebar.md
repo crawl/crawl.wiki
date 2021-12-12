@@ -1,2 +1,4 @@
 - [[Home]]
-- [[Welcome to the brainstorm sidebar test]]
+- [Guide and FAQ for contributing to crawl](https://github.com/crawl/crawl/blob/master/crawl-ref/docs/develop/contribution-process.md)
+- [[Current Brainstorming]]
+- [[Brainstorming Archive]]
