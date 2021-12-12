@@ -1,0 +1,79 @@
+====== 0.6 Plan ======
+
+The (adjusted) 0.6 release target date is March 15, 2010.
+
+Please do not add major new features to this list. Do update this list with tasks already committed to for 0.6. Where possible, spell out details for items right here so that this page serves as a quick cheat sheet to look at the work remaining on 0.6.
+
+This page is not intended to replace Mantis for bug and feature tracking. Please also file issues tagged http://crawl.develz.org/mantis/tag_view_page.php?tag_id=9 0.6 target, so we can track whether something still needs to be done.  --- //user:rob 2009-12-07 08:11//
+
+==== Critical issues (release blockers) ====
+  * <del>Trove bugfixes.</del>
+  * <del>IOOD balance</del> (after the nerf, the spell seems good enough for release, in both ways)
+  * <del>Review and update tutorial</del>
+  * <del>Review and update documentation</del>
+  * <del>Review character choice recommendations, in particular for Wanderers.</del> (not necessary)
+
+==== Nice to have (0.6.1?) ====
+  * Better message for Elyvilon pacification. (???)
+  * Review vaults for loot that is no longer findable with magic mapping. Case in point: Cerebov loot. (Quick) solution: Add secret doors.
+    * A nicer way to handle this would be some hints that loot is hidden (some writing on walls hinting at great treasures). Technically, something like the scorch-marked statues or doors covered in writing should work. --- //user:rob 2010-03-08 16:43//
+    * I agree.  --- //user:dpeg 2010-03-08 17:12//
+  * Wizlab loot balance.
+
+==== Questionable ====
+  * shafts: dpeg's proposal mantis>702 is in partially, see also mantis>79
+  * mummies and the new anti-scum mechanisms (decreasing spawn rate, ood generation)
+  * dcss:brainstorm:god:cheibriados and dcss:feedback:god:jiyva
+  * old, tweaked gods (Vehumet and Kiku, both largely okay, but see Mantis>551)
+  * shields: new SH display; the new egos, there has been no feedback
+  * dcss:brainstorm:item:magical:amulets Stasis could need a better name, perhaps allow berserk with stasis, but without the haste/slow effects. Amulet of faith could also use a better name, and review of effects on god gifts.
+
+==== Finished ====
+  * <del>graveyard:water_creatures_overhaul#new_proposal_for_submergers</del> (kilobyte)
+  * <del>message window rewrite needs to be finished up http://crawl.develz.org/mantis/view.php?id=506</del> (rob)
+  * <del>new targeting http://crawl.develz.org/mantis/view.php?id=588</del> (haran)
+  * <del>dcss:feedback:acevsh_changes</del>
+  * <del>graveyard:speed_randomization</del>
+  * <del>(dcss:feedback:god:fedhas is in good shape</del>
+  * <del>Rods http://forums.somethingawful.com/showthread.php?threadid=3155652&userid=0&perpage=40&pagenumber=128#post371368099</del>
+  * <del>(Mantis>39)</del> (pointless)
+  * <del>shoals: <del>kraken, layout,</del> compare xp with swamp</del>
+  * <del>ranged combat, especially with the new AM mantis>41</del>
+  * <del>slime creatures</del>
+  * <del>ugly things</del> (finished? Or should they still cause mutation, more so in packs?)
+  * <del>a few more glyph remappings</del> (due)
+    * <del>elementals are especially problematic, but efreets, rakshasas, and ice beasts could stand looking at too (we can probably ignore I/R until 0.7)</del>
+    * <del>also, giant spores should move off of G and stop spawning in Slime</del>
+  * <del>targeting interface</del> (Haran)
+  * <del>^O screen</del> (Henry)
+  * <del>large clumps of uniques</del>
+  * <del>Use autoexplore stoppers for new fog generator vaults (Eino & dpeg)</del>
+  * <del>autoexplore should treat submerged monsters (~) like it did fish in 0.5 (can walk/explore with ~ in sight, but don't step next to it)</del>
+  * <del>Refinements to Ctrl-O screen:</del>
+    * <del>Indicate branch entrance ranges when you've explored within the branch entrance range but haven't discovered the entrance yet. As an example: print the "Temple: D:4-7" (etc.) in darkgrey; collected after the branches you already found.</del>
+  * <del>Execute lua after levels have been generated: SFTracker>2831931</del>
+  * <del>Message window and "more" option defaults</del>
+  * <del>dcss:feedback:labyrinth We really should enlighten players entering labyrinths about the rules</del>
+  * <del>Make sure the_teleporter and ice_statue_garden_001 look sensible in tiles (Eino)</del>
+
+==== Postponed ====
+  *  Armour, Dodging, Stealth training should no longer depend on heavy/light distinction
+  * dcss:brainstorm:species:demonspawn_brainstorming (sorear has a plan)
+  * noise system overhaul
+  * re-add divinations in the form of items/god (removal of spell divinations is already in)
+  * implicit weapon swapping for butchery
+  * stat death removal
+    * I think we can safely postpone this last point until 0.7. --- //user:jpeg 2010-01-28 23:43//
+  * Refinements to Ctrl-O screen:
+    * Use colours to differentiate between altars that are reachable to the player and altars that are discovered but unreachable through normal travel. This will need changes to the travel cache to efficiently answer reachability questions for arbitrary points on other levels. [This one is harder any may have to wait.]
+  * Further tweaks to Silver, chaos and Zin (keskitalo)
+  * there are still various issues involving the change to allow items to survive deep water, this should be looked at (sorear?)
+  * Unnerf greater naga. The nerf of the player spell has also hit greater naga, who now do significantly less damage against players with PR. ##crawl-dev proposal: Replace their Venom Bolt with IOOD, after that has been finalized.
+    * I am against this: IOOD is extremely powerful and deadly, and this would be a massive buff rather than a simple unnerf.  --- //user:due 2010-01-31 07:35//
+      * The idea was to see to IOOD balance first, and then consider it.  --- //user:rob 2010-01-31 09:13//
+
+==== Discussion ====
+  * Demonspawn, noise and divinations, already having been started, absolutely need to be done in 0.6, whereas butchery would be nice to have. --- //user:jpeg 2010-01-28 23:43//
+    * They might have already been started, but they aren't really in a position where they are broken in their current form (although demonspawn could probably use a little tweaking). In particular, I don't think there was ever any meaningful progress made with noise, and I think most people have agreed that the game is fine without divinations for now. I don't think a March 1 release would be reasonable if we added these things back in, and it's been quite too long without a release already.  --- //user:doy 2010-01-28 23:49//
+    * I don't think a March 1 release is reasonable anyway, what with e.g. the AC changes requiring major testing and tweaking. Lots of tiles stuff still missing, too. Also, I was under the (apparently false) impression that noise had become more important. Most importantly, I don't like delaying the divination items (what about a detect monster scroll?), though I do agree that a new god (even if we get it tomorrow) should be postponed since we already have our plates full with Chei, Jiyva and Fedhas. --- //user:jpeg 2010-01-30 00:13//
+      * Noise was going to become more important with things like the thief god, but that hasn't happened yet. It might still be able to use a bit of testing out for casters and such, but I haven't noticed any serious flaws with it in general. As for divinations, I haven't missed it at all; I'm not really even convinced divination items will ever be necessary (although the god looks like it has the potential to be cool).  --- //user:doy 2010-01-30 01:18//

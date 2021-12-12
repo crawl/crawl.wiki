@@ -1,0 +1,87 @@
+==== 0.9 Plan ====
+This is a preliminary and incomplete planning. Devs, feel free to add things you'd like to see in 0.9 or from your personal todo list. --- //[[user:galehar]] 2011-05-06 17:05//
+
+=== Urgent ===
+Those changes have a big impact on balance. We should do them as soon as possible so we have time to play-test and balance them.
+
+  * <del>[[dcss:brainstorm:skills:experience_system|Smoother skill costs]]</del>. Done.
+  * <del>[[dcss:brainstorm:mutation:hp|Racial/Fighting HP rebalance]]</del>. Done.
+  * <del>[[dcss:brainstorm:skills:training|Manual skill training]]</del>. Done.
+  * <del>[[dcss:brainstorm:god:ashenzari#plan_for_09|Ashenzari's skill boost]]</del>. Done.
+  * <del>Nerf berserkers (nearly thrice as many wins in T0.8 as the 2nd most popular class!)</del> Done.
+  * <del>Nemelex should never give piety for useless items</del>. (Revelant since useless scrolls and potions now have shop prices of 10-20). Done.
+  * <del>[[dcss:brainstorm:dungeon:orbrun#priorities|Spice up the orb run]]</del>. Done.
+
+=== Outstanding bugs ===
+  * Lots of the spellcasting code was recently refactored, keep an eye out for bugs this introduces.
+  * Open [[https://crawl.develz.org/mantis/search.php?project_id=1&handler_id=-2&severity_id=70&sticky_issues=off&sortby=last_updated&dir=DESC&hide_status_id=80|crash bugs]].
+    * [[Mantis>4216]] seems to be related to using Step from Time when being attacked by a reaching weapon?
+    * <del>[[Mantis>4197]]</del> fixed.
+    * <del>[[Mantis>4339]]</del> fixed.
+    * <del>Wand identification failure: [[Mantis>4306]]</del>.
+  * <del>Wget requirement for building on Windows: [[Mantis>4335]]</del>.  Not a bug.
+
+=== Spells ===
+  * <del>Remove berserk rage</del>. Done.
+  * <del>Remove or [[dcss:brainstorm:background:crusader|rework Crusader]]</del>. Done - Skalds are now in.
+  * <del>Move silence to hexes</del>. Done - weapon brands remain as charms.
+
+=== Tutorial ===
+  * <del>Update tutorials for 0.9-specific changes</del>: [[Mantis>4351]]. Done, but there's still room for improvements so I'm leaving the Mantis issue open.
+
+=== Documentation ===
+  * <del>Update the changelog</del>. Done.
+  * Check manual for out-of-date information.
+    * Wiki reST document has been been [[dcss:manual:rest|updated]] by elliptic and added to the build, needs to have the text and html documents built from reST.
+
+=== Dungeon ===
+  * Fix shaft exploits ([[Mantis>3200]]).
+  * <del>Disable feature mimics</del> (with [[dcss:brainstorm:monster:creatures:existing_monsters#mimic|new feature mimics]] possible for later versions). Done.
+
+=== Interface ===
+  * <del>Implicit butchering</del>. Done.
+  * <del>(D)rop last picked up</del>. Done.
+  * <del>Tiles: fix halos not displaying correctly, missing information compared to console versions ([[Mantis>3998]])</del>.
+
+=== Merging ===
+  * <del>Webtiles: some bugfixes still need to be merged</del>. Done, from edlothiol's merge request.
+
+==== Future versions ====
+Proposed features and changes that have been deferred to 0.10 or later.
+
+=== God wrath ===
+  * Use a formula based on XP gained and exploration (instead of time) for expiration. No waiting out in the temple. Maybe also use it for scaling the strength of the wrath.
+
+=== Endgame ===
+  * Scale Abyss difficulty with time passed there. Pan will come later.
+
+=== Spells ===
+  * Nerf spellcasting by removing its effect on spell power (both for manual skill training and charms nerf).
+    * dubious, considered a bad idea by a good part of people
+  * Make cloud effects dependent on spell power. Cap mephitic at 100 and evap at 50. Make mutagenic clouds resistible.
+    * Another nerf for MC is to relate number of cloud glyphs to power (plus randomisation, perhaps).
+  * Make the spell power affect the effectiveness of charm spells, not only the duration. For some spells (rmsl and dmsl for example), make charms only affect duration and the secondary school affect effectiveness, like ozocubu's armour.
+  * Make hexes more usable by temporarily reducing MR (monster only or also on the player?).
+
+=== Interface ===
+  * Toggle autopickup of individual item types from the known item screen [[Mantis>4238]].
+  * Tiles: better map mode (full screen with minimap in the corner, buttons for stairs and portals, zoomable).
+
+=== Misc ===
+  * Make distilled mutation potions unstable (degrade into a random bad potion after a while). <del>Also reduce mutagenic corpse drop</del>. Done.
+  * [[dcss:brainstorm:mutation:eating|Vintermann's food reform]]. 
+  * [[dcss:brainstorm:effect:poison|Make rP only 90% effective]].
+  * Allow player in the arena. Give it a save file and the player is controlled with autofight. Will help with future fighting balance.
+  * Add the possibility to translate the game easily (I would make an german translation file, if possible).  --- //[[user:ToBeFree]] 2011-06-05 16:26//
+    * This would be a massive project, but doable.  There's a preliminary plan.  Note that unlike most programs and graphical games, Crawl operates mostly in text (even in tiles), and there's a lot of grammar, which is nowhere as easy to translate as static messages.
+  * Solve bubbles connectivity by generating inter-level when falling through a shaft?
+
+=== AI ===
+  * Polish ranged AI.
+  * Take into account damage from clouds when pathfinding.
+
+=== Merging ===
+  * [[dcss:brainstorm:combat:fight_rewrite|Fighting rewrite]].
+  * Octopodes?
+    * Not for 0.9, although we might have it in 0.9 trunk (Shoals-like).
+  * Demons branch (tweaks to demon tiers and abilities, abjuration, monster summoning).
