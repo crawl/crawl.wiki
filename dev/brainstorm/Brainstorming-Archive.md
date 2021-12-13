@@ -6,7 +6,7 @@ Ideas that have been implemented (in some form, not necessarily the last draft o
 
 - [[Acquirement Reform]]
 - [[Ashenzari brainstorm]]
-- [[Boulder Beetled Redux]
+- [[Boulder Beetled Redux]]
 - [[Charms Overhaul]]
 - [[Dithmenos shadow step changes (Done in 0.22)]]
 - [[Fedhas Rework]]
