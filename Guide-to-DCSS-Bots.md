@@ -1,16 +1,26 @@
-[DCSS](http://crawl.develz.org/) has several online bots available to look up information about game topics and statistics for games played online. The main bots are Sequell (LearnDB and online game tracking), Gretell (monster information), and Cheibriados (git commit lookup) and are accessible via [Libera IRC](https://libera.chat/). Additionally, there are bots that relay commands to the IRC bots available from WebTiles chat, Discord, and for Twitch chat.
+[DCSS](http://crawl.develz.org/) has several online bots available to look up information about game topics and statistics for games played online. The main bots are:
+
+* **Sequell** Provides access to LearnDB, a user-contributed database of game knowledge as well as online game tracking and statistics
+* **Gretell** Monster information lookup for current and previous versions.
+* **Cheibriados** Git commit lookup.
+
+These bots are accessible via [Libera IRC](https://libera.chat/). Additionally, there are bots that relay commands to the IRC bots available from WebTiles chat, Discord, and for Twitch chat.
 
 ## Resources to use before querying a bot
 
-### Game information
+Crawl has extensive in-game information that improves in quality and detail with each release. In most cases, you can find sufficient details in-game: 
 
-Crawl has extensive in-game information that improves in quality and detail with each release. In most cases, you can find 
-
-* Use `?/` to look up information about monsters, items, spells, gods, statuses, etc from the game screen. In most cases
+* Use `x` then `v` to see details about on-screen monsters, items, and terrain.
+* Use `i` to pull up inventory and  inventory items.
+* Use `I` to see details about memorized spells. Use `M` and then `!` to see details about spells in your library.
+* Use `a` then `*` then `!` to see details about your abilities.
+* Use `A` to see details about your mutations.
+* Use `^` to look up information about your current god.
+* Use `?/` to look up information about any monsters, item, spells, god, statuses, and more.
 
 ### Online game statistics and tracking
 
-Online games are tracked from [CAO Scoring](http://crawl.akrasiac.org/scoring/index.html). To see statistics for your online games, visit the URL below after replacing `<name>` with your account name in all lower-case:
+Online games are tracked for all official servers from [CAO Scoring](http://crawl.akrasiac.org/scoring/index.html). To see statistics for your online games, visit the URL below after replacing `<name>` with your account name in all lower-case:
 
 `http://crawl.akrasiac.org/scoring/players/<name>.html`
 
@@ -45,31 +55,22 @@ See `??learndb` for other ways to read the topics. You can only edit the LearnDB
 
 ### Online game tracking and statistics
 
-Use the `!lg` command to see details from completed games:
+Use the `!lg` command to see details from completed games. For instance, your last game, and the last game where you died at XL 17 or higher:
 
     !lg
     !lg . splat
 
-Use the `!lm` to see milestones from completed or in-progress games:
+Use the `!lm` to see milestones from completed or in-progress games. For instance, the last time you found a rune:
     
     !lm . rune
 
-For beem, Cerebot, and LomLobot, the variable `$chat` is set to a string you can use to query for everyone in chat:
+For beem, Cerebot, and LomLobot, the variable `$chat` is set to a value containing the names of people in chat. For example, the win rates of chat players for non-quit games from the last two stable versions, sorted by win rate:
 
-    !lg $p
     !lg $chat recent !boring s=name / won o=%
 
+For Cerebot and LomLobot, `$chat` will have every non-bot chat user who's sent a message in the last hour. For beem, it's every non-bot chat user.
+
 See `??listgame_examples` for more examples and `??lg` and `??lm` for further details.
-
-#### FooTV
-
-You can watch ASCII recordings of games played on servers that support them (all but cpo):
-
-    !lm . orb -tv
-
-Add `-ttyrec` to a query to get the set of relevant ttyrec file URLs
-
-  See `??footv` and `??ttyrec` for further details.
 
 ##### Morgues and in-progress game dumps
 
@@ -109,18 +110,27 @@ Add `-ttyrec` to a query to get the set of relevant ttyrec file URLs
   see documentation for commands with help documentation available.
 
 
+#### FooTV
+
+You can watch ASCII recordings of games played on servers that support them (all but cpo). Add `-tv` to any `!lg` or `!lm` query to watch playback on FooTV. For example, to watch the last time you picked up the Orb of Zot and to watch the last time you died in Zot:
+
+    !lm . orb -tv
+    !lg . zot -tv
+
+Click the link shown in the output to watch playback in your browser. Use `-ttyrec` to a query to get the set of relevant ttyrec file URLs if you'd like to use a ttyrec player to watch them on your computer. See `??footv` and `??ttyrec` for further details.
+
 ##### Git commit lookup
 
-  Look up commits in the official crawl github repository by commit or branch:
+Use `%git` to look up commits in the official crawl github repository by commit or branch or by search. For example
 
-        %git 0a147b9
-        %git stone_soup-0.17
+    %git 0a147b9
+    %git stone_soup-0.17
 
-  Search for the most recent commit matching a string:
+Search for the most recent commit matching a string:
 
-        %git HEAD^{/Moon Base}
+        %git HEAD^{/orb}
 
-  Search for the n-th most recent commit matching a string:
+Use the `!gitgrep` to simplify searching for prior matches. For example, the Search for the n-th most recent commit matching a string:
 
         !gitgrep 2 moon troll
 
