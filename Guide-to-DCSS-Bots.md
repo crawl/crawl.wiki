@@ -1,110 +1,73 @@
-[DCSS](http://crawl.develz.org/) has several online bots available to look up information about game topics and online game statistics. The main bots are Sequell (LearnDB and online game tracking), Gretell (monster information), and Cheibriados (git commit lookup) and are accessible via Libera IRC. Additionally, there are relay bots available from WebTiles chat (beem), Discord (Cerebot), and Twitch chat (LomLobot).
+[DCSS](http://crawl.develz.org/) has several online bots available to look up information about game topics and statistics for games played online. The main bots are Sequell (LearnDB and online game tracking), Gretell (monster information), and Cheibriados (git commit lookup) and are accessible via [Libera IRC](https://libera.chat/). Additionally, there are bots that relay commands to the IRC bots available from WebTiles chat, Discord, and for Twitch chat.
 
 ## Resources to use before querying a bot
 
 ### Game information
 
-Crawl has extensive in-game information that improves in quality and detail with each release. Use `?/` to look up information about monsters, items, spells, gods, statuses, etc from the game screen. In most cases
+Crawl has extensive in-game information that improves in quality and detail with each release. In most cases, you can find 
+
+* Use `?/` to look up information about monsters, items, spells, gods, statuses, etc from the game screen. In most cases
 
 ### Online game statistics and tracking
 
-Online games are tracked from [CAO Scoring](http://crawl.akrasiac.org/scoring/index.html). To see CAO's statistics for your online games, visit the URL below after replacing `<name>` with your account name in all lower-case:
+Online games are tracked from [CAO Scoring](http://crawl.akrasiac.org/scoring/index.html). To see statistics for your online games, visit the URL below after replacing `<name>` with your account name in all lower-case:
 
 `http://crawl.akrasiac.org/scoring/players/<name>.html`
 
 ## Accessing the bots
 
-* **IRC** You can query the bots from [Libera IRC] in the channel `#crawl` or by sending a PM to the bot itself. PMs to Sequell will have output unabridged. Changes to LearnDB can be made from `#crawl` or `#crawl-sequell`.
+* **IRC** You can query the bots from [Libera IRC](https://libera.chat/) in the channel `#crawl` or by sending a PM to the bot itself. PMs to Sequell will have output unabridged. Changes to LearnDB can be made from `#crawl` or `#crawl-sequell`.
 
-* **WebTiles chat** You can have beem join your WebTiles chat whenever you start a session. To get beem
+* **WebTiles chat** If you play on official servers CAO, CBR2, CUE, CPO, CXC, or LLD, you can subscribe to **beem** to have it join your WebTiles chat whenever you start a session. To get beem, find an online user from the WebTiles lobby that already has the bot in their chat and type `!subscribe`. You can sort users by number of spectators in the WebTiles lobby, and beem will also join the chat of whichever user has the most spectators.
 
-* **Discord** You can query Cerebot in the [Roguelikes Discord](https://discord.gg/GBQaq4vsQS) and the [CUE server Discord](https://discord.gg/rfTtXW3). Please limit queries in the DCSS channels  and via Discord direct message
+* **Discord** You can query Cerebot in the [Roguelikes Discord](https://discord.gg/GBQaq4vsQS) and the [CUE server Discord](https://discord.gg/rfTtXW3). Please limit bot queries in the DCSS channels to things you'd like to discuss with the channel. For arbitrary queries, use the dedicated bot channels (`#bot-commands` on Roguelikes Discord) or direct message Cerebot. Direct messages to Cerebot have the benefit of unabridged output.
 
-* **Twitch chat** You can have [LomLobot](https://twitch.tv/lomlobot) join your channel's chat if you stream games of DCSS. 
+* **Twitch chat** If you stream games of DCSS on Twitch, you can have [LomLobot](https://twitch.tv/lomlobot) join your channel's chat. Check the [About](https://www.twitch.tv/lomlobot/about) information on LomLobot's channel for more details.
 
 ## Querying the bots
 
-lookup up  
-WebTiles game chat and sends queries to the IRC knowledge bots. If you see beem
-spectating to a game's chat, you can type commands for any of the knowledge
-bots Sequell, Gretell, or Cheibriados to have beem return the results.
+### LearnDB
 
-This bot is available on the official servers CAO, CBRO, CPO, CUE, CWZ, and
-LLD. If you need to find beem on your server, look for the user with the most
-spectators, since the bot will automatically watch that game.
-
-When you see beem in chat, type the following command to have beem
-automatically watch your games on the current server:
-
-    !subscribe
-
-To prevent beem from watching your games, type:
-
-    !unsubscribe
-
-### Knowledge bot command examples
-
-A quick guide to the types of knowledge bot commands that beem recognizes. This
-is not an exhaustive list, just a series of quick examples with pointers to
-where you can read for more information.
-
-##### LearnDB lookup
-
-  Look up topics in a user-contributed database of knowledge:
+The LearnDB is a user-contributed knowledge database of topics, each of which can have multiple entries. Use the `??` prefix to look up a topic, adding an index in the form of `[n]` at the end to look up a specific entry:
 
     ??sigmund
     ??singing_sword[2]
 
-  Search within a topic or across topics:
+Search for text within a topic by adding 
 
     ??apropos_randart[minotaur]
+
+Use the `?/` to search the entire LearnDB:
+
     ?/moon
 
-  See `??learndb` for other ways to read the topics. You can't edit/add LearnDB
-  entries from beem; visit the
-  [##crawl](http://webchat.freenode.net/?channels=##crawl) channel on Freenode
-  to do that.
+See `??learndb` for other ways to read the topics. You can only edit the LearnDB from the `#crawl` and `#crawl-sequell` channels on Libera IRC.
 
-##### Monster lookup
+### Online game tracking and statistics
 
-  Look up monster statistics with the prefix `@??` for trunk or `@?` for the current stable version:
-
-    @??the royal jelly
-
-    @??orb_guardian perm_ench:berserk
-
-  Gretell also has monster information from previous versions going back to 0.19:
-
-    %0.19?cigotuvi's monster
-
-##### List games and milestones
-
-  Use `!lg` to see details from completed games, and `!lm` to see milestones
-  from completed or in-progress games:
+Use the `!lg` command to see details from completed games:
 
     !lg
     !lg . splat
+
+Use the `!lm` to see milestones from completed or in-progress games:
+    
     !lm . rune
 
-  The variable `$p` is set to the player's name, and `$chat` is set to a string
-  you can use to query for everyone in chat:
+For beem, Cerebot, and LomLobot, the variable `$chat` is set to a string you can use to query for everyone in chat:
 
     !lg $p
     !lg $chat recent !boring s=name / won o=%
 
-  See `??listgame_examples` for more examples and `??lg` and `??lm` for further
-  details.
+See `??listgame_examples` for more examples and `??lg` and `??lm` for further details.
 
-##### FooTV
+#### FooTV
 
-  Watch ascii recordings of games played on servers that support them (all but
-  cpo):
+You can watch ASCII recordings of games played on servers that support them (all but cpo):
 
     !lm . orb -tv
 
-  Load ttyrecs from a LearnDB entry:
-
-    !learntv hilarious_deaths[27]
+Add `-ttyrec` to a query to get the set of relevant ttyrec file URLs
 
   See `??footv` and `??ttyrec` for further details.
 
@@ -160,6 +123,19 @@ where you can read for more information.
   Search for the n-th most recent commit matching a string:
 
         !gitgrep 2 moon troll
+
+##### Monster lookup
+
+  Look up monster statistics with the prefix `@??` for trunk or `@?` for the current stable version:
+
+    @??the royal jelly
+
+    @??orb_guardian perm_ench:berserk
+
+  Gretell also has monster information from previous versions going back to 0.19:
+
+    %0.19?cigotuvi's monster
+
 
 ### beem control commands
 
