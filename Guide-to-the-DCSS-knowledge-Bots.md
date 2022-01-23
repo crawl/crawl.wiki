@@ -10,13 +10,13 @@ These bots are accessible via [Libera IRC](https://libera.chat/). Additionally, 
 
 Crawl has extensive in-game information that improves in quality and detail with each release. In most cases, you can find sufficient details in-game: 
 
-* Use `x` then `v` to see details about on-screen monsters, items, and terrain.
-* Use `i` to pull up inventory and  inventory items.
+* Use `x` then move to an on-screen monster, item, or terrain and hit `v` to see its details.
+* Use `i` to pull up inventory and inspect inventory items.
 * Use `I` to see details about memorized spells. Use `M` and then `!` to see details about spells in your library.
 * Use `a` then `*` then `!` to see details about your abilities.
 * Use `A` to see details about your mutations.
-* Use `^` to look up information about your current god.
-* Use `?/` to look up information about any monsters, item, spells, god, statuses, and more.
+* Use `^` to see details about your current god.
+* Use `?/` to see details on any monsters, item, spells, god, statuses, etc. in the game.
 
 ### Online game statistics and tracking
 
@@ -101,9 +101,10 @@ Details on all games you've won:
    
     !won
 
-Details on the games played by the user *elliptic*:
+Details on the games played by the user *elliptic*, as well as details on his best win streak:
 
     !gamesby elliptic
+    !streak elliptic
 
 Starting stats of a particular combo, in this case a Minotaur Berserker:
 
@@ -134,15 +135,23 @@ Click the link shown in the output to watch playback in your browser. Use `-ttyr
 
 ### Monster lookup
 
-  Look up monster statistics with the prefix `@??` for trunk or `@?` for the current stable version:
+Look up monster statistics with the prefix `@??` for trunk or `@?` for the current stable version:
 
     @??the royal jelly
 
+Gretell has monster information for previous versions going back to version 0.19. Use a prefix of the form `@0.N?`, where `N` is the version, to look up this information: 
+
+    @0.19?cigotuvi's monster
+
+When querying *beem*, *Cerebot*, or *LomLobot*, you can use the `*` instead of `@` in the prefixes of any these queries to avoid pinging other users.
+
+It's possible to query monsters with specific enchantments, equipment, and spells:
+ 
     @??orb_guardian perm_ench:berserk
+    @??orc ; crystal plate armour plus:14
+    @??orc wizard ; spells:firestorm.200.wizard
 
-  Gretell also has monster information from previous versions going back to 0.19:
-
-    %0.19?cigotuvi's monster
+See the *MONS* section of the [DES syntax guide](https://github.com/crawl/crawl/blob/master/crawl-ref/docs/develop/levels/syntax.txt) for details on this syntax. 
 
 ### Git commit lookup
 
