@@ -4,7 +4,7 @@
 * **Gretell** Monster information lookup for current and previous versions.
 * **Cheibriados** Git commit lookup.
 
-These bots are accessible via [Libera IRC](https://libera.chat/). Additionally, there are relay bots that pass your commands to the IRC knowledge bots available from [WebTiles](http://crawl.develz.org/play.htm) chat, [Discord](https://discord.com), and [Twitch](https://www.twitch.tv) chat.
+These bots are accessible via [Libera IRC](https://libera.chat/). Additionally, there are the relay bots **beem** for [WebTiles](http://crawl.develz.org/play.htm), **Cerebov** for [Discord](https://discord.com), and **LomLobot* for [Twitch](https://www.twitch.tv) chat. The relay bots automatically pass your commands to the correct IRC knowledge bots and return the results.
 
 ## Resources to use before querying a bot
 
@@ -26,17 +26,17 @@ Online games are tracked for all official servers from [CAO Scoring](http://craw
 
 ## Accessing the bots
 
-* **IRC** You can query the bots from [Libera IRC](https://libera.chat/) in the channel `#crawl` or by sending a PM to the relevant bot itself. PMs to *Sequell* will have output unabridged. Changes to LearnDB can be made from `#crawl` or `#crawl-sequell`.
+* **IRC:** You can query the knowledge bots directly from [Libera IRC](https://libera.chat/) in the channel `#crawl` or by sending a PM to the relevant bot itself. PMs to *Sequell* will have output unabridged. Changes to LearnDB can be made from `#crawl` or `#crawl-sequell`.
 
-* **WebTiles chat** If you play on official servers CAO, CBR2, CUE, CPO, CXC, or LLD, you can subscribe to **beem** to have it join your WebTiles chat whenever you start a session. To get beem, find an online user from the WebTiles lobby that already has the bot in their chat and type `!subscribe` from the chat window. To find a user with beem, you can sort users by number of spectators in the WebTiles lobby, and beem will also join the chat of whichever user has the most spectators.
+* **WebTiles:** If you play on official servers CAO, CBR2, CUE, CPO, CXC, or LLD, you can subscribe to **beem** to have it join your WebTiles chat whenever you start a session. To get beem, find an online user from the WebTiles lobby that already has the bot in their chat and type `!subscribe` from the chat window. To find a user with beem, you can sort users by number of spectators in the WebTiles lobby, and beem will also join the chat of whichever user has the most spectators.
 
-* **Discord** You can query Cerebot in the [Roguelikes Discord](https://discord.gg/GBQaq4vsQS) and the [CUE server Discord](https://discord.gg/rfTtXW3). Please limit bot queries in the DCSS channels to things you'd like to discuss with the channel. For arbitrary queries, use the dedicated bot channels (`#bot-commands` on Roguelikes Discord) or direct message Cerebot. Direct messages to Cerebot have the benefit of unabridged output.
+* **Discord:** You can query Cerebot in the [Roguelikes Discord](https://discord.gg/GBQaq4vsQS) and the [CUE server Discord](https://discord.gg/rfTtXW3). Please limit bot queries in the DCSS channels to things you'd like to discuss with the channel. For arbitrary queries, use the dedicated bot channels (`#bot-commands` on Roguelikes Discord) or direct message Cerebot. Direct messages to Cerebot have the benefit of unabridged output.
 
-* **Twitch chat** If you stream games of DCSS on Twitch, you can have [LomLobot](https://twitch.tv/lomlobot) join your channel's chat. Check the [About](https://www.twitch.tv/lomlobot/about) information on LomLobot's channel for more details.
+* **Twitch chat:** If you stream games of DCSS on Twitch, you can have [LomLobot](https://twitch.tv/lomlobot) join your channel's chat. Check the [About](https://www.twitch.tv/lomlobot/about) information on LomLobot's Twitch channel for more details.
 
 ## Querying the bots
 
-This is an overview on the basics of using the bots. All examples work regardless of method; the relay bots will pass your command to the appropriate bot
+This is an overview on the basics of using the bot commands. The examples below work both with the knowledge bots directly on IRC and with the relay bots, except where noted.
 
 ### LearnDB
 
@@ -62,7 +62,7 @@ Use the `!lg` command to see details from completed games. For example, details 
     !lg
     !lg . won
 
-In the second query, the `.` argument means yourself, and `won` is a keyword filters for only winning games.
+In the second query, the `.` argument means yourself, and `won` is a keyword that filters for only winning games.
 
 Use the `!lm` to see milestones from completed or in-progress games. For instance, the last time you found a rune:
     
@@ -95,7 +95,7 @@ You can give `&dump` arguments to query a specific user, server, and version:
 
 ##### Other Sequell commands
 
-There are some predefined and many user-defined sequell commands for performing specialized queries.
+There are other predefined as well as many user-defined sequell commands available for performing specialized queries. Some examples follow below, but see the [userdef page](https://loom.shalott.org/userdef.html) to see all user-defined commands and key words.
 
 Details on all games you've won:
    
@@ -155,22 +155,22 @@ See the *MONS* section of the [DES syntax guide](https://github.com/crawl/crawl/
 
 ### Git commit lookup
 
-Use `%git` to look up commits in the official crawl github repository by commit or branch or by search. For example
+Use `%git` to look up commits in the official crawl github repository. The argument can be a commit hash, branch name, tag, or any other ref. For example:
 
     %git 0a147b9
-    %git stone_soup-0.17
+    %git 0.27.0
 
-Search for the most recent commit matching a string:
+Search for the most recent commit with message:
 
-        %git HEAD^{/orb}
+    %git HEAD^{/orb}
 
-Use the `!gitgrep` to simplify searching for prior matches. For example, the Search for the n-th most recent commit matching a string:
+Use the `!gitgrep` to simplify searching for prior matches. For example, the Search for the 2nd most recent commit matching a string:
 
-        !gitgrep 2 moon troll
+    !gitgrep 2 orb
 
 ### beem control commands
 
-Use these commands from Webtiles chat to control beem. These commands can be run from the WebTiles chat of any game where beem is listening, including your own games.
+beem has some additional control commands we document here. These commands can be run from the WebTiles chat of any game where beem is listening, including your own games.
 
 - `!subscribe`
 
