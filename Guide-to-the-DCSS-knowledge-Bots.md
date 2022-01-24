@@ -4,11 +4,11 @@
 * **Gretell** Monster information lookup for current and previous versions.
 * **Cheibriados** Git commit lookup.
 
-These bots are accessible via [Libera IRC](https://libera.chat/). Additionally, there are the relay bots **beem** for [WebTiles](http://crawl.develz.org/play.htm), **Cerebov** for [Discord](https://discord.com), and **LomLobot* for [Twitch](https://www.twitch.tv) chat. The relay bots automatically pass your commands to the correct IRC knowledge bots and return the results.
+These bots are accessible via [Libera IRC](https://libera.chat/). Additionally, there are the relay bots **beem** for [WebTiles](http://crawl.develz.org/play.htm), **Cerebov** for [Discord](https://discord.com), and **LomLobot** for [Twitch](https://www.twitch.tv) chat. The relay bots automatically pass your commands to the correct IRC knowledge bots and return the results.
 
 ## Resources to use before querying a bot
 
-Crawl has extensive in-game information that improves in quality and detail with each release. In most cases, you can find sufficient details in-game: 
+DCSS has extensive in-game information that improves in quality and detail with each release. In most cases, you can find sufficient details in-game: 
 
 * Use `x` then move to an on-screen monster, item, or terrain and hit `v` to see its details.
 * Use `i` to pull up inventory and inspect inventory items.
@@ -120,9 +120,9 @@ Look up progress towards various win achievements:
     !greatplayer gammafunk
     !greaterplayer gammafunk
     !greatrace mummy enegeticocto
-    !greatrole Tm Dynast
+    !greatrole CK p0werm0de
 
-See `??sequell[2]` for the user-defined commands available and use `!help` to see documentation for commands with help documentation available.
+Use `!help` to see documentation for commands with help documentation available.
 
 #### FooTV
 
