@@ -34,6 +34,8 @@ Online games are tracked for all official servers from [CAO Scoring](http://craw
 
 * **Twitch chat:** If you stream games of DCSS on Twitch, you can have [LomLobot](https://twitch.tv/lomlobot) join your channel's chat. Check the [About](https://www.twitch.tv/lomlobot/about) information on LomLobot's Twitch channel for more details.
 
+* **Browser:** You can make monster and LearnDB queries through a web interface [here](http://crawl.develz.org/wordpress/bots). Additionally you can read the entire LearnDB in one page [here](https://loom.shalott.org/learndb.html).
+
 ## Querying the bots
 
 This is an overview on the basics of using the bot commands. The examples below work both with the knowledge bots directly on IRC and with the relay bots, except where noted.
