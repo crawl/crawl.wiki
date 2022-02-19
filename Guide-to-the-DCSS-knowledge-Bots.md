@@ -4,7 +4,7 @@
 * **Gretell** Monster information lookup for current and previous versions.
 * **Cheibriados** Git commit lookup.
 
-These bots are accessible via [Libera IRC](https://libera.chat/). Additionally, there are the relay bots **beem** for [WebTiles](http://crawl.develz.org/play.htm), **Cerebov** for [Discord](https://discord.com), and **LomLobot** for [Twitch](https://www.twitch.tv) chat. The relay bots automatically pass your commands to the correct IRC knowledge bots and return the results.
+These bots are accessible via [Libera IRC](https://libera.chat/). Additionally, there are the relay bots **beem** for [WebTiles](http://crawl.develz.org/play.htm), **Cerebot** for [Discord](https://discord.com), and **LomLobot** for [Twitch](https://www.twitch.tv) chat. The relay bots automatically pass your commands to the correct IRC knowledge bots and return the results.
 
 ## Resources to use before querying a bot
 
@@ -30,7 +30,7 @@ Online games are tracked for all official servers from [CAO Scoring](http://craw
 
 * **WebTiles:** If you play on official servers CAO, CBR2, CUE, CPO, CXC, or LLD, you can subscribe to **beem** to have it join your WebTiles chat whenever you start a session. To get beem, find an online user from the WebTiles lobby that already has the bot in their chat and type `!subscribe` from the chat window. To find a user with beem, you can sort users by number of spectators in the WebTiles lobby, and beem will also join the chat of whichever user has the most spectators.
 
-* **Discord:** You can query Cerebot in the [Roguelikes Discord](https://discord.gg/GBQaq4vsQS) and the [CUE server Discord](https://discord.gg/rfTtXW3). Please limit bot queries in the DCSS channels to things you'd like to discuss with the channel. For arbitrary queries, use the dedicated bot channels (`#bot-commands` on Roguelikes Discord) or direct message Cerebot. Direct messages to Cerebot have the benefit of unabridged output.
+* **Discord:** You can query **Cerebot** in the [Roguelikes Discord](https://discord.gg/GBQaq4vsQS) and the [CUE server Discord](https://discord.gg/rfTtXW3). Please limit bot queries in the DCSS channels to things you'd like to discuss with the channel. For arbitrary queries, use the dedicated bot channels (`#bot-commands` on Roguelikes Discord) or direct message Cerebot. Direct messages to Cerebot have the benefit of unabridged output.
 
 * **Twitch chat:** If you stream games of DCSS on Twitch, you can have [LomLobot](https://twitch.tv/lomlobot) join your channel's chat. Check the [About](https://www.twitch.tv/lomlobot/about) information on LomLobot's Twitch channel for more details.
 
