@@ -1,6 +1,8 @@
 # No backtracking god (possible Dithmenos rework)
 
-This god enforces a "no backtracking" conduct where the player may not return to a level once they've taken one of its downstairs. Hence non-Dungeon/Depths/Zot branches must be entered when encountered, or they can't be done at all. The current (work in progress) plan is to make branches easier in some ways based on how difficult this branch is relative to a player's XL and to reward the player with perks 
+**Note: This entire design is very much a work in progress and subject to major revisions.**
+
+This god enforces a "no backtracking" conduct where the player may not return to a level once they've taken one of its downstairs. Hence non-Dungeon/Depths/Zot branches must be entered when encountered, or they can't be done at all. The current plan is to make branches easier in some ways based on how difficult this branch is relative to a player's XL and to reward the player with perks 
 
 Some primary aims:
 
@@ -16,4 +18,7 @@ Some secondary aims, which are optional:
 
 * Incorporate the Harm effect into the god as a conduct. This may be to offset a particular perk offered, or as a background conduct. Since the baseline complexity of this god is potentially already high, it may be best to have this as a conduct applied for a specific, powerful perk.
 
- 
+## Mechanics
+
+* Entering a branch  run branch confers
+## TODO: Abandonment and Wrath
