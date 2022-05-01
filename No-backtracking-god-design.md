@@ -18,7 +18,10 @@ Some secondary aims, which are optional:
 
 * Incorporate the Harm effect into the god as a conduct. This may be to offset a particular perk offered, or as a background conduct. Since the baseline complexity of this god is potentially already high, it may be best to have this as a conduct applied for a specific, powerful perk.
 
-## Mechanics
+## TODO: Mechanics
 
-* Entering a branch  run branch confers
+* TODO: Entering a rune branch
+
+## TODO: Piety gain
+
 ## TODO: Abandonment and Wrath
