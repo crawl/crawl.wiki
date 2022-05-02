@@ -1,6 +1,6 @@
 # No backtracking god (possible Dithmenos rework)
 
-**Note: This entire design is very much a work in progress and subject to major revisions.**
+**Note: This entire design is a work in progress and subject to major revisions.**
 
 This god enforces a "no backtracking" conduct where the player may not return to a level once they've taken one of its downstairs. Hence non-Dungeon/Depths/Zot branches must be entered when encountered, or they can't be done at all. The current plan is to make branches easier in some ways based on how difficult this branch is relative to a player's XL and to reward the player with perks 
 
