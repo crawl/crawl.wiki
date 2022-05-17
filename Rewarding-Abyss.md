@@ -4,6 +4,8 @@ The Abyss serves two valuable roles.
 
 We removed XP & items from the abyss so that it wouldn’t encourage scumming in extended, when the abyss is less risky than other routes available. However, this feels powerfully bad to players. XP and items feel good - going through a long sequence while getting nothing is very unpleasant! The Abyss should be frightening, but it shouldn’t be anti-fun.
 
+This document proposes a plan for preserving the two Abyssal roles above (banishment threat + rune opportunity), while also removing the feel-bad of 'no reward Abyss'.
+
 ## Bringing Rewards Back
 
 If we change the Abyss to always be the most risky place you can be at any time, it’s fine for it to have XP and items, since ‘scumming’ there will be more likely to kill you than to help. We can do this by making abyssal entry depth based on XL, not source. For an example, an XL 25 character going in an abyss entry or getting banished would arrive either in abyss 4 or 5. An XL 27 character would arrive in abyss 5.
