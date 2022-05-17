@@ -6,13 +6,13 @@ We removed XP & items from the abyss so that it wouldn’t encourage scumming in
 
 This document proposes a plan for preserving the two Abyssal roles above (banishment threat + rune opportunity), while also removing the feel-bad of 'no reward Abyss'.
 
-## Bringing Rewards Back
+## Abyssal Banishment
 
 If we change the Abyss to always be the most risky place you can be at any time, it’s fine for it to have XP and items, since ‘scumming’ there will be more likely to kill you than to help. We can do this by making abyssal entry depth based on XL, not source. For an example, an XL 25 character going in an abyss entry or getting banished would arrive either in abyss 4 or 5. An XL 27 character would arrive in abyss 5.
 
 It’s my belief that abyss 5 is sufficiently scary even for extended characters, but if not, we can adjust it and/or add even deeper floors as needed. We can even track XP beyond XL 27, as with felids, to place extended characters in deeper levels than 3-rune XL 27s. We can also rescale early Abyss to be a bit more survivable.
 
-## Keeping The Rune Viable
+## Abyssal Rune
 
 If Abyss is the scariest place around, it’s no longer a viable third rune choice. To solve this, let’s move the rune out of the Abyss and into a new branch, which I’ll call the Paradox Road.
 
