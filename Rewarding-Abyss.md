@@ -34,6 +34,7 @@ There’s no longer any good reason to go to the Abyss, so entries in Depths/Lai
 * Make killing enemies in Abyss always generate exits (never downstairs).
 * Halve the XP from the abyssal rune.
 * Revert Wretched Stars' temp malmut nerf.
+* Convert Abyss's rune vaults to exit vaults.
 
 ## Appendix: Other Paradox Road names
 
