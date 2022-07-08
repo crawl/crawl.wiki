@@ -2,7 +2,7 @@
 
 ## Overview
 
-A suggestion from Hellmonk, Ironman Mode is a linearized version of Dungeon Crawl. Once you go down stairs, you don't go up again! It's intended to be a fun alternate way to play Crawl, offering strategic branching choices at many junctures.
+Inspired by a suggestion from Hellmonk, Ironman Mode is a linearized version of Dungeon Crawl. Once you go down stairs, you don't go up again! It's intended to be a fun alternate way to play Crawl, offering strategic branching choices at many junctures.
 
 I'm also hoping to make Ironman runes into into recognition for taking more dangerous choices throughout the game, rather than as mainly late-game pickups. More on this later.
 
@@ -40,6 +40,8 @@ The linearity of Ironman means that the traditional purpose of runes, forcing th
 Instead, I'd like runes to become a way for players to dynamically configure the difficulty of the game. Newer players, or players with a weaker character, can choose 'runeless' branches, while those seeking more of a challenge can try to shoot for some or even all runes. It may not be possible for all characters to get all runes (though I'm sure Yermak et al will prove me wrong on that). Picking rune routes may have some minor XP or loot associated, but overall should be winrate negative.
 
 There should be many opportunities to pick up runes, not just at the end of the game. For example, players might be able to pick between entering the Ecumenical Temple or the Corrupted Shrine - the latter holds a rune, but also many dangerous demons and undead. This will provide exciting difficulty spikes for those who enter, and, if we balance rewards properly, should *not* result in a 'power spiral'.
+
+This might be wildly overambitious and not make it in (at least for the first draft of Ironman), but it'd make me quite happy. We'll see.
 
 I'll go into more detail about this below.
 
