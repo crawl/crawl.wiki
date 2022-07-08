@@ -8,7 +8,7 @@ I'm also hoping to make Ironman runes into into recognition for taking more dang
 
 I'm *not* trying to make the game harder overall - no upstairs certainly is a difficulty increase in itself, but I believe it should be possible to offer compensatory buffs to the player and/or nerfs to enemies. I'm also not trying to preserve all content from normal crawl - it's quite likely that some branches and features (eg treasure troves, ghost vaults) may get cut, at least at first. Scoring will also not be directly comparable to normal crawl.
 
-## Stairs
+## Stone Stairs
 
 As at present, floors will have downstairs, hatches, shafts, and/or branch entrances.
 
