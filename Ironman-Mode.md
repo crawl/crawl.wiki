@@ -49,6 +49,7 @@ I'll go into more detail about this below.
 
 Here's a proposed 'runeless route' through the game - the easiest possible path.
 
+```
 D:1-5
 Temple (TODO: decide whether we still want to randomize branch depths, and how much if so)
 D:6-9
@@ -61,6 +62,7 @@ Elf:1-2
 Vaults:1-4
 Depths:1-4
 Zot
+```
 
 Orb run TBD - perhaps there will be a few (new) floors after picking up the orb, or perhaps just leaving Zot:5 with the orb will be a win. (Could also do a Brogue thing with mandatory orbrun extended, I suppose.)
 
