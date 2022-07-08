@@ -77,17 +77,19 @@ Some ideas for where to place runes:
 - Second S-branch (but just the last floor?)
 - Elf:3
 - Crypt after Vaults?
-- Vaults:5 at end of Depths (instead of Zot:1?)
+- Vaults:5 at end of Depths (instead of Zot:1?) (allow Slime:$ as an alternate, cut the rest of Slime?)
 
 TBD: what should these rune floors be exchanged for? (the first floor of the next section, eg Lair:6 instead of D:10 or S:4 instead of Elf:1?)
 
-TBD: where to put Slime, Hells, Tomb, and/or Pan?
+TBD: where to put Hells, Tomb, and/or Pan?
 
 TBD: What about the Abyss rune? Can we just leave that unchanged? Weird, if so.
 
 ## Miscellaneous Notes
 
 I'm inclined to leave timed portals unchanged - they should work fine-ish.
+
+We'll need to enforce connectivity more vigorously, and probably change Orc generation (and Slime, if we keep that).
 
 As alluded to above, vaults that the player is expected to only come back to much later don't work in Ironman. That includes treasure troves, ghost vaults, and many other transporter vaults/runed vaults. These should either be cut or altered for Ironman.
 
