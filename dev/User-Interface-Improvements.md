@@ -49,12 +49,7 @@ Part of the game's obtuseness is impacted by the nature of the damage formula: i
 
 ## More verbose travel stop messages *Accessibility Improvement*
 
-Instead of “Sorry, I don't know how to get there.” print a reason, something like “Sorry, I don't know how to get there: reason why”. For example:
-
-- travel exclusion on Lair:5.
-- warning annotation on D:4: [here the actual annotation]
-- can't find stairs up on D:5.
-- can't reach stairs up on Orc:2.
+Instead of “Sorry, I don't know how to get there.” print a reason. Now partially implemented! Still fails to explain that it can't find stairs (because of shafting or teleporting for example).
 
 ## More verbose/accurate auto explore stop messages *Accessibility Improvement*
 
@@ -64,9 +59,9 @@ Instead of "Partially explored, couldn't reach some places" explain what can't b
 
 Currently all use of the inter-level travel command `G` is blocked in portal vaults to protect the player from accidentally leaving the level. There are still safe and useful uses though: continuing interrupted travel commands on the same level (issued via `X`, should be `G+return` as usual), and going to the nearest exit (could be `G+<` or `G+e`).
 
-## Auto-travel to non-traversable squares adjacent to traversable ones *Accessibility Improvement*
+## Auto-travel to traversable squares adjacent to non-traversable ones *Accessibility Improvement*
 
-
+If the player selects a non-traversable target with traversable cell adjacent, prompt before failing.
 
 ## Dungeon overview (`^O`)
 
