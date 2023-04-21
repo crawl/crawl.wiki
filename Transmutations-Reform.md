@@ -110,7 +110,9 @@ Temporary forms from e.g. polymorph or lignification will override talismans. Wh
 
 Using the amulet slot allow these to work for all species, and limit them to one form per character. (Hence eliminating the question of 'what happens if you put on multiple talismans?') They also make swapping slow, which seems probably good.
 
-It should be possible to find randart talismans.
+We could instead add a new item slot just for talismans. (Perhaps this would be a 'flesh' slot - jam it into your body to transform!) That would help itemization (since transmuters would still get to be excited about finding amulets). However, it might feel bad for non-transmuters, since they'd have a slot 'unused' all game. It would also have implications for Ashenzari (how would piety scale?) and for UI (an octopode would have a *very* long character overview... especially if they got the macabre finger necklace!).
+
+Regardless, it should be possible to find randart talismans.
 
 ## Remaining Spells
 
@@ -123,6 +125,7 @@ Non-form tmut spells will be unchanged. At time of writing, that's petrify, irra
 - Should talismans have enchantment levels, to increase itemization excitement? What would these do?
 - What kind of stats / damage bonuses should the new forms provide?
 - How *should* we distribute these talisman items, exactly?
+- What slot should talismans use?
 - How should we theme the new 'starter form'?
 - Should we retheme ice form?
 - Is this mean to megaziggers? (And do we care?)
