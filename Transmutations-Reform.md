@@ -19,7 +19,21 @@ There's quite a few things about transmutations that players enjoy:
 
 # Approaches To Improvement
 
+There are a few commonly discussed options for addressing the issues above.
 
+## Permaforms
+
+The most seemingly straightforward approach is to make form spells permanent once cast, unless dispelled by an enemy or left via ability. (This addresses, specifically, the 're-casting' issue.)
+
+This makes the 'spell success' stat even less relevant than it is for form spells at present, since players can re-cast until they get a success and then keep that result indefinitely. To solve this, the usual suggestion is to 'reserve' mp while the form is active, reducing max MP by an amount related to the spell fail %.
+
+This approach has two major issues. First, it redefines 'spell success' to mean something that has nothing to do with success and works differently from every other spell. This is complex and unintuitive, which isn't great for players.
+
+Secondly, the MP reduction tends to be irrelevant for many characters. For much of the game, most melee-focused characters don't really care whether they have 5 MP or 30. This implies the need for a whole ecosystem of other effects to draw transmuters into caring about MP, like other 'permabuffs' that similarly reduce max MP, or other tactically useful spells like Manifold Assault or Vhi's Electric Charge. This is a large design ask.
+
+For both of these reasons (especially the first), I'm disinclined to pursue this approach. It does seem like it could work in some version of Crawl, but it feels like a kludge rather than something that fits naturally into Crawl's spell system.
+
+## Tactical Forms
 
 # Implementation
 # Open Questions
