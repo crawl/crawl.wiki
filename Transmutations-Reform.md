@@ -47,7 +47,7 @@ Tactical forms do seem like they could work in some version of Crawl, but they'r
 
 At present, forms function more like equipment than spells. The player picks a form and sticks to it until ready to upgrade to a higher-level one; they put skill in and gets stats out. This is very broadly similar to how weapons work.
 
-It seems reasonable to formalize that. Instead of forms being spells, they can be talismans, a new amulet-slot item type. When worn, these transmute a player who has sufficient skill into the corresponding form, melding armour and providing various bonuses.
+It seems reasonable to formalize that. Instead of forms being spells, they can be talismans, a new amulet-slot item type. When worn, these transmute a player who has sufficient skill into the corresponding form, melding armour and providing various bonuses. One could have a 'scale talisman {dragon}', a 'skull talisman {lich}', etc.
 
 This is a radical change, but I think it is worth trying. The remainder of this document goes further into detail about this approach.
 
@@ -84,14 +84,37 @@ Tentatively, we could use:
   - Dragon form
   - Storm form (optional)
 
+## Transmuter Start
+
+Transmuters will start with the new 'starter form' talisman. The goal is to have something which leans toward UC, but which still provides some value for a while if the player pivots into weapons.
+
+They can also still start with Wereblood. Should add extra fun. :)
+
+Beastly Appendage and the other form spells are gone.
+
 ## Distribution
 
-## Transmuter Start
+Talismans should be moderately common. Transmuters should be likely to find at least one mid-level form by the time they reach Lair, and an end-game form by perhaps some time in S branches or Vaults.
+
+It's plausible that, to accomplish this, we'll need to play with vaults or to make some monster types drop talismans. We can experiment.
 
 ## Dispelling and Temp-Forms
 
-## Item Slot
+Dispelling won't affect talismans.
 
- (Amulets allow these to work for all species, and limit them to one per .)
+Temporary forms from e.g. polymorph or lignification will override talismans. When their effects end, the player will return to their talisman form.
+
+## Item Details
+
+Using the amulet slot allow these to work for all species, and limit them to one form per character. (Hence eliminating the question of 'what happens if you put on multiple talismans?') They also make swapping slow, which seems probably good.
+
+It should be possible to find randart talismans.
 
 # Open Questions
+
+- Should talismans have enchantment levels, to increase itemization excitement? What would these do?
+- What kind of stats / damage bonuses should the new forms provide?
+- How *should* we distribute these talisman items, exactly?
+- How should we theme the new 'starter form'?
+- Should we retheme ice form?
+- Is this mean to megaziggers? (And do we care?)
