@@ -35,5 +35,15 @@ For both of these reasons (especially the first), I'm disinclined to pursue this
 
 ## Tactical Forms
 
+Crawl spells work best when they are tactically situational. If a spell is just always the right button to press, or if it's good to cast outside combat, then it becomes makework. If, on the other hand, the player finds themself weighing options ("well, Conjure Ball Lightning would be too loud here, so I'll cast Borgnjor's Vile Clutch instead...), then the game becomes dynamic and exciting.
+
+One can imagine forms which work in that way. The player might choose one form for a fight against a group, another form for a fight in open space, or a third for a fight against spellcasting foes. They might even switch forms mid-fight. This would create dynamism - rather than simply casting the same form for every fight, each fight would instead present exciting decisions about the best form to use.
+
+It's a very tough ask, though. We'd need a whole slew of 'tactical' forms, spread across a variety of spell levels and providing interesting tradeoffs with other forms of similar level. We currently have none, despite years of thinking about similar issues. Wereblood and Ozocubu's Armour *might* be usable as the base for two forms... but that's speculative, and a whole playstyle would need more forms than that.
+
+Tactical forms do seem like they could work in some version of Crawl, but they're too daunting a design challenge for me to attempt.
+
+## Talismans
+
 # Implementation
 # Open Questions
