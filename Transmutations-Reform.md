@@ -84,6 +84,8 @@ Tentatively, we could use:
   - Dragon form
   - Storm form (optional)
 
+Spider form isn't particularly exciting thematically or mechanically, so seems fine to cut it.
+
 ## Transmuter Start
 
 Transmuters will start with the new 'starter form' talisman. The goal is to have something which leans toward UC, but which still provides some value for a while if the player pivots into weapons.
