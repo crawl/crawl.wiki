@@ -45,5 +45,40 @@ Tactical forms do seem like they could work in some version of Crawl, but they'r
 
 ## Talismans
 
+At present, forms function more like equipment than spells. The player picks a form and sticks to it until ready to upgrade to a higher-level one; they put skill in and gets stats out. This is very broadly similar to how weapons work.
+
+It seems reasonable to formalize that. Instead of forms being spells, they can be talismans, a new amulet-slot item type. When worn, these transmute a player who has sufficient skill into the corresponding form, melding armour and providing various bonuses.
+
+This is a radical change, but I think it is worth trying. The remainder of this document goes further into detail about this approach.
+
 # Implementation
+
+## Scaling
+
+### Goals
+
+There should be some skill threshold before a talisman is usable. This helps save room for lower- and mid-level forms - even if you find a high-level form early, you won't have the skill to use it for some time. This threshold should be clear to the player.
+
+Further, there should be a reason to keep skilling past the minimum skill requirement for a talisman. This allows more progression options for the player, and makes skilling 'softer' and 'fuzzier', matching the spell and armour skill games.
+
+### Skills
+
+Each talisman should use Transmutations skill, plus optionally another school (e.g. Ice or Earth). The average of these skills will determine the talisman's power. (Intelligence, Spellcasting, wizardry, and armour/shield penalties are all irrelevant. This simplifies Transmuter statting and skilling, especially early on.)
+
+There should be a minimum power for each talisman, below which it simply does not work, and a maximum power, so that low-level talismans don't scale indefinitely. Power should primarily affect the damage bonus the associated form provides, and occasionally provide other incidental bonuses. This allows players to either focus on their melee skill (e.g. UC) for more damage + attack speed, or focus Transmutations for more damage + eventual access to later forms.
+
+## Form Types
+
+
+
+## Distribution
+
+## Transmuter Start
+
+## Dispelling and Temp-Forms
+
+## Item Slot
+
+ (Amulets allow these to work for all species, and limit them to one per .)
+
 # Open Questions
