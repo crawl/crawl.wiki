@@ -110,6 +110,12 @@ Using the amulet slot allow these to work for all species, and limit them to one
 
 It should be possible to find randart talismans.
 
+## Remaining Spells
+
+All form spells will be removed.
+
+Non-form tmut spells will be unchanged. At time of writing, that's petrify, irradiate, yara's, sting, passwall, ignite poison, alistair's, wereblood, and bog.
+
 # Open Questions
 
 - Should talismans have enchantment levels, to increase itemization excitement? What would these do?
