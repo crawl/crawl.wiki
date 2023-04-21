@@ -69,7 +69,20 @@ There should be a minimum power for each talisman, below which it simply does no
 
 ## Form Types
 
+To allow easier transition between Transmutations and other playstyles based on found items, there should be a mix of UC-focused and weapon-agnostic forms. We should re-use existing forms that are exciting and evocative, and replace others.
 
+Tentatively, we could use:
+
+- Weapon-agnostic forms:
+  - 'Starter form' (melds auxen, theme TBD)
+  - 'Dancing weapon form' (melds everything but weapon / shield / jewels)
+  - Statue form
+  - Lich form? (Reworked to be more effective in melee?)
+- UC-only forms:
+  - Ice form (perhaps rethemed to be more exciting)
+  - Blade Hands
+  - Dragon form
+  - Storm form (optional)
 
 ## Distribution
 
