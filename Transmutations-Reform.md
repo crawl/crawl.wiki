@@ -96,7 +96,7 @@ Beastly Appendage and the other form spells are gone.
 
 ## Distribution
 
-Talismans should be moderately common. Transmuters should be likely to find at least one mid-level form by the time they reach Lair, and an end-game form by perhaps some time in S branches or Vaults.
+Talismans should be moderately common. Transmuters should be likely (~90-95%?) to find at least one mid-level form by the time they reach Lair, and an end-game form by perhaps some time in S branches or Vaults.
 
 It's plausible that, to accomplish this, we'll need to play with vaults or to make some monster types drop talismans. We can experiment.
 
