@@ -122,7 +122,6 @@ Non-form tmut spells will be unchanged. At time of writing, that's petrify, irra
 
 # Open Questions
 
-- Should talismans have enchantment levels, to increase itemization excitement? What would these do?
 - What kind of stats / damage bonuses should the new forms provide?
 - How *should* we distribute these talisman items, exactly?
 - What slot should talismans use?
