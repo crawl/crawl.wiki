@@ -100,6 +100,8 @@ Talismans should be moderately common. Transmuters should be likely to find at l
 
 It's plausible that, to accomplish this, we'll need to play with vaults or to make some monster types drop talismans. We can experiment.
 
+Minor: it should also be possible to gain talismans through acquirement.
+
 ## Dispelling and Temp-Forms
 
 Dispelling won't affect talismans.
