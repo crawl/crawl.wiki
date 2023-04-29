@@ -74,7 +74,7 @@ To allow easier transition between Transmutations and other playstyles based on 
 Tentatively, we could use:
 
 - Weapon-agnostic forms:
-  - 'Starter form' (melds auxen, theme TBD)
+  - 'Starter form' (melds auxen, perhaps themed as a 'beast form' that makes your extremities swole + distressingly furry & gives +slay)
   - 'Dancing weapon form' (melds everything but weapon / shield / jewels)
   - Statue form
   - Lich form? (Reworked to be more effective in melee?)
@@ -112,7 +112,7 @@ Temporary forms from e.g. polymorph or lignification will override talismans. Wh
 
 Using the amulet slot allow these to work for all species, and limit them to one form per character. (Hence eliminating the question of 'what happens if you put on multiple talismans?') They also make swapping slow, which seems probably good.
 
-We could instead add a new item slot just for talismans. (Perhaps this would be a 'flesh' slot - jam it into your body to transform!) That would help itemization (since transmuters would still get to be excited about finding amulets). However, it might feel bad for non-transmuters, since they'd have a slot 'unused' all game. It would also have implications for Ashenzari (how would piety scale?) and for UI (an octopode would have a *very* long character overview... especially if they got the macabre finger necklace!).
+We could instead add a new item slot just for talismans. (Perhaps this would be a 'flesh' slot - jam it into your body to transform!) That would help itemization (since transmuters would still get to be excited about finding amulets). However, it might feel bad for non-transmuters, since they'd have a slot 'unused' all game. It would also have implications for Ashenzari (how would piety scale?) and for UI (an octopode would have a *very* long character overview... especially if they got the macabre finger necklace!). Hiding the slot except when it's not in use might fix some of these issues.
 
 Regardless, it should be possible to find randart talismans.
 
