@@ -116,6 +116,12 @@ We could instead add a new item slot just for talismans. (Perhaps this would be 
 
 Regardless, it should be possible to find randart talismans.
 
+### Alternative: Evocable Talismans
+
+Instead of having talismans take an equipment slot, they could be usable from your inventory, probably as an e(V)ocation (not taking Evo skill) but maybe as an (a)bility. We'd probably want this evocation to take a long time to use (5-10 turns?), to avoid inventory clutter from carrying around many swappable talismans. There would be no failure chance, and the form would still be permanent once set until the player cancelled it (probably with the same ability they have now) or until it's dispelled.
+
+The main upside of this approach is not messing with Ashenzari scaling and not wasting character overview space on a slot that most characters won't use. The main downside is that we wouldn't have randart talismans, which reduces a bit of excitement for players.
+
 ## Remaining Spells
 
 All form spells will be removed.
@@ -126,7 +132,7 @@ Non-form tmut spells will be unchanged. At time of writing, that's petrify, irra
 
 - What kind of stats / damage bonuses should the new forms provide?
 - How *should* we distribute these talisman items, exactly?
-- What slot should talismans use?
+- What slot should talismans use, if any?
 - How should we theme the new 'starter form'?
 - Should we retheme ice form?
 - Is this mean to megaziggers? (And do we care?)
