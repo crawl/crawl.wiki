@@ -126,7 +126,7 @@ The main upside of this approach is not messing with Ashenzari scaling and not w
 
 All form spells will be removed.
 
-Non-form tmut spells will be unchanged. At time of writing, that's petrify, irradiate, yara's, sting, passwall, ignite poison, alistair's, wereblood, and bog.
+Non-form tmut spells will be unchanged. At time of writing, that's petrify, irradiate, yara's, sting, passwall, ignite poison, alistair's, wereblood, and bog. We could consider reschooling or removing these spells as well, but it doesn't seem necessary for at least the first draft of this approach, and it seems a little nice that the value of tmut spells and talismans vary a bit depending on how many of the other you've found.
 
 # Open Questions
 
