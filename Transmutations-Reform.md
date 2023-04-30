@@ -130,9 +130,10 @@ Non-form tmut spells will be unchanged. At time of writing, that's petrify, irra
 
 # Open Questions
 
-- What kind of stats / damage bonuses should the new forms provide?
 - How *should* we distribute these talisman items, exactly?
 - What slot should talismans use, if any?
+- How frequently do we want non-transmuters to end up using a form?
+- What kind of stats / damage bonuses should the new forms provide?
 - How should we theme the new 'starter form'?
 - Should we retheme ice form?
 - Is this mean to megaziggers? (And do we care?)
