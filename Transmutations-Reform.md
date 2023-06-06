@@ -65,7 +65,7 @@ Further, there should be a reason to keep skilling past the minimum skill requir
 
 Each talisman should use Transmutations skill, plus optionally another school (e.g. Ice or Earth). The average of these skills will determine the talisman's power. (Intelligence, Spellcasting, wizardry, and armour/shield penalties are all irrelevant. This simplifies Transmuter statting and skilling, especially early on.)
 
-There should be a minimum power for each talisman, below which it simply does not work, and a maximum power, so that low-level talismans don't scale indefinitely. Power should primarily affect the damage bonus the associated form provides, and occasionally provide other incidental bonuses. This allows players to either focus on their melee skill (e.g. UC) for more damage + attack speed, or focus Transmutations for more damage + eventual access to later forms.
+There should be a minimum power for each talisman, below which it either reduces the player's max HP or simply does not work, and a maximum power, so that low-level talismans don't scale indefinitely. Power should primarily affect the damage bonus the associated form provides, and occasionally provide other incidental bonuses. This allows players to either focus on their melee skill (e.g. UC) for more damage + attack speed, or focus Transmutations for more damage + eventual access to later forms.
 
 ## Form Types
 
@@ -75,7 +75,7 @@ Tentatively, we could use:
 
 - Weapon-agnostic forms:
   - 'Starter form' (melds auxen, perhaps themed as a 'beast form' that makes your extremities swole + distressingly furry & gives +slay)
-  - 'Dancing weapon form' (melds everything but weapon / shield / jewels)
+  - 'Dancing weapon form' (melds everything but weapon / shield / jewels) [perhaps 'hollow form' that only melds the body/cloak slot instead?]
   - Statue form
   - Lich form? (Reworked to be more effective in melee?)
 - UC-only forms:
@@ -98,29 +98,25 @@ Beastly Appendage and the other form spells are gone.
 
 Talismans should be moderately common. Transmuters should be likely (~90-95%?) to find at least one mid-level form by the time they reach Lair, and an end-game form by perhaps some time in S branches or Vaults.
 
-It's plausible that, to accomplish this, we'll need to play with vaults or to make some monster types drop talismans. We can experiment.
+It's plausible that, to accomplish this, we'll need to play with vaults or to make some monster types drop talismans. We can experiment - initial tests suggest that using about ~1% of all item weight is enough to accomplish this.
 
 Minor: it should also be possible to gain talismans through acquirement.
 
-## Dispelling and Temp-Forms
-
-Dispelling won't affect talismans.
-
-Temporary forms from e.g. polymorph or lignification will override talismans. When their effects end, the player will return to their talisman form.
-
 ## Item Details
+
+Instead of having talismans take an equipment slot, they could be usable from your inventory, probably as an e(V)ocation (not taking Evo skill) but maybe as an (a)bility. We'd probably want this evocation to take a long time to use (5-10 turns?), to avoid inventory clutter from carrying around many swappable talismans. There would be no failure chance, and the form would still be permanent once set until the player cancelled it (probably with the same ability they have now) or until it's dispelled.
+
+The main upside of this approach is not messing with Ashenzari scaling and not wasting character overview space on a slot that most characters won't use. It does make randart talismans trickier to implement, but maybe we could set up something special so that randart talismans' properties affect the player when evoked.
+
+### Alternative: Item Slots
 
 Using the amulet slot allow these to work for all species, and limit them to one form per character. (Hence eliminating the question of 'what happens if you put on multiple talismans?') They also make swapping slow, which seems probably good.
 
 We could instead add a new item slot just for talismans. (Perhaps this would be a 'flesh' slot - jam it into your body to transform!) That would help itemization (since transmuters would still get to be excited about finding amulets). However, it might feel bad for non-transmuters, since they'd have a slot 'unused' all game. It would also have implications for Ashenzari (how would piety scale?) and for UI (an octopode would have a *very* long character overview... especially if they got the macabre finger necklace!). Hiding the slot except when it's not in use might fix some of these issues.
 
+If talismans took an item slot, dispelling wouldn't affect them, and temporary forms from e.g. polymorph or lignification will override them. When their effects ended, the player would return to their talisman form.
+
 Regardless, it should be possible to find randart talismans.
-
-### Alternative: Evocable Talismans
-
-Instead of having talismans take an equipment slot, they could be usable from your inventory, probably as an e(V)ocation (not taking Evo skill) but maybe as an (a)bility. We'd probably want this evocation to take a long time to use (5-10 turns?), to avoid inventory clutter from carrying around many swappable talismans. There would be no failure chance, and the form would still be permanent once set until the player cancelled it (probably with the same ability they have now) or until it's dispelled.
-
-The main upside of this approach is not messing with Ashenzari scaling and not wasting character overview space on a slot that most characters won't use. The main downside is that we wouldn't have randart talismans, which reduces a bit of excitement for players.
 
 ## Remaining Spells
 
