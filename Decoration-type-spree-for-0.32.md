@@ -92,6 +92,8 @@ since 0.25.
 
 ![receptcales](https://github.com/crawl/crawl/assets/17419504/fa072885-180d-4757-93ad-730f7beac9b8)
 
+![animation demo](https://github.com/crawl/crawl/assets/17419504/68b9c27f-0e86-4740-be10-2d4cca0746bb)
+
 > _"A strange but sturdy construct, collecting and analyzing raw ambient magical energy. When destroyed and disrupted by sufficiently mighty magic, its energy will harmlessly disperse."_
 
 (Initial spread plans: ~40 vaults out of the 5550ish current vaults. Vehumet & Kiku vaults, ice caves, wizlabs, Snake, Elf, Zot, various D / Depths vaults. Display in-game as "arcane receptacles", "misfortune receptacles", "dimension receptacles",
