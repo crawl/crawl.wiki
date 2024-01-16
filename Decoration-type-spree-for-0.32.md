@@ -305,8 +305,8 @@ benefit from more contributions over time- getting back sultanas, snozzcumbers, 
   into stone shards- Gozag and TSO's golden statues, plus iron statues in Dis.
   With another two metallic statues coming up above, would it be weird if a
   "metal statue" was made an underlying feature for the sake of LRD's messaging
-  and damage, plus consistency with how metallic walls are diggable but otherwise
-  explicitly metal statues aren't?
+  and damage, plus consistency with how metallic walls aren't diggable but otherwise
+  explicitly metal statues are?
 
 * Are three cloud-source features too much mental overload, or is it no worse than
   the current situation of how they currently can appear from almost anywhere and
