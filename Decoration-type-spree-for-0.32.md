@@ -1,4 +1,4 @@
-# 0.32 decorations batch
+# Decoration type spree for 0.32 
 
 There's been a positive reception of the slow trickle of new decorative features over time.
 Merging in [#2903 ](https://github.com/crawl/crawl/pull/2903) added a good splash of colour
