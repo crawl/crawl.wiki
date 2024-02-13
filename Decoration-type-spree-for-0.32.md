@@ -384,6 +384,9 @@ Sample short bits:
 * Nemelex: "lost ancient cards of unsustainable magic, opening countless portals to warping chaos"
 * Okawaru: "a heartbroken general, standing in a field of corpses, dismissing the rest of their army"
 * Yredelemnul: "a god cast down from a triumvirate, spitefully joining the forces they once purged"
+* Zin: "crowds openly speaking against the Law-Giver, avowing that orcishness is not impurity"
+* TSO: "a god who once opined all orcs were evil, bringing war with the orcs' god and oceans of blood"
+* good gods: "a screed on gods who seek puppets, falsely claim holiness, and cast out the honest ones"
 
 I don't have much for plans in where to use these, as I'd like to have a reasonable quarter or third
 of the pantheon with these sorts of lines readied before bothering to get much in- this is definitely
