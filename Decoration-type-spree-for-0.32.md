@@ -387,7 +387,7 @@ Sample short bits:
 * Zin: "crowds openly speaking against the Law-Giver, avowing that orcishness is not impurity"
 * TSO: "a god who once opined all orcs were evil, bringing war with the orcs' god and oceans of blood"
 * good gods: "a screed on gods who seek puppets, falsely claim holiness, and cast out the honest ones"
-* Xom: "an age when angels worked side by side with demons, and both served the same unpredictable deity"
+* Xom: "an age when some angels worked side by side with demons, under the tutelage of the same unpredictable deity"
 * Ru: "a truth-seeking deity who discarded their original name as an obscenity"
 
 I don't have much for plans in where to use these, as I'd like to have a reasonable quarter or third
