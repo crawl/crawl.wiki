@@ -390,6 +390,7 @@ Sample short bits:
 * Xom: "an age when some angels worked alongside demons, under the tutelage of the same unpredictable deity"
 * Ru: "a truth-seeking deity who discarded their original name as an obscenity"
 * Fedhas: "rumours that a god's powers over flora formerly belonged to Zot, and were used to defend the Orb"
+* Trog/Vehumet: "a great spellbook bonfire, turning one god against another and forcing them to grant magical knowledge directly"
 
 I don't have much for plans in where to use these, as I'd like to have a reasonable quarter or third
 of the pantheon with these sorts of lines readied before bothering to get much in- this is definitely
