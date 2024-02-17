@@ -388,6 +388,7 @@ Sample short bits:
 * TSO: "a god who once opined all orcs were evil, bringing war with the orcs' god and oceans of blood"
 * good gods: "a screed on gods who seek puppets, falsely claim holiness, and cast out the honest ones"
 * Xom: "an age when angels worked side by side with demons, and both served the same unpredictable deity"
+* Ru: "a truth-seeking deity who discarded their original name as an obscenity"
 
 I don't have much for plans in where to use these, as I'd like to have a reasonable quarter or third
 of the pantheon with these sorts of lines readied before bothering to get much in- this is definitely
