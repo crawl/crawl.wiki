@@ -392,7 +392,7 @@ Sample short bits:
 * Fedhas: "rumours that a god's powers over flora formerly belonged to Zot, and were used to defend the Orb"
 * Trog/Vehumet: "a great spellbook bonfire, turning one god against another and forcing them to grant magical knowledge directly"
 * Pakellas/coglins: "a now-exiled god who loved devices over magic, inspiring goblins to strengthen themselves with greater and greater tools"
-* Elyvilon: "the legend of Jerimx, a demonspawn so devoted to healing that Elyvilon smiled on them and purged the evil from their heritage"
+* Elyvilon: "the legend of Jerimx, a demonspawn so devoted to healing that Elyvilon smiled on them and purged the evil from their heritage" [possibly put this character in a one-off vault?]
 
 I don't have much for plans in where to use these, as I'd like to have a reasonable quarter or third
 of the pantheon with these sorts of lines readied before bothering to get much in- this is definitely
