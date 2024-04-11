@@ -28,4 +28,4 @@ Many, many monster spells could use tiles. You can use `?/s ` in-game to list sp
 
 ## Unrands
 
-The artefacts Brilliance, Gloves of the Gadgeteer, and Charlatan's Orb could use new tiles. The last of those could use a new player-held icon.
+The artefacts Brilliance, Gloves of the Gadgeteer, and Charlatan's Orb could use new tiles. The first and last of those could use new player-held icons.
