@@ -1,4 +1,4 @@
-A non-comprehensive list of tiles that we could use, either replacing current ones or newly existing. Submitting pull requests with the 
+A non-comprehensive list of tiles that we could use, either replacing current ones or newly existing. Submitting pull requests with them is the most appreciated means of submission so that they don't get lost, compared to using Tavern or the reddit or the Discord.
 
 Please note the edit date on this page. This is likely to become out of date, so compare it to the state of the repo (in [rltiles](https://github.com/crawl/crawl/tree/master/crawl-ref/source/rltiles)) before going too wild.
 
@@ -6,7 +6,7 @@ Please note the edit date on this page. This is likely to become out of date, so
 * The Coglin species could use a non-placeholder player tile. Masculine & feminine variants might be nice.
 
 # Monsters
-* Rakshasas and Mara being tiger-people is an antique D&D-ism and should be replaced by high-contrast ornate fanged and furry humanoids. Their tiger tiles may be used elsewhere, later.
+* Rakshasas and Mara being tiger-people is an antique D&D-ism and should be replaced by high-contrast ornate fanged and furry humanoids. Their current tiger tiles may be used elsewhere, later.
 
 * Wendigos having antlered deer heads is an inaccurate horror trope and should be replaced with a frostbitten bloodied-ghoul sort of head.
 
@@ -16,16 +16,22 @@ Please note the edit date on this page. This is likely to become out of date, so
 
 * Creeping infernos and culcivora are using placeholder tiles.
 
-* Orcs should look slightly varied from each other with the 0.32 Beogh flavour overhaul indicating they come from all sorts of base species. New art for their heads and hands between each type would thus be appreciated.
+* Orcs should look slightly varied from each other with the 0.32 Beogh flavour overhaul indicating they come from all sorts of base species. New art for their heads and arms between each type would thus be appreciated.
+
+### Future monsters
+
+Most of these have no inherent guarantee to exist, but have a reasonable chance of being done, and if the tiles are quite good they may live for a while in rltiles' unused and player folders.
+
+* Two variants of one feminine oni, for Erolcha reflavouring plans.
+
+* A flowing, flying squid, flying the way skysharks fly.
+
+* Much looser conceits: a Peri, an albatross.
 
 # Items
 ### Evokers
 
-* Box of Beasts' tile is antique and could use a refresh.
-
-* Gell's Gravitambourine is using a placeholder tile.
-
-* Box of Beasts, Tin of Tremorstones, Sack of Spiders, and Gell's Gravitambourine need inert versions.
+* Tin of Tremorstones and Sack of Spiders need inert versions.
 
 ### Unrands
 
@@ -50,11 +56,13 @@ Please note the edit date on this page. This is likely to become out of date, so
 
 ### Spells
 
-* Brom's Barreling Boulder needs a tile of a boulder projectile that doesn't duplicate rolling boulder beetles.
+* Gell's Gavotte, Permafrost Eruption, and Hellfire Mortar have placeholder UI tiles at present.
 
-* Gell's Gavotte and Permafrost Eruption have placeholder UI tiles at present.
+* Hoarfrost cannons and Hellfire mortars are using placeholder tiles. The former should be somewhat crystalline, while the latter can still use a stone dragon motif but should more obviously resemble a mortar.
 
-Many, many monster spells could use tiles. You can use `?/s spell` in-game to list all of the spells. Many monster spells have duplicate icons, or use the generic paw 'monster spell' icon. Note that tiles that are just question marks are mostly spells not fully removed yet or player abilities that are incidentally implemented as spells, with neither state being visible in-game.
+* Brom's Barreling Boulder needs a rotating boulder tile that isn't rotating the effective lightsource. 
+
+Many, many monster spells could use tiles also. You can use `?/s spell` in-game to list all of the spells. Many monster spells have duplicate icons, or use the generic paw 'monster spell' icon. Note that tiles that are just question marks are mostly spells not fully removed yet or player abilities that are incidentally implemented as spells, with neither state being visible in-game outside of this look-up.
 
 ### Invocations
 
