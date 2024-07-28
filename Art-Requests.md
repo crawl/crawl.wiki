@@ -35,7 +35,7 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
 
 ### Unrands
 
-* The artefacts Brilliance, Gloves of the Gadgeteer, and Charlatan's Orb could use new tiles. The first and last of those could use new player-held icons.
+* The artefacts Brilliance, Gloves of the Gadgeteer, toga "Victory", and Charlatan's Orb could use new tiles. The first and last of those could use new player-held icons.
 
 # Dungeon features
 
