@@ -25,10 +25,10 @@ This list is incomplete.
    * There’s a [pull request to go to 62](https://github.com/crawl/crawl/pull/3357), which may be looked at in the future for the sake of Evocations and Throwing, but pressing beyond this is extremely implausible.
 * (_Addendum 1_: This also extends to hiding rewards in chests or barrels- it’s already a fair bit of work to deliberate through a vault’s rewards already, and if a vault needs to make anything stand out, there’s more than enough options to do so as is.)
 * (_Addendum 2_: adding more slots and then removing item sets without any compensation otherwise would heavily homogenize midgame and endgame by letting them have access to the best of all given consumables that drop in a run.)
-### __Differing types of physical weapon damage__
+#### __Differing types of physical weapon damage__
 (_e.g., skeletons weak to maces and strong vs daggers as in D&D_)
 * This mostly adds complication without any kind of noticeable effects. If the effect is strong enough to change player behaviour at all, then memorizing which is best and swapping weapons constantly is entirely unideal- the sole version of this that functions is hydras, and they function solely _because_ they're unique in that regard.
-### __Extended explicit numerical feedback__
+#### __Extended explicit numerical feedback__
 (_e.g. for stealth or Will or piety or damage dealt to monsters, or in-game monster defenses_)
 * More numbers displayed lead to more cognitive load for all (but especially new or casual) players. We attempt to display numbers only where it is crucial (such as HP, MP, AC, EV). Showing plain numbers needs a lot more context (e.g. for damage done to monsters, we'd need to announce current monster HP, etc), and while one can use any number of simulators or debug mode or spoiler look-ups to see precise numbers, it's not nearly as useful for getting better compared to just playing the game and learning positioning / threat assessment / consumables and invocations use.
 * Displaying information graphically (such as for spell power, piety, MR, stealth) has its own issues (is the scale linear or logarithmic etc.) but we hope it strikes a sufficient balance between the needs of new and seasoned players.
