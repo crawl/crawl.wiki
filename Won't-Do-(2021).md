@@ -5,7 +5,7 @@ incorporated in crawl for various reasons. It is meant both to record the
 reasons for their rejection and help people shape an idea of what is a good
 "crawl concept".
 
-This list is incomplete and is for illustration.
+This list is incomplete, out of date, and is for illustration plus historical reference. Please refer to the [current Won't Do list](https://github.com/crawl/crawl/wiki/Won't-Do-(2024)) before bringing this list up.
 
 - Choosing your colour as a Draconian
   - Dr isn't meant to be nine subspecies, but to introduce a challenge where the player must adapt to the colour.
