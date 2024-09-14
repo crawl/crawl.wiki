@@ -13,8 +13,6 @@ Also note that any tile submissions to Crawl, unless specified otherwise, are li
 
 * **Wendigos**: them having having antlered deer heads is a presumptive, deeply inaccurate horror trope, and should be replaced with a frostbitten bloodied-ghoul style of head: reference images include [[1]](https://hellboy.fandom.com/wiki/Daryl_Tynon?file=Daryl.jpg).
 
-* Quicksilver oozes don't really match up with quicksilver elementals and quicksilver dragon, and need further differentiation from the former on a visual design front. One proposed angle was to retheme them to **"void oozes"**, with a dark-stars look akin to [starcursed masses](https://github.com/crawl/crawl/blob/master/crawl-ref/source/rltiles/mon/abyss/starcursed_mass.png) but the same style of [splashing sihlouette](https://github.com/crawl/crawl/blob/master/crawl-ref/source/rltiles/mon/amorphous/quicksilver_ooze.png) and a cyan tinge instead of a blue one.
-
 * **Juggernaut simulacra and spectrals** are notably higher in danger and speed than the other form of giant-humanoid simulacra and spectrals, and should have their own unique tiles retaining the helmet- refer to the current [zombie juggernaut tile](https://github.com/crawl/crawl/blob/master/crawl-ref/source/rltiles/mon/undead/zombies/zombie_juggernaut.png) to see an example of doing such.
 
 * **Spectral demons and demon simulacra**: These have no differentiation from the current humanoid spectre and simulacrum tiles, and a few steps of each for the three demon summoning tiers (plus winged variations for simulacra) would help with using Death Channel, Sculpt Simulacrum, and Yred in extended. Refer to the already-present humanoid spectral and simulacrum tiles for each, but with exaggerated horns and tiny / large wings to differentiate them.
@@ -33,25 +31,27 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
 
 * A sinuous, flowing, flying **skysquid**, with snaking curves and not splayed tentacles, flying the way skysharks fly.
 
-* Much looser conceits: a Peri, a Fravashi, a holy albatross (with a dramatic bent wingspan), a yaktaur scribe (who casts Sigil of Binding, with scrolls on its back?)
+* Much looser conceits: a Peri, a holy albatross (with a dramatic bent wingspan), a yaktaur scribe (who casts Sigil of Binding, with scrolls on its back?)
 
 # Items
 
 ### Talismans
 
  * **Randart talismans**: All talismans currently lack differentiation between base types and artefact designs. Expanded decorative elaborations on current designs preserving their overall differentiating effects, with different palettes, would help with differentiating them fairly more.
-
+     * _All_ talismans artefact tiles will be needed at once, to prevent people from missing a given talisman type having randarts in not having its own tile.
  * Future talisman designs may be worked on in future versions. Loose concepts: a low-tier reaching waterform talisman (an amphora?), a mid-tier talisman that allows one to become a walking tome (a bookmark?).
 
 ### Evokers
 
 * The **Sack of Spiders** needs an inert version (or maybe an active version instead?) to contrast with [the current single sprite](https://github.com/crawl/crawl/blob/master/crawl-ref/source/rltiles/item/misc/misc_sack.png).
 
+* Possible future evokers for the future, with both inert and active versions: a one-colour sparkling bell, a magic coinpurse.
+
 ### Unrands
 
-* The artefacts **Brilliance**, **Gloves of the Gadgeteer**, and **the toga "Victory"** could use new floor tiles, as they are each just recolours of eveningstars, pairs of gloves, and the Robe of Clouds, respectively.
+* The artefacts **Brilliance** and **Gloves of the Gadgeteer** could use new floor tiles, as they are each just recolours of eveningstars, pairs of gloves, and the Robe of Clouds, respectively.
 
-* Brilliance could use a new equipped tile and a proper foul flame ego icon.
+* Brilliance could use a new equipped tile.
 
 * Future unrand designs and reworks: the Robe of Clouds could become a variant on steam dragon scales the way the faerie dragon scales are a variant on acid dragon scales to reduce the excess focus on robes in unrands.
 
@@ -63,6 +63,7 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
 
 * **Elf, Pandemonium, and Zot stone wall tiles**: After different stone tiles have been introduced to most other branches in the game, the remaining branches lacking in distinct stone tiles somewhat stand out, especially for their very late appearances in most games. Following the ornamentation of rock walls for their respective branches with different angles and prominent stone effects to differentiate them from other tiles
 would probably be the best approach.
+  * Zot stone walls are a somewhat lower priority because they could somewhat reasonably re-use tiles from other branches, but Pan has extremely few unique tiles to it beyond the rock- getting Pan-specific stone and metal would allow using such far more easily.
 
 * **Vaults metal walls**: The branch loses its wall differentiation from other branches after a certain depth, as metal has slowly leaked into the rest of the game over time. An alternative wall design that’s more elaborate (like [the current Vaults stone walls](https://github.com/crawl/crawl/blob/master/crawl-ref/source/rltiles/dngn/wall/vaults_stone08.png) versus [default stone walls](https://github.com/crawl/crawl/blob/master/crawl-ref/source/rltiles/dngn/wall/stone2_gray0.png)), yet in a different shade than said current stone, would help.
 
@@ -76,6 +77,7 @@ would probably be the best approach.
 * **Caches of meat** could use new tiles. They should integrate some of the flavour line contents in [database/decorlines.txt](https://github.com/crawl/crawl/blob/master/crawl-ref/source/dat/database/decorlines.txt) if at all possible- in particular, there is a fair bit of desire to see pizzas back in some form.
 
 * **Granite statue variations**: Using [all 28 granite statue tiles](https://github.com/crawl/crawl/tree/master/crawl-ref/source/rltiles/dngn/statues) everywhere throughout the game makes each of them more easily dismissed as random noise due to their lack of theme-matching purpose. Getting more specifically tailored to themes for given brances would help eventually making "sets" of statue tiles used in sets of branches each with minorly varying palettes. "Dungeon", "Lair and lair branches", "Bailies + Elf + Vaults", "Depths and Zot", "Abyss + Pan + Hells" would be a reasonable division set with slight per-branch splitting.
+    * Potential themes for such: snake statues, spider statues, shark statues, swirling vortex statues, wretched star statues, moth statues....
     * Wucad Mu's Monastery describes its statues as "strange and alien" to try and invoke its old eldritch divinations theme, and could also benefit from getting statue tiles of its own.
 
 * **Piles of debris variations**: More visual design and colour variety in both the destroyed walls and nearby rubble would help the feature fit with more wall tile sets. Ideally, try to match it up to some of the more obviously unstable and broken-down branches around the game, like Lair, Swamp, and Shoals.
@@ -87,13 +89,12 @@ would probably be the best approach.
 * **Demonic and withered plant variations**: Compared to other normal plants and bushes and fungi, the fact there’s only a single option available for either makes them notably less varied when employed in larger quantities. Getting a few extra versions would help with vaults deploying them.
 
 * Future types of further reasonable potential decorations, to make the Dungeon more visually varied, branches more distinct from one another, and to sell given areas’ flavours of civilized dwellings versus ruined wilderness:
-   * **Caches of baked goods**: pies, pasties, baguettes, hardtack, rusk, baati, bannock, and so on, with multiple different-coloured options in a pile.
    * **Metal and stone hearths**: animated roaring flames held mostly inside walls that reasonably approximate other current stone and metal tiles
-   * **Battle-standard flags**: draped-down flags mostly covering up their short stands with silhouettes of e.g. upright axes and spiked maces, a line of spears, crossed blades, a ring of daggers, a bow and arrow
+   * **Battle-standard flags**: draped-down flags mostly covering up their short stands with silhouettes of e.g. upright axes and spiked maces, a line of spears, crossed blades, a ring of daggers, a bow and arrow....
    * **Crystal prayer mirrors**: a use of crystal used sparsely as a framed standing mirror, especially since there's next to no crystal variety beyond colour throughout the game, for both housing and for the more contemplative gods
-   * **Flower patches**: Preferably slightly magical colours rather than mundane varieties, for the large number of magical beasts the game already present
-   * **Bouquets**: upright in stone vases, fallen over in broken and shattered vases, of a variety of hues for memorial and garden uses alike
-   * **Other varieties of fountain**: ripe for all sorts of further magical emphasis in the lines of blood fountains and sparkling fountains, as long as whatever it contains doesn't look like it'd hurt to walk into (e.g. no flaming fountains, deploy heavy restraint for spiky ice fountains). Fountains of sand, eyes, slime, mud, weak sparks of electricity....
+   * **Additional flower patches**: Preferably slightly magical colours rather than mundane varieties, for the large number of magical beasts the game already present
+   * **Additional Bouquets**: upright in stone vases, fallen over in broken and shattered vases, of a variety of hues for memorial and garden uses alike
+   * **Other varieties of fountain**: ripe for all sorts of further magical emphasis in the lines of blood fountains and sparkling fountains, as long as whatever it contains doesn't look like it'd hurt to walk into (e.g. no flaming fountains, deploy heavy restraint for spiky ice fountains). Fountains of sand, slime, mud, weak sparks of electricity, and so on, are all plausible options. Getting more redraws for 
    * **Apocryphal tapestries**: [See the long write-ups for these here](https://github.com/crawl/crawl/wiki/Decoration-type-spree-for-0.32#sketches).
 
 # Effects
@@ -109,7 +110,7 @@ Clouds are mostly palette swaps of a few bases with a lot of overlap between the
 
 Dramatic and highly specific spells that would benefit from not using the generic blast effects most spells use by default. In descending prominence:
 
-   * **Translocation effects** (e.g. Iskenderun's Mystic Blast, Warp Space) differentiated from hexes effects (Bolt of Devastation, Nullifying Breath)
+   * **Translocation effects** (e.g. Iskenderun's Mystic Blast, Warp Space) differentiated from hexes effects (Most hexes applying to the player, Bolt of Devastation, Nullifying Breath)
 
    * **Partially-resistable spells** versus the base element effect: Bolt of Magma / Fire Storm, Iceblast / Seracfall / Glaciate, Chain Lightning
 
