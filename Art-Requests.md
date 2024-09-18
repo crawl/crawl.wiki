@@ -8,8 +8,7 @@ Also note that any tile submissions to Crawl, unless specified otherwise, are li
 * The Coglin species could use a non-placeholder player paper doll tile that sells the exoskeleton notion better. Masculine & feminine variants might be nice.
 
 # Monsters
-* Rakshasas and **Mara**: these both being tiger-people is an antique, exoticizing D&D-ism, and should be replaced by high-contrast ornate fanged and furry humanoids. Eventually, after other demon work, their current tiger tiles may be used elsewhere, later.
-  * While a [Rakshasa tile submission currently exists](https://github.com/crawl/crawl/blob/master/crawl-ref/source/rltiles/UNUSED/monsters/accurate_rakshasa.png) and is waiting for other demon changes, Mara doesn't need to look at all like a Rakshasa anyway: references images include [[1]](https://upload.wikimedia.org/wikipedia/commons/e/e8/040_Calling_the_Earth_to_Witness_%289013210701%29.jpg) and [[2]](https://upload.wikimedia.org/wikipedia/commons/7/75/Battle_with_Mara.jpg).
+* **Mara**: The current tiger tile is a holdover in from being previously associated with exoticizing, inaccurate D&D-isms about raksahsas being tiger people. Preferrably, he'd be a green-skinned multi-armed demon with a tusked face and golden armour: references images include [[1]](https://upload.wikimedia.org/wikipedia/commons/e/e8/040_Calling_the_Earth_to_Witness_%289013210701%29.jpg) and [[2]](https://upload.wikimedia.org/wikipedia/commons/7/75/Battle_with_Mara.jpg).
 
 * **Wendigos**: them having having antlered deer heads is a presumptive, deeply inaccurate horror trope, and should be replaced with a frostbitten bloodied-ghoul style of head: reference images include [[1]](https://hellboy.fandom.com/wiki/Daryl_Tynon?file=Daryl.jpg).
 
@@ -29,11 +28,16 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
 
 * **Two variants of Erolcha** for reflavouring plans: the current pre-Lair Branches one looking somewhat drunk and dishevelled, and a future-timeline professional version where she sobered up, changed outfits into more monk-like clothing, and works as a proper torturer for the Hells. To keep parity with console and differentiate from ogre mages, the technicolour choice of skin should probably be blue.
 
-* A sinuous, flowing, flying **skysquid**, with snaking curves and not splayed tentacles, flying the way skysharks fly.
+* A sinuous, flowing, flying **skysquid**, with snaking curves rather than splitting splayed tentacles, flying the way skysharks fly.
 
-* Much looser conceits: a Peri, a holy albatross (with a dramatic bent wingspan), a yaktaur scribe (who casts Sigil of Binding, with scrolls on its back?)
+* Much looser conceits: a Peri, a holy albatross (with a dramatic bent wingspan), a ghostly dijiang.
+
+* The Fravashi tile is current a placeholder, though it contains the desired anatomy and colour schema as a useful reference point.
 
 # Items
+
+### Armour
+ * Troll leather randarts are identical to normal troll leather armour.
 
 ### Talismans
 
@@ -93,7 +97,7 @@ would probably be the best approach.
    * **Battle-standard flags**: draped-down flags mostly covering up their short stands with silhouettes of e.g. upright axes and spiked maces, a line of spears, crossed blades, a ring of daggers, a bow and arrow....
    * **Crystal prayer mirrors**: a use of crystal used sparsely as a framed standing mirror, especially since there's next to no crystal variety beyond colour throughout the game, for both housing and for the more contemplative gods
    * **Additional flower patches**: Preferably slightly magical colours rather than mundane varieties, for the large number of magical beasts the game already present
-   * **Additional Bouquets**: upright in stone vases, fallen over in broken and shattered vases, of a variety of hues for memorial and garden uses alike
+   * **Additional bouquets**: upright in stone vases, fallen over in broken and shattered vases, of a variety of hues for memorial and garden uses alike
    * **Other varieties of fountain**: ripe for all sorts of further magical emphasis in the lines of blood fountains and sparkling fountains, as long as whatever it contains doesn't look like it'd hurt to walk into (e.g. no flaming fountains, deploy heavy restraint for spiky ice fountains). Fountains of sand, slime, mud, weak sparks of electricity, and so on, are all plausible options. Getting more redraws for 
    * **Apocryphal tapestries**: [See the long write-ups for these here](https://github.com/crawl/crawl/wiki/Decoration-type-spree-for-0.32#sketches).
 
