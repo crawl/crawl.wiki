@@ -18,8 +18,6 @@ Also note that any tile submissions to Crawl, unless specified otherwise, are li
 
 * **Creeping infernos** are using placeholder tiles. As fiery explosives, figuring out what these look like without intersecting with orbs of fire or clouds of flame is tricky- some sort of non-standard alien nature, like the [current one’s mass of eyes](https://github.com/crawl/crawl/blob/master/crawl-ref/source/rltiles/mon/nonliving/creeping_inferno.png) without the lurking horror shadows surround it, would probably help. An appearance akin to a [carpet of flames](https://github.com/crawl/crawl/blob/master/crawl-ref/source/rltiles/UNUSED/gui/ignis_sea_of_fire.png) would also help differentiate it more from clouds and orbs. They shouldn't look like actual creatures, though.
 
-* **Living spell variety**: With the variety of different living spell uses now (Petrify, Smiting, Iceblast, Crystal Spear, Force Lance), it’d be good for some of these “canon” options to get more differentiation from one another to ease the parsing burden of any further new living spells being added. A new base looking entirely different from foxfires and marshlight wisps would help (either of less substance or swapped around curves), and some of those living spells themselves looking rocky, icy, crystalline, and so on and so forth would also help.
-
 * Orcs could look slightly varied from each other with the 0.32 Beogh flavour overhaul indicating they come from all sorts of base species. New art for their heads and arms between each type indicating slightly different skin tones, the former presence of fins or scales or feathers, and so on would be appreciated (if understandably difficult).
 
 ### Future monsters
@@ -30,14 +28,14 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
 
 * A sinuous, flowing, flying **skysquid**, with snaking curves rather than splitting splayed tentacles, flying the way skysharks fly.
 
-* Much looser conceits: a Peri, a holy albatross (with a dramatic bent wingspan), a ghostly dijiang.
+* Much looser conceits: a Peri, a holy albatross (with a dramatic bent wingspan), a illusory dijiang, a newer and much fancier silver star.
 
 * The Fravashi tile is current a placeholder, though it contains the desired anatomy and colour schema as a useful reference point.
 
 # Items
 
 ### Armour
- * Troll leather randarts are identical to normal troll leather armour.
+ * Troll leather randarts are identical to normal troll leather armour and could use differentiation.
 
 ### Talismans
 
@@ -53,7 +51,7 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
 
 ### Unrands
 
-* The artefacts **Brilliance** and **Gloves of the Gadgeteer** could use new floor tiles, as they are each just recolours of eveningstars, pairs of gloves, and the Robe of Clouds, respectively.
+* The artefacts **the Robe of Folly** and **Gloves of the Gadgeteer** could use new floor tiles.
 
 * Brilliance could use a new equipped tile.
 
@@ -78,7 +76,7 @@ would probably be the best approach.
 * **Stone arch variants**: Tile variations on the arrival stone arches themed for those portals would also be usable for stone arches as decoration throughout the rest of the game, which would be usefully appreciated.
 
 ### Decor
-* **Caches of meat** could use new tiles. They should integrate some of the flavour line contents in [database/decorlines.txt](https://github.com/crawl/crawl/blob/master/crawl-ref/source/dat/database/decorlines.txt) if at all possible- in particular, there is a fair bit of desire to see pizzas back in some form.
+* **Caches of meat** could use additional tiles. They should integrate some of the flavour line contents in [database/decorlines.txt](https://github.com/crawl/crawl/blob/master/crawl-ref/source/dat/database/decorlines.txt) if at all possible.
 
 * **Granite statue variations**: Using [all 28 granite statue tiles](https://github.com/crawl/crawl/tree/master/crawl-ref/source/rltiles/dngn/statues) everywhere throughout the game makes each of them more easily dismissed as random noise due to their lack of theme-matching purpose. Getting more specifically tailored to themes for given brances would help eventually making "sets" of statue tiles used in sets of branches each with minorly varying palettes. "Dungeon", "Lair and lair branches", "Bailies + Elf + Vaults", "Depths and Zot", "Abyss + Pan + Hells" would be a reasonable division set with slight per-branch splitting.
     * Potential themes for such: snake statues, spider statues, shark statues, swirling vortex statues, wretched star statues, moth statues....
@@ -90,7 +88,7 @@ would probably be the best approach.
 
 * **Deep and shallow water variants**: With water used constantly throughout the game for various level differentiation purposes, animated themed variants would help sell the presence of such throughout the game, as is done for Shoals and occasionally leaned on for the green water in Sewers. Potential forms for this: purple-cyan faint magic sparkles for magic-studying locales, small chunks of ice for Ice Caves and Cocytus, and floating bones and skulls for undead and demonic branches.
 
-* **Demonic and withered plant variations**: Compared to other normal plants and bushes and fungi, the fact there’s only a single option available for either makes them notably less varied when employed in larger quantities. Getting a few extra versions would help with vaults deploying them.
+* **Demonic and withered plant variations**: Compared to other normal plants and bushes and fungi, the fact there’s only a single option available for either makes them notably less varied when either is deployed in larger quantities. Getting a few extra versions would help with vaults deploying them.
 
 * Future types of further reasonable potential decorations, to make the Dungeon more visually varied, branches more distinct from one another, and to sell given areas’ flavours of civilized dwellings versus ruined wilderness:
    * **Metal and stone hearths**: animated roaring flames held mostly inside walls that reasonably approximate other current stone and metal tiles
@@ -98,7 +96,8 @@ would probably be the best approach.
    * **Crystal prayer mirrors**: a use of crystal used sparsely as a framed standing mirror, especially since there's next to no crystal variety beyond colour throughout the game, for both housing and for the more contemplative gods
    * **Additional flower patches**: Preferably slightly magical colours rather than mundane varieties, for the large number of magical beasts the game already present
    * **Additional bouquets**: upright in stone vases, fallen over in broken and shattered vases, of a variety of hues for memorial and garden uses alike
-   * **Other varieties of fountain**: ripe for all sorts of further magical emphasis in the lines of blood fountains and sparkling fountains, as long as whatever it contains doesn't look like it'd hurt to walk into (e.g. no flaming fountains, deploy heavy restraint for spiky ice fountains). Fountains of sand, slime, mud, weak sparks of electricity, and so on, are all plausible options. Getting more redraws for 
+   * **Other varieties of fountain**: ripe for all sorts of further magical emphasis in the lines of blood fountains and sparkling fountains, as long as whatever it contains doesn't look like it'd hurt to walk into (e.g. no flaming fountains, deploy heavy restraint for spiky ice fountains). Fountains of sand, slime, mud, weak sparks of electricity, and so on, are all plausible options.
+       * (Additionally, redrawing the other fancy fountains in the vaults folder to have dry and eye variations would help with deploying them in differing branches.)
    * **Apocryphal tapestries**: [See the long write-ups for these here](https://github.com/crawl/crawl/wiki/Decoration-type-spree-for-0.32#sketches).
 
 # Effects
@@ -148,7 +147,7 @@ Dramatic and highly specific spells that would benefit from not using the generi
 
 A decent fraction of player mutations are missing tiles or are sharing placeholder ones. In-game, type `?/u mut` to list all of the mutations with their tiles (if any). Note that many may need multiple levels- it should be mentioned in the description itself, but one can also check [mutation-data.h](https://github.com/crawl/crawl/blob/master/crawl-ref/source/mutation-data.h) to confirm which mutations have which levels of spells.
 
-* **Hooves** currently lack three seperate levels of mutation differentiation, and all still use [the same one tile](https://github.com/crawl/crawl/blob/master/crawl-ref/source/rltiles/gui/mutations/hooves_1.png).
+* **Hooves** currently lack three separate levels of mutation differentiation, and all still use [the same one tile](https://github.com/crawl/crawl/blob/master/crawl-ref/source/rltiles/gui/mutations/hooves_1.png).
 * **Player species innate traits** should prioritize the most popular ones (Minotaur headbutt, Mountain Dwarf runic magic and artefact enchanting, all Coglin traits, Octopode nimble swimmer and tentacles, Gnoll strong nose and distributed training), since they’ll be seen the most, and the most unconventional species (Barachi hop and daystalker, Armataur tails and rampage-regen, Formicid four-arms), since their flavour needs to be more obvious and established in demonstrable and visible fashions.
 * Remaining mutations that could do with tiles after that point:
 
