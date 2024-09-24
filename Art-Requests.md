@@ -28,7 +28,9 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
 
 * A sinuous, flowing, flying **skysquid**, with snaking curves rather than splitting splayed tentacles, flying the way skysharks fly.
 
-* Much looser conceits: a Peri, a holy albatross (with a dramatic bent wingspan), a illusory dijiang, a newer and much fancier silver star.
+* A Peri, both holy and fey, thin and feminine and possibly short. Reference images: [[1]](https://commons.wikimedia.org/wiki/File:Moreau_-_R%C3%AAve_d%27Orient_or_La_P%C3%A9ri_Dream_of_the_Orient_or_The_Peri,_lot-5094185.jpg), [[2]](https://commons.wikimedia.org/wiki/Category:Peri#/media/File:An_angel,_flying,_with_cup_and_wine_flask_(FGA_F1937.7).jpg), [[3]](https://commons.wikimedia.org/wiki/File:Pari_detail_from_Pari_holding_a_unique_animal._19th_cent._Rajput_style_Bhopal_museum_(cropped).JPG), [[4]](https://static.wikia.nocookie.net/megamitensei/images/f/f1/Peri.png/revision/latest/scale-to-width-down/1000?cb=20240416031532), [[5]](https://2e.aonprd.com/Images/Monsters/Peri.png)
+
+* Much looser conceits: a holy albatross (with a dramatically-large bent wingspan), a illusory dijiang (demonic), a newer and much fancier silver star.
 
 * The Fravashi tile is current a placeholder, though it contains the desired anatomy and colour schema as a useful reference point.
 
