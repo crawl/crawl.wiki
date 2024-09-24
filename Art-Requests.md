@@ -10,13 +10,13 @@ Also note that any tile submissions to Crawl, unless specified otherwise, are li
 # Monsters
 * **Mara**: The current tiger tile is a holdover in from being previously associated with exoticizing, inaccurate D&D-isms about raksahsas being tiger people. Preferrably, he'd be a green-skinned multi-armed demon with a tusked face and golden armour: references images include [[1]](https://upload.wikimedia.org/wikipedia/commons/e/e8/040_Calling_the_Earth_to_Witness_%289013210701%29.jpg) and [[2]](https://upload.wikimedia.org/wikipedia/commons/7/75/Battle_with_Mara.jpg).
 
-* **Wendigos**: them having having antlered deer heads is a presumptive, deeply inaccurate horror trope, and should be replaced with a frostbitten bloodied-ghoul style of head: reference images include [[1]](https://hellboy.fandom.com/wiki/Daryl_Tynon?file=Daryl.jpg).
-
 * **Juggernaut simulacra and spectrals** are notably higher in danger and speed than the other form of giant-humanoid simulacra and spectrals, and should have their own unique tiles retaining the helmet- refer to the current [zombie juggernaut tile](https://github.com/crawl/crawl/blob/master/crawl-ref/source/rltiles/mon/undead/zombies/zombie_juggernaut.png) to see an example of doing such.
 
 * **Spectral demons and demon simulacra**: These have no differentiation from the current humanoid spectre and simulacrum tiles, and a few steps of each for the three demon summoning tiers (plus winged variations for simulacra) would help with using Death Channel, Sculpt Simulacrum, and Yred in extended. Refer to the already-present humanoid spectral and simulacrum tiles for each, but with exaggerated horns and tiny / large wings to differentiate them.
 
 * **Creeping infernos** are using placeholder tiles. As fiery explosives, figuring out what these look like without intersecting with orbs of fire or clouds of flame is tricky- some sort of non-standard alien nature, like the [current one’s mass of eyes](https://github.com/crawl/crawl/blob/master/crawl-ref/source/rltiles/mon/nonliving/creeping_inferno.png) without the lurking horror shadows surround it, would probably help. An appearance akin to a [carpet of flames](https://github.com/crawl/crawl/blob/master/crawl-ref/source/rltiles/UNUSED/gui/ignis_sea_of_fire.png) would also help differentiate it more from clouds and orbs. They shouldn't look like actual creatures, though.
+
+* **Wendigos**: them having having antlered deer heads is completely inaccurate, appropriation at best [(1)](https://thecreaturecodex.tumblr.com/post/696333813349072896/), and should be replaced with a frostbitten bloodied-ghoul style of head: reference images include [[1]](https://hellboy.fandom.com/wiki/Daryl_Tynon?file=Daryl.jpg). (It might be reasonable to just rename the monster entirely instead, though.)
 
 * Orcs could look slightly varied from each other with the 0.32 Beogh flavour overhaul indicating they come from all sorts of base species. New art for their heads and arms between each type indicating slightly different skin tones, the former presence of fins or scales or feathers, and so on would be appreciated (if understandably difficult).
 
@@ -47,7 +47,7 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
 
 * The **Sack of Spiders** needs an inert version (or maybe an active version instead?) to contrast with [the current single sprite](https://github.com/crawl/crawl/blob/master/crawl-ref/source/rltiles/item/misc/misc_sack.png).
 
-* Possible future evokers for the future, with both inert and active versions: a one-colour sparkling bell, a magic coinpurse.
+* Possible future evokers for the future, with both inert and active versions: a non-rainbow sparkling bell, a magic coinpurse.
 
 ### Unrands
 
