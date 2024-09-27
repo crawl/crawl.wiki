@@ -49,7 +49,7 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
 
 * The **Sack of Spiders** needs an inert version (or maybe an active version instead?) to contrast with [the current single sprite](https://github.com/crawl/crawl/blob/master/crawl-ref/source/rltiles/item/misc/misc_sack.png).
 
-* Possible future evokers for the future, with both inert and active versions: a non-rainbow sparkling bell, a magic coinpurse.
+* Possible future evokers for the future, with both inert and active versions: a non-rainbow sparkling sheep's bell, a magic coinpurse.
 
 ### Unrands
 
