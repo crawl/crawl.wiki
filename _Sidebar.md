@@ -1,2 +1,4 @@
 - [[Home]]
 - [Guide and FAQ for contributing to crawl](https://github.com/crawl/crawl/blob/master/crawl-ref/docs/develop/contribution-process.md)
+- [Art Requests](https://github.com/crawl/crawl/wiki/Art-Requests)
+- [Won't Do](https://github.com/crawl/crawl/wiki/Won't-Do-(2024))
