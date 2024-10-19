@@ -9,12 +9,11 @@ Also note that any tile submissions to Crawl, unless specified otherwise, are li
 
 # Monsters
 * **Mara**: The current tiger tile is a holdover in from being previously associated with exoticizing, inaccurate D&D-isms about raksahsas being tiger people. Preferrably, he'd be a green-skinned multi-armed demon with a tusked face and golden armour: references images include [[1]](https://upload.wikimedia.org/wikipedia/commons/e/e8/040_Calling_the_Earth_to_Witness_%289013210701%29.jpg) and [[2]](https://upload.wikimedia.org/wikipedia/commons/7/75/Battle_with_Mara.jpg).
+    * (Mara could do with a buff anyway, so making the tile ready to dual-wield as the provided reference images prepares more than one weapon is fine and specifically desired.)
 
 * **Juggernaut simulacra and spectrals** are notably higher in danger and speed than the other form of giant-humanoid simulacra and spectrals, and should have their own unique tiles retaining the helmet- refer to the current [zombie juggernaut tile](https://github.com/crawl/crawl/blob/master/crawl-ref/source/rltiles/mon/undead/zombies/zombie_juggernaut.png) to see an example of doing such.
 
 * **Spectral demons and demon simulacra**: These have no differentiation from the current humanoid spectre and simulacrum tiles, and a few steps of each for the three demon summoning tiers (plus winged variations for simulacra) would help with using Death Channel, Sculpt Simulacrum, and Yred in extended. Refer to the already-present humanoid spectral and simulacrum tiles for each, but with exaggerated horns and tiny / large wings to differentiate them.
-
-* **Creeping infernos** are using placeholder tiles. As fiery explosives, figuring out what these look like without intersecting with orbs of fire or clouds of flame is tricky- some sort of non-standard alien nature, like the [current one’s mass of eyes](https://github.com/crawl/crawl/blob/master/crawl-ref/source/rltiles/mon/nonliving/creeping_inferno.png) without the lurking horror shadows surround it, would probably help. An appearance akin to a [carpet of flames](https://github.com/crawl/crawl/blob/master/crawl-ref/source/rltiles/UNUSED/gui/ignis_sea_of_fire.png) would also help differentiate it more from clouds and orbs. They shouldn't look like actual creatures, though.
 
 * **Wendigos**: them having having antlered deer heads is completely inaccurate, appropriation at best [(1)](https://thecreaturecodex.tumblr.com/post/696333813349072896/), and should be replaced with a frostbitten bloodied-ghoul style of head: reference images include [[1]](https://hellboy.fandom.com/wiki/Daryl_Tynon?file=Daryl.jpg). (It might be reasonable to just rename the monster entirely instead, though.)
 
@@ -55,7 +54,7 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
 
 * The artefacts **the Robe of Folly** and **Gloves of the Gadgeteer** could use new floor tiles.
 
-* Brilliance could use a new equipped tile.
+* Cigotvui's Embrace and Brilliance could use more appropriate player paper doll equipped tiles.
 
 * Future unrand designs and reworks: the Robe of Clouds could become a variant on steam dragon scales the way the faerie dragon scales are a variant on acid dragon scales to reduce the excess focus on robes in unrands.
 
@@ -67,7 +66,7 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
 
 * **Elf, Pandemonium, and Zot stone wall tiles**: After different stone tiles have been introduced to most other branches in the game, the remaining branches lacking in distinct stone tiles somewhat stand out, especially for their very late appearances in most games. Following the ornamentation of rock walls for their respective branches with different angles and prominent stone effects to differentiate them from other tiles
 would probably be the best approach.
-  * Zot stone walls are a somewhat lower priority because they could somewhat reasonably re-use tiles from other branches, but Pan has extremely few unique tiles to it beyond the rock- getting Pan-specific stone and metal would allow using such far more easily.
+  * Zot stone walls are a somewhat lower priority because they could somewhat reasonably re-use tiles from other branches, but Pan has extremely few unique tiles to it beyond the rock- getting Pan-specific stone and metal would also help with making said Zot tiles.
 
 * **Vaults metal walls**: The branch loses its wall differentiation from other branches after a certain depth, as metal has slowly leaked into the rest of the game over time. An alternative wall design that’s more elaborate (like [the current Vaults stone walls](https://github.com/crawl/crawl/blob/master/crawl-ref/source/rltiles/dngn/wall/vaults_stone08.png) versus [default stone walls](https://github.com/crawl/crawl/blob/master/crawl-ref/source/rltiles/dngn/wall/stone2_gray0.png)), yet in a different shade than said current stone, would help.
 
@@ -80,8 +79,9 @@ would probably be the best approach.
 ### Decor
 * **Caches of meat** could use additional tiles. They should integrate some of the flavour line contents in [database/decorlines.txt](https://github.com/crawl/crawl/blob/master/crawl-ref/source/dat/database/decorlines.txt) if at all possible.
 
-* **Granite statue variations**: Using [all 28 granite statue tiles](https://github.com/crawl/crawl/tree/master/crawl-ref/source/rltiles/dngn/statues) everywhere throughout the game makes each of them more easily dismissed as random noise due to their lack of theme-matching purpose. Getting more specifically tailored to themes for given brances would help eventually making "sets" of statue tiles used in sets of branches each with minorly varying palettes. "Dungeon", "Lair and lair branches", "Bailies + Elf + Vaults", "Depths and Zot", "Abyss + Pan + Hells" would be a reasonable division set with slight per-branch splitting.
-    * Potential themes for such: snake statues, spider statues, shark statues, swirling vortex statues, wretched star statues, moth statues....
+* **Granite statue variations**: Using [all 28 granite statue tiles](https://github.com/crawl/crawl/tree/master/crawl-ref/source/rltiles/dngn/statues) everywhere throughout the game makes each of them more easily dismissed as random noise due to their lack of theme-matching purpose. Getting more specifically tailored to themes for given brances would help eventually making "sets" of statue tiles used in sets of branches each with minorly varying palettes. "Dungeon", "Lair and lair branches", "Bailies + Elf + Vaults", "Depths and Zot", "Abyss + Pan + Hells" would be a reasonable division set with slight per-branch splitting, but it would need a few number of further tiles added.
+    * Potential themes for such: snake statues, spider statues, shark statues, sheep statues, eye statues, elemental statues, swirling vortex statues, wretched star statues, moth statues....
+    * [8e166ad](https://github.com/crawl/crawl/commit/8e166ad1d299be8f02a2dfd8b0d6f2a1b7f89fab) has started this for Depths and Zot, but Zot definitely need more to work with.
     * Wucad Mu's Monastery describes its statues as "strange and alien" to try and invoke its old eldritch divinations theme, and could also benefit from getting statue tiles of its own.
 
 * **Piles of debris variations**: More visual design and colour variety in both the destroyed walls and nearby rubble would help the feature fit with more wall tile sets. Ideally, try to match it up to some of the more obviously unstable and broken-down branches around the game, like Lair, Swamp, and Shoals.
@@ -96,10 +96,10 @@ would probably be the best approach.
    * **Metal and stone hearths**: animated roaring flames held mostly inside walls that reasonably approximate other current stone and metal tiles
    * **Battle-standard flags**: draped-down flags mostly covering up their short stands with silhouettes of e.g. upright axes and spiked maces, a line of spears, crossed blades, a ring of daggers, a bow and arrow....
    * **Crystal prayer mirrors**: a use of crystal used sparsely as a framed standing mirror, especially since there's next to no crystal variety beyond colour throughout the game, for both housing and for the more contemplative gods
-   * **Additional flower patches**: Preferably slightly magical colours rather than mundane varieties, for the large number of magical beasts the game already present
-   * **Additional bouquets**: upright in stone vases, fallen over in broken and shattered vases, of a variety of hues for memorial and garden uses alike
-   * **Other varieties of fountain**: ripe for all sorts of further magical emphasis in the lines of blood fountains and sparkling fountains, as long as whatever it contains doesn't look like it'd hurt to walk into (e.g. no flaming fountains, deploy heavy restraint for spiky ice fountains). Fountains of sand, slime, mud, weak sparks of electricity, and so on, are all plausible options.
-       * (Additionally, redrawing the other fancy fountains in the vaults folder to have dry and eye variations would help with deploying them in differing branches.)
+   * **Additional flower patches**: Preferably slightly magical colours rather than mundane varieties, for the large number of magical beasts the game already presents
+   * **Additional bouquet vases**: There's only one each for upright colourful ones, lonely dying ones, and two each for shattered ones.
+   * **Other varieties of fountain**: ripe for all sorts of further magical emphasis in the lines of blood fountains and sparkling fountains, as long as whatever it contains doesn't look like it'd hurt to walk into (e.g. no flaming fountains, deploy heavy restraint for spiky ice fountains). Fountains of sand, slime, mud, weak sparks of electricity, and so on, are all plausible options. This may need a bunch of god write-ups in the style of 8966e59, however....
+       * (Additionally, redrawing the other fancy fountains in the vaults folder to have dry and eye variations would help with deploying them for differentiation across branches.)
    * **Apocryphal tapestries**: [See the long write-ups for these here](https://github.com/crawl/crawl/wiki/Decoration-type-spree-for-0.32#sketches).
 
 # Effects
@@ -117,7 +117,7 @@ Dramatic and highly specific spells that would benefit from not using the generi
 
    * **Translocation effects** (e.g. Iskenderun's Mystic Blast, Warp Space) differentiated from hexes effects (Most hexes applying to the player, Bolt of Devastation, Nullifying Breath)
 
-   * **Partially-resistable spells** versus the base element effect: Bolt of Magma / Fire Storm, Iceblast / Seracfall / Glaciate, Chain Lightning
+   * **Partially-resistable spells** versus the base element effect: Spit Lava / Bolt of Magma / Fire Storm, Iceblast / Seracfall / Glaciate, Chain Lightning
 
    * **Strong debuffing spells seen via wands and later on elsewhere**: Quicksilver Bolt (resembling actual grey liquid mercury, but with a prominent purple highlighting), Fastroot / Grasping Roots, Corrosive Bolt / Spit Acid
 
@@ -133,12 +133,10 @@ Dramatic and highly specific spells that would benefit from not using the generi
 
 ### Spells
 
-* **Gell's Gavotte, Permafrost Eruption UI icons**: Both have placeholder tiles at present.
-
-* **Artillery monsters**: Hoarfrost cannon monsters and hellfire mortar monsters are using placeholder tiles. The former should be somewhat crystalline, while the latter can still use a stone dragon motif but should more obviously resemble a mortar- compare to the [Huolongchushui](https://en.wikipedia.org/wiki/Huolongchushui#/media/File:Chinese_Multistage_Rocket.JPG).
+* **Gell's Gavotte** has a placeholder tiles at present.
 
 * **Generic monster spell icons**: A couple dozen monster spells are still left. One can use `?/s spell` in-game to list all of the spells. Many monster spells have duplicate icons, or use the generic paw 'monster spell' icon. Note that tiles that are [just question marks](https://github.com/crawl/crawl/blob/master/crawl-ref/source/rltiles/misc/error.png) are mostly spells not fully removed yet or player abilities that are incidentally implemented as spells, with neither state being visible in-game outside of this look-up.
-    * A quick list of everything still using generic paws are: Avatar Song, Blink Allies Away, Blink Allies Encircling, Call Down Lightning, Call Lost Souls, Creeping Frost, Death Rattle, Dimensional Anchor, Flash Freeze, Holy Breath, Hunting Call, Hurl Sludge, March of Sorrows, Mesmerise, Primal Wave, Pyroclastic Surge, Resonance Strike, Siren Song, Still Winds, Stoke Flames, Throw Barbs,  Vitrify, Vitrifying Gaze, Waterstrike, Wind Blast.
+    * A quick list of everything still using generic paws are: Call Down Lightning, Call Lost Souls, Creeping Frost, Death Rattle, Holy Breath, Hunting Call, Hurl Sludge, March of Sorrows, Primal Wave, Pyroclastic Surge, Resonance Strike, Still Winds, Stoke Flames, Throw Barbs, Waterstrike, Wind Blast.
 
 ### Invocations
 
@@ -154,7 +152,7 @@ A decent fraction of player mutations are missing tiles or are sharing placehold
 * Remaining mutations that could do with tiles after that point:
 
     * **Regular mutations**: Deformed body, frail, inability to drink after injury, inability to read after injury, repulsion field, screaming, stinger, sturdy frame, subdued magic, tentacle spike, wild magic
-    * **Other innate traits**: big wings, divine attributes, double potion healing, drunken brawling, evasive flight, explore regen, extra vitality, floating, HP casting, in touch with death, innate caster, inviolate magic, iron-fused scales, mertail, naga tail, slowness, speed, tough skin
+    * **Other innate traits**: big wings, divine attributes, double potion healing, drunken brawling, evasive flight, explore regen, extra vitality, floating, HP casting, in touch with death, innate caster, inviolate magic, iron-fused scales, naga tail, slowness, speed, tough skin
     * **Demonspawn mutations**: augmentation, bedevilling, black mark, demonic touch, sanguine armour, spiny, weakness stinger
     * **Ru sacrifices**: cowardly, disrupted magic, hated by all, missing a hand, mp-powered wands, no Conjurations magic, no Fire magic, reduced AC, reduced EV, unskilled
     * **Jiyva gifts**: jelly absorbing missiles, pseudopods, tendrils, translucent skin
