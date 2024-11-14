@@ -4,9 +4,6 @@ Please note the edit date on this page. This is likely to become out of date, so
 
 Also note that any tile submissions to Crawl, unless specified otherwise, are licensed under the [Creative Commons Zero license](https://creativecommons.org/publicdomain/zero/1.0/) and enter the public domain.
 
-# Players
-* The Coglin species could use a non-placeholder player paper doll tile that sells the exoskeleton notion better. Masculine & feminine variants might be nice.
-
 # Monsters
 * **Mara**: The current tiger tile is a holdover in from being previously associated with exoticizing, inaccurate D&D-isms about raksahsas being tiger people. Preferrably, he'd be a green-skinned multi-armed demon with a tusked face and golden armour: references images include [[1]](https://upload.wikimedia.org/wikipedia/commons/e/e8/040_Calling_the_Earth_to_Witness_%289013210701%29.jpg) and [[2]](https://upload.wikimedia.org/wikipedia/commons/7/75/Battle_with_Mara.jpg).
     * (Mara could do with a buff anyway, so making the tile ready to dual-wield as the provided reference images prepares more than one weapon is fine and specifically desired.)
@@ -64,9 +61,8 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
 
 * **Grass floor tile replacements**: The current ones are somewhat blurry and muddy. A replacement with more obvious distinguishable tufts of grass (but which still tiles properly against other tiles without being cutoff) would help further extend its usability throughout more of the game.
 
-* **Elf, Pandemonium, and Zot stone wall tiles**: After different stone tiles have been introduced to most other branches in the game, the remaining branches lacking in distinct stone tiles somewhat stand out, especially for their very late appearances in most games. Following the ornamentation of rock walls for their respective branches with different angles and prominent stone effects to differentiate them from other tiles
+* **Elf and Zot stone wall tiles**: After different stone tiles have been introduced to most other branches in the game, the remaining branches lacking in distinct stone tiles somewhat stand out, especially for their very late appearances in most games. Following the ornamentation of rock walls for their respective branches with different angles and prominent stone effects to differentiate them from other tiles
 would probably be the best approach.
-  * Zot stone walls are a somewhat lower priority because they could somewhat reasonably re-use tiles from other branches, but Pan has extremely few unique tiles to it beyond the rock- getting Pan-specific stone and metal would also help with making said Zot tiles.
 
 * **Vaults metal walls**: The branch loses its wall differentiation from other branches after a certain depth, as metal has slowly leaked into the rest of the game over time. An alternative wall design that’s more elaborate (like [the current Vaults stone walls](https://github.com/crawl/crawl/blob/master/crawl-ref/source/rltiles/dngn/wall/vaults_stone08.png) versus [default stone walls](https://github.com/crawl/crawl/blob/master/crawl-ref/source/rltiles/dngn/wall/stone2_gray0.png)), yet in a different shade than said current stone, would help.
 
@@ -96,7 +92,7 @@ would probably be the best approach.
    * **Metal and stone hearths**: animated roaring flames held mostly inside walls that reasonably approximate other current stone and metal tiles
    * **Battle-standard flags**: draped-down flags mostly covering up their short stands with silhouettes of e.g. upright axes and spiked maces, a line of spears, crossed blades, a ring of daggers, a bow and arrow....
    * **Crystal prayer mirrors**: a use of crystal used sparsely as a framed standing mirror, especially since there's next to no crystal variety beyond colour throughout the game, for both housing and for the more contemplative gods
-   * **Additional flower patches**: Preferably slightly magical colours rather than mundane varieties, for the large number of magical beasts the game already presents
+   * **Additional flower patches**: Preferably slightly magical colours rather than mundane varieties, for the large number of magical beasts the game already presents.
    * **Additional bouquet vases**: There's only one each for upright colourful ones, lonely dying ones, and two each for shattered ones.
    * **Other varieties of fountain**: ripe for all sorts of further magical emphasis in the lines of blood fountains and sparkling fountains, as long as whatever it contains doesn't look like it'd hurt to walk into (e.g. no flaming fountains, deploy heavy restraint for spiky ice fountains). Fountains of sand, slime, mud, weak sparks of electricity, and so on, are all plausible options. This may need a bunch of god write-ups in the style of 8966e59, however....
        * (Additionally, redrawing the other fancy fountains in the vaults folder to have dry and eye variations would help with deploying them for differentiation across branches.)
@@ -115,9 +111,9 @@ Clouds are mostly palette swaps of a few bases with a lot of overlap between the
 
 Dramatic and highly specific spells that would benefit from not using the generic blast effects most spells use by default. In descending prominence:
 
-   * **Translocation effects** (e.g. Iskenderun's Mystic Blast, Warp Space) differentiated from hexes effects (Most hexes applying to the player, Bolt of Devastation, Nullifying Breath)
+   * **Translocation damage** (e.g. Iskenderun's Mystic Blast) differentiated from hexes effects (Most hexes applying to the player, Bolt of Devastation, Nullifying Breath)
 
-   * **Partially-resistable spells** versus the base element effect: Spit Lava / Bolt of Magma / Fire Storm, Iceblast / Seracfall / Glaciate, Chain Lightning
+   * **Partially-resistable spells** versus the base element effect: Flash Freeze, Chain Lightning
 
    * **Strong debuffing spells seen via wands and later on elsewhere**: Quicksilver Bolt (resembling actual grey liquid mercury, but with a prominent purple highlighting), Fastroot / Grasping Roots, Corrosive Bolt / Spit Acid
 
@@ -133,7 +129,7 @@ Dramatic and highly specific spells that would benefit from not using the generi
 
 ### Spells
 
-* **Gell's Gavotte** has a placeholder tiles at present.
+* **Gell's Gavotte** has a placeholder tile at present.
 
 * **Generic monster spell icons**: A couple dozen monster spells are still left. One can use `?/s spell` in-game to list all of the spells. Many monster spells have duplicate icons, or use the generic paw 'monster spell' icon. Note that tiles that are [just question marks](https://github.com/crawl/crawl/blob/master/crawl-ref/source/rltiles/misc/error.png) are mostly spells not fully removed yet or player abilities that are incidentally implemented as spells, with neither state being visible in-game outside of this look-up.
     * A quick list of everything still using generic paws are: Call Down Lightning, Call Lost Souls, Creeping Frost, Death Rattle, Holy Breath, Hunting Call, Hurl Sludge, March of Sorrows, Primal Wave, Pyroclastic Surge, Resonance Strike, Still Winds, Stoke Flames, Throw Barbs, Waterstrike, Wind Blast.
