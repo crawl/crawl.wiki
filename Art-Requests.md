@@ -39,7 +39,7 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
 
  * **Randart talismans**: All talismans currently lack differentiation between base types and artefact designs. Expanded decorative elaborations on current designs preserving their overall differentiating effects, with different palettes, would help with differentiating them fairly more.
      * _All_ talismans artefact tiles will be needed at once, to prevent people from missing a given talisman type having randarts in not having its own tile.
- * Future talisman designs may be worked on in future versions. Loose concepts: a low-tier reaching waterform talisman (an amphora?), a mid-tier talisman that allows one to become a walking tome (a bookmark?).
+ * Future talisman designs may be worked on in future versions. Loose concepts: a low-tier reaching waterform talisman (an amphora?), a mid-tier talisman that allows one to become a walking tome (a bookmark?), a vampire-form talisman (maybe revamp the dragon-blood talisman away from the current one and modify the current one?).
 
 ### Evokers
 
@@ -117,7 +117,7 @@ Dramatic and highly specific spells that would benefit from not using the generi
 
    * **Strong debuffing spells seen via wands and later on elsewhere**: Quicksilver Bolt (resembling actual grey liquid mercury, but with a prominent purple highlighting), Fastroot / Grasping Roots, Corrosive Bolt / Spit Acid
 
-   * **Important debuffs to not miss**: Sentinel's Mark, Entropic Weave, Doom Howl
+   * **Important debuffs to not miss**: Vitrify
 
    * **Limited-use early spells**: Grave Claw (a jagged white claw taking up most of the tile, of course), Momentum Strike, Kiss of Death
 
@@ -131,8 +131,8 @@ Dramatic and highly specific spells that would benefit from not using the generi
 
 * **Gell's Gavotte** has a placeholder tile at present.
 
-* **Generic monster spell icons**: A couple dozen monster spells are still left. One can use `?/s spell` in-game to list all of the spells. Many monster spells have duplicate icons, or use the generic paw 'monster spell' icon. Note that tiles that are [just question marks](https://github.com/crawl/crawl/blob/master/crawl-ref/source/rltiles/misc/error.png) are mostly spells not fully removed yet or player abilities that are incidentally implemented as spells, with neither state being visible in-game outside of this look-up.
-    * A quick list of everything still using generic paws are: Call Down Lightning, Call Lost Souls, Creeping Frost, Death Rattle, Holy Breath, Hunting Call, Hurl Sludge, March of Sorrows, Primal Wave, Pyroclastic Surge, Resonance Strike, Still Winds, Stoke Flames, Throw Barbs, Waterstrike, Wind Blast.
+* **Generic monster spell icons**: A couple dozen monster spells are using old-style icons that bleed past the smaller box border- mostly dragon breaths and summon spells. One can use `?/s spell` in-game to list all of the spells. Many monster spells have duplicate icons, or use the generic paw 'monster spell' icon. Note that tiles that are [just question marks](https://github.com/crawl/crawl/blob/master/crawl-ref/source/rltiles/misc/error.png) are mostly spells not fully removed yet or player abilities that are incidentally implemented as spells, with neither state being visible in-game outside of this look-up.
+
 
 ### Invocations
 
@@ -147,8 +147,8 @@ A decent fraction of player mutations are missing tiles or are sharing placehold
 * **Player species innate traits** should prioritize the most popular ones (Minotaur headbutt, Mountain Dwarf runic magic and artefact enchanting, all Coglin traits, Octopode nimble swimmer and tentacles, Gnoll strong nose and distributed training), since they’ll be seen the most, and the most unconventional species (Barachi hop and daystalker, Armataur tails and rampage-regen, Formicid four-arms), since their flavour needs to be more obvious and established in demonstrable and visible fashions.
 * Remaining mutations that could do with tiles after that point:
 
-    * **Regular mutations**: Deformed body, frail, inability to drink after injury, inability to read after injury, repulsion field, screaming, stinger, sturdy frame, subdued magic, tentacle spike, wild magic
-    * **Other innate traits**: big wings, divine attributes, double potion healing, drunken brawling, evasive flight, explore regen, extra vitality, floating, HP casting, in touch with death, innate caster, inviolate magic, iron-fused scales, naga tail, slowness, speed, tough skin
+    * **Regular mutations**: Deformed body, frail, inability to drink after injury, inability to read after injury, repulsion field, screaming, stinger, sturdy frame, tentacle spike
+    * **Other innate traits**: divine attributes, double potion healing, drunken brawling, evasive flight, explore regen, extra vitality, floating, HP casting, in touch with death, innate caster, iron-fused scales, naga tail, slowness, speed, tough skin
     * **Demonspawn mutations**: augmentation, bedevilling, black mark, demonic touch, sanguine armour, spiny, weakness stinger
     * **Ru sacrifices**: cowardly, disrupted magic, hated by all, missing a hand, mp-powered wands, no Conjurations magic, no Fire magic, reduced AC, reduced EV, unskilled
     * **Jiyva gifts**: jelly absorbing missiles, pseudopods, tendrils, translucent skin
