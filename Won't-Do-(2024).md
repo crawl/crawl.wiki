@@ -4,12 +4,47 @@ This is a list of often-suggested concepts and categories of concept that will d
 
 This list is incomplete, and may be updated or revised at any time.
 
+  * __Broad ideology points__
+      - [Bring back X monster / player species / spell](#--bring-back-x-monster---player-species---spell--)
+      - [I want X fantasy cliche](#--i-want-x-fantasy-cliche--)
+      - [Rework X to produce and interact with items](#--rework-x-to-produce-and-interact-with-items--)
+  * __Case-per-case concepts and gimmicks__
+      - [Adding early acid spells to Alchemy](#--adding-early-acid-spells-to-alchemy--)
+      - [Brand Armour scrolls](#--brand-armour-scrolls--)
+      - [Bringing back / adding more strictly-bad consumables](#--bringing-back---adding-more-strictly-bad-consumables--)
+      - [Bringing back hunger](#--bringing-back-hunger--)
+      - [Charms' return](#--charms--return--)
+      - [Choosing Draconian colour](#--choosing-draconian-colour--)
+      - [Dwarven Halls' return](#--dwarven-halls--return--)
+      - [Commands for individual monsters](#--commands-for-individual-monsters--)
+      - [Containers and infinite inventories](#--containers-and-infinite-inventories--)
+      - [Differing types of physical weapon damage](#--differing-types-of-physical-weapon-damage--)
+      - [Evocations-only god return](#--evocations-only-god--)
+      - [Extended explicit numerical feedback](#--extended-explicit-numerical-feedback--)
+      - [Fuse science-themed magic schools together](#--fuse-science-themed-magic-schools-together--)
+      - [Hive's return](#--hive-s-return--)
+      - [Holy magic school](#--holy-magic-school--)
+      - [Ice bridges](#--ice-bridges--)
+      - [Player ghosts dropping their original equipment / inventory](#--player-ghosts-dropping-their-original-equipment---inventory--)
+      - [Removing the Ecumenical Temple](#--removing-the-ecumenical-temple--)
+      - [Selling items in shops](#--selling-items-in-shops--)
+      - [Throwing potions / dipping weapons into them](#--throwing-potions---dipping-weapons-into-them--)
+      - [Worshipping two gods at once](#--worshipping-two-gods-at-once--)
+  * __Broadening gimmick access__
+      - [Dual-wielding for all](#--dual-wielding-for-all--)
+      - [Enchanting randarts](#--enchanting-randarts--)
+      - [Paralysis removal](#--paralysis-removal--)
+      - [Restoring saves after death](#--restoring-saves-after-death--)
+  * __Narrowed gimmick access__
+      - [Cooking, crafting](#--cooking--crafting--)
+      - [Hard mode, ascension systems, etc](#--hard-mode--ascension-systems--etc--)
+
 ***
 ## Broad ideology points
 
 ## __Bring back X monster / player species / spell__
 * The standards for monsters and species have steadily risen over time as more lasting designs have been hammered out for hundreds of monsters and dozens of species over nearly two decades. The majority of removed monsters and replaced player species had anti-synergistic designs, overly complicated mechanics, or simply were completely vanilla and endured solely for flavour reasons than anything that stood out. If a new straightforward gimmick or two is decided upon for a monster as Crawl still needs plenty more of, or a new species that solves enduring god and player species concerns, then reusing the names / tiles / flavours of removed monsters / species may end up explaining and covering for this, but there's no particular reason to always choose such over other ideas.
-* While it took years for enough spells to be added in the wake of Positional Magic, most spell schools are at a point of being successfully differentiated from each other and many removed spells shared projectile and beam overlap. Other large areas covered elsewhere in this document include [holy spells](https://github.com/crawl/crawl/wiki/Won't-Do-(2024)#holy-spell-school) and [Charms](https://github.com/crawl/crawl/wiki/Won't-Do-(2024)#charms-return).
+* While it took years for enough spells to be added in the wake of Positional Magic, most spell schools are at a point of being successfully differentiated from each other and many removed spells shared projectile and beam overlap. Other large areas covered elsewhere in this document include [holy spells](#holy-spell-school) and [Charms](#charms-return).
 
 ## __I want X fantasy cliche__
 * Crawl tries to regularly vary its cliches, suiting the large number of different influences on a varied contributor and developer front over nearly two decades. We have death yaks, not dire wolves or dire bears; playable octopuses and plant-symbiotes and literal cats, not halflings or forest elves or catgirls; plus, the most standard introductory fighters include minotaurs and gargoyles. We may lean on traditional fantasy motifs as is useful for providing some immediately recognizable reference points (c.f. the continued presence of playable merfolk and half-demons and kobolds), but there isn't any reason to try to specifically go for such beyond whatever helps sell a total package of aptitudes, resistances, and gimmicks.
@@ -17,8 +52,8 @@ This list is incomplete, and may be updated or revised at any time.
 
 ## __Rework X to produce and interact with items__
 (_e.g. Alchemy, Forgecraft, Coglins, the Artificer background_)
-* Crawl is designed from the ground up for consumables to be powerful (if not completely dominating) and heavily limited, to the point of multiple other systems (evoker charges, god piety) following suit. While the older eras of Crawl featured a much higher focus on items other than useful potions and scrolls (ranged ammo, [Fulsome Distillation and Evaporate](https://github.com/crawl/crawl/wiki/Won't-Do-(2024)#throwing-potions--dipping-weapons-into-them), [evocations gods](https://github.com/crawl/crawl/wiki/Won't-Do-(2024)#evocations-only-god]), for the most part current development has shifted far away from all of these to make them require much less micromanagement and be much more easily automated; this also makes them easier to balance considering the heavy randomness of drops inherent to roguelikes.
-* Many of Crawl's players heavily dislike juggling items, stash management, and other means of handling the fixed inventory limit as is between ringswapping, current wand + evoker options, and multiple throwing missiles. Adding any systems that would dramatically bloat inventories for many more characters beyond those who train the latter two options, and [the inventory limit is unlikely to expand by more than a little in the future](https://github.com/crawl/crawl/wiki/Won't-Do-(2024)#containers-and-infinite-inventories).
+* Crawl is designed from the ground up for consumables to be powerful (if not completely dominating) and heavily limited, to the point of multiple other systems (evoker charges, god piety) following suit. While the older eras of Crawl featured a much higher focus on items other than useful potions and scrolls (ranged ammo, [Fulsome Distillation and Evaporate](#throwing-potions--dipping-weapons-into-them), [evocations gods(#evocations-only-god), for the most part current development has shifted far away from all of these to make them require much less micromanagement and be much more easily automated; this also makes them easier to balance considering the heavy randomness of drops inherent to roguelikes.
+* Many of Crawl's players heavily dislike juggling items, stash management, and other means of handling the fixed inventory limit as is between ringswapping, current wand + evoker options, and multiple throwing missiles. Adding any systems that would dramatically bloat inventories for many more characters beyond those who train the latter two options, and [the inventory limit is unlikely to expand by more than a little in the future](#containers-and-infinite-inventories).
    * (_Addendum_: these suggestions tend to involve decoupling them from species and magic. With decades of dozens of spells being thrown out and slowly being added to in one of Crawl's most elaborated-upon systems _still_ not being settled yet, making another version of spell-like actions for characters who singularly decide to disavow of the magic ecosystem is of relatively low priority. It is also much easier for species with passable aptitudes to get single non-destructive spell schools functional than many newcomers seem to expect, mostly due to them focusing instead on the destructive spell schools. There are multiple skills already covering the non-magical option space (Evocations, Invocations, Throwing) which have been each revised a number of times, and producing another complex system avoiding mechanical overlap in a game with hundreds of possible player actions would only be done for particularly dire circumstances (like the mixed developer dissatisfaction with ranged weapon combat).)
 
 ***
@@ -33,10 +68,10 @@ This list is incomplete, and may be updated or revised at any time.
 #### __Bringing back / adding more strictly-bad consumables__
 * The identification minigame, while extremely subdued from the genre's roots and Crawl's origins, is still functional in one of the most difficult parts of the game, the earliest part of it. Most strictly bad consumables were also far less interestingly dual-sided as mutation, lignification, attraction, immolation, and poison scrolls all manage to be when unintentional. Crawl's maximalism is continuously emphasized in most other directions.
 * It is a feature, not a bug, that most consumables are identified by around midgame. It makes for small milestones to know all potions or all scrolls, and the inventory still fills up dynamically with evokers, wand charges, throwing items, and additional artifact ring swaps. Crawl has instead picked up substantially more malevolence and variety in later monster designs, which work out fairly better than trying to emphasize punishing somebody for not bothering to wait for yet more and more of the indefinite numbers of identify scrolls in every game.
-* [Inventory limit concerns](https://github.com/crawl/crawl/wiki/Won't-Do-(2024)#containers-and-infinite-inventories) make [Fulsome Distillation and Evaporate](https://github.com/crawl/crawl/wiki/Won't-Do-(2024)#throwing-potions--dipping-weapons-into-them) extremely undesirable in the modern era.
+* [Inventory limit concerns](#containers-and-infinite-inventories) make [Fulsome Distillation and Evaporate](#throwing-potions--dipping-weapons-into-them) extremely undesirable in the modern era.
 #### __Bringing back hunger__
 * The flavour of eating food didn’t really make up for the inherent busywork of inventory juggling in both food and chunks, while using it as a shared limitation and clock for so many different actions works out much worse than being able to finely adjusting each of those means separately.
-* 0.32's caches of food are meant to essentially solely serve as decoration, and don't interrupt this current state of affairs.
+* 0.32's caches of food are meant to essentially solely serve as decoration, and don't interrupt this current state of affairs. Terrain-based flavour messages for uncommon terrain, as was added to 0.33's fountains alongside said caches of food, may be further explored to 
 #### __Charms' return__
 * Prebuffing before combat, a staple in many other rpgs, was considered to be very tedious to keep up thousands of times over a game and overlapped heavily with different pieces of equipment. Costing MP to keep the buffs up permanently, a common suggestion, only works for hurting characters who rely on MP to deal damage, and doesn't really affect those who just pick up individual buffs themselves.
 * (Ally schools regularly softly serve as effective prebuffing schools, but ally gameplay is both popular and extremely fruitful in different options and themes of gameplay, so thus it still stands. Melee-centric characters who don't want to use allies can also learn Hexes and Translocations these days, which have far more agency, interest, and circumstance attached to them.)
@@ -44,9 +79,10 @@ This list is incomplete, and may be updated or revised at any time.
 * Dr isn't meant to be eight separate subspecies, but to introduce variety and challenge in adapting to one's colour of scales.
 * (_Addendum 1_: reverting back to 0.31 Draconian breath behaviour is extremely undesired, as breathing on every single last enemy past earlygame is tedious busywork compared to the interest of its current state as a renewable strong consumable.)
 * (_Addendum 2_: Choosing demonspawn mutations is also something that will never be done, on the same lines of emphasizing adaptation.)
-#### __Dwarven Halls' Return__
+#### __Dwarven Halls' return__
 * Fantasy has been intertwined with Norse mythology since D&D based much of itself off of Tolkein's interest in such space. Outside of expanding various already-present monsters to have more accurate magical focuses (e.g. trolls), it's not actually adding particularly much to have a branch with, say, trolls and elves and giants and ghosts and dragons, when that's already most of the more generic branches. (Draugr and what-not would bleed into the many undead branches already present, also.)
 * The dwarf and mobile construct glyphs in console are currently overfull due to the former sharing with gnolls, goblins, and boggarts as well as the latter sharing across the whole game and a variety of player spells. As such, there's no real space to expand on that angle either.
+    * Deep dwarf monsters all needed extremely different ways to offset their lack of healing and mostly didn't function except for unborn and death knights, the latter of which survives as a fusion of the two unrelated to dwarves.
 #### __Commands for individual monsters__
 (_"give", "take", or assigning tasks like "follow me", "attack" to single allies_)
 * Introduces far too much micromanagement. Most of the successful and appreciated ally designs are the ones with the most straightforward and direct behaviours, and rarely overlap with each other well, which this would defeat.
@@ -62,7 +98,7 @@ This list is incomplete, and may be updated or revised at any time.
 * Weapon cross-training would also negate nearly all of these resistances (due to the Strength weapons interconnections), and said cross-training has high value in letting characters decide whether or not pivot with given drops.
 #### __Evocations-only god__
 * This was tried out with Pakellas, who only survived the single version of 0.18. As the [original commit removing Pakellas mentions](https://github.com/crawl/crawl/commit/e213fbe9c8345be16549d0715d7deb1c3d1282dc), it's both very narrow and very polarizing to take consumables that each character is already supposed to have a reasonable interest in and make them freely available plus extra powered from very early on as gods inherently provide. As of 0.32, the overlap between Evocations and other consumables has widened, but there are also substantially less total evokable items since then, which would make such a god have very little variety to work with between games.
-   * (Addendum: While there are thematic connections to make for a variety of various secondary supports, each of them are troubled in their own fashion. Alchemy or Forgecraft spells would overlap with other spell-supporting gods while also producing the exact same intertwined balance issues that has historically beplagued Kikubaaqudgha. Shapeshifting talisman gameplay struggles with higher level build and character variety at the current juncture, and making a god lean on that without substantially more talisman work would encounter the same issues Evocations has. Compare and contrast [abstracted creative god](https://github.com/crawl/crawl/wiki/Won't-Do-(2024)#cooking-crafting) concepts, or [rejecting reworking skills to focus on producing items](https://github.com/crawl/crawl/wiki/Won't-Do-(2024)#rework-x-to-primarily-interact-with-items).)
+   * (Addendum: While there are thematic connections to make for a variety of various secondary supports, each of them are troubled in their own fashion. Alchemy or Forgecraft spells would overlap with other spell-supporting gods while also producing the exact same intertwined balance issues that has historically beplagued Kikubaaqudgha. Shapeshifting talisman gameplay struggles with higher level build and character variety at the current juncture, and making a god lean on that without substantially more talisman work would encounter the same issues Evocations has. Compare and contrast [abstracted creative god](#cooking-crafting) concepts, or [rejecting reworking skills to focus on producing items](#rework-x-to-primarily-interact-with-items).
 #### __Extended explicit numerical feedback__
 (_e.g. for stealth or Will or piety or damage dealt to monsters each turn, or in-game monster defenses_)
 * More numbers displayed lead to more cognitive load for all (but especially new or casual) players. We attempt to display numbers only where it is crucial (such as one's own HP, MP, AC, EV). Showing plain numbers needs a lot more context (e.g. for damage done to monsters, we'd need to announce current monster HP, it'd happen for every aux attack and every cloud and every enemy every turn, etc), and while one can use any number of simulators or debug mode or spoiler look-ups to see precise numbers, it's not nearly as useful to let people focus over for getting better compared to just playing the game and learning positioning / threat assessment / consumables and invocations use.
@@ -88,7 +124,7 @@ This list is incomplete, and may be updated or revised at any time.
 * This just leads to tedious drudgery, and there’s far more gold in lategame than any non-Gozag character could ever manage. Early Dungeon shops being too expensive to buy much from is a feature (in letting one plan far in advance), not a bug.
 #### __Throwing potions / dipping weapons into them__
 * Many newcomers and even many experienced players already struggle to parse and use all of their consumables at the appropriate times already without adding a lot more ways to use all of them. There is a large degree of useful clarity in consumables having single effects when they're already otherwise quite complicated compared to the classical mechanic defaults.
-* Evaporate was extremely strong for its level and relied on inventory weight, [inventory limitations](https://github.com/crawl/crawl/wiki/Won't-Do-(2024)#containers-and-infinite-inventories), and the presence + production of substantially more useless potions than in the present. The original implementation also competes heavily with the restrained and heavily-differentiated main player uses of clouds now (scroll of poison, Mephitic Cloud, Cigotuvi's Putrefaction, Freezing Cloud, Qazlal). The themes of such may continue to be revisited in Alchemy spells (as seen in Fulsome Fusillade and Alistair's Walking Alembic), but the specific usage of potions as bombs is extremely unlikely to come back.
+* Evaporate was extremely strong for its level and relied on inventory weight, [inventory limitations](#containers-and-infinite-inventories), and the presence + production of substantially more useless potions than in the present. The original implementation also competes heavily with the restrained and heavily-differentiated main player uses of clouds now (scroll of poison, Mephitic Cloud, Cigotuvi's Putrefaction, Freezing Cloud, Qazlal). The themes of such may continue to be revisited in Alchemy spells (as seen in Fulsome Fusillade and Alistair's Walking Alembic), but the specific usage of potions as bombs is extremely unlikely to come back.
    * Even if it only relied on the current potion set, there's already potions not relevant for many characters (brilliance and magic if not casting lots of conjurations, berserk for those with poor melee, haste and invis for Chei and TSO, heal wounds for vine stalkers); as such, this would make people's inventories bloat up again to have to care about those potions again for far less interest than how e.g. randart weapons for Platinum Paragon work out.
 * Preventing allies from dying already functions fine enough with Martyr's Knell, Nadja's Percussive Tempering, several god options, debuffing enemies, and just standing in front of the monsters yourself.
 #### __Worshipping two gods at once__
@@ -117,5 +153,3 @@ This list is incomplete, and may be updated or revised at any time.
 ***
 
 One may check the original devwiki’s [won't do page](https://crawl.develz.org/wiki/doku.php?id=dcss:planning:wont_do) or the inbetween state of the [2021 Won't do list](https://github.com/crawl/crawl/wiki/Won't-Do-(2021)) for historical reference.
-
-(TODO: generate a table of contents at the start to handle how large this document has gotten.)
