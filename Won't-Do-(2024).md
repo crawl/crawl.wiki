@@ -1,6 +1,6 @@
 # Refused and Rejected Concepts List
 
-This is a list of often-suggested concepts and categories of concept that will deliberately never be designed for various reasons. This also contains a fair bit of rationale for what may be broached in those concepts' spaces instead.
+This is a list of repeatedly-suggested or historically-suggested concepts and categories of concept that will deliberately never be designed for various reasons. This also contains a fair bit of rationale for what may be broached in those concepts' spaces instead.
 
 This list is incomplete, and may be updated or revised at any time.
 
@@ -11,24 +11,24 @@ This list is incomplete, and may be updated or revised at any time.
   * __Case-per-case concepts and gimmicks__
       - [Adding early acid spells to Alchemy](#adding-early-acid-spells-to-alchemy)
       - [Brand Armour scrolls](#brand-armour-scrolls)
-      - [Bringing back / adding more strictly-bad consumables](#bringing-back---adding-more-strictly-bad-consumables)
+      - [Bringing back / adding more strictly-bad consumables](#bringing-back--adding-more-strictly-bad-consumables)
       - [Bringing back hunger](#bringing-back-hunger)
-      - [Charms' return](#charms--return)
+      - [Charms' return](#charms-return)
       - [Choosing Draconian colour](#choosing-draconian-colour)
-      - [Dwarven Halls' return](#dwarven-halls--return)
+      - [Dwarven Halls' return](#dwarven-halls-return)
       - [Commands for individual monsters](#commands-for-individual-monsters)
       - [Containers and infinite inventories](#containers-and-infinite-inventories)
       - [Differing types of physical weapon damage](#differing-types-of-physical-weapon-damage)
       - [Evocations-only god return](#evocations-only-god)
       - [Extended explicit numerical feedback](#extended-explicit-numerical-feedback)
       - [Fuse science-themed magic schools together](#fuse-science-themed-magic-schools-together)
-      - [Hive's return](#hive-s-return)
+      - [Hive's return](#hives-return)
       - [Holy magic school](#holy-magic-school)
       - [Ice bridges](#ice-bridges)
-      - [Player ghosts dropping their original equipment / inventory](#player-ghosts-dropping-their-original-equipment---inventory)
+      - [Player ghosts dropping their original equipment / inventory](#player-ghosts-dropping-their-original-equipment--inventory)
       - [Removing the Ecumenical Temple](#removing-the-ecumenical-temple)
       - [Selling items in shops](#selling-items-in-shops)
-      - [Throwing potions / dipping weapons into them](#throwing-potions---dipping-weapons-into-them)
+      - [Throwing potions / dipping weapons into them](#throwing-potions--dipping-weapons-into-them)
       - [Worshipping two gods at once](#worshipping-two-gods-at-once)
   * __Broadening gimmick access__
       - [Dual-wielding for all](#dual-wielding-for-all)
@@ -36,15 +36,15 @@ This list is incomplete, and may be updated or revised at any time.
       - [Paralysis removal](#paralysis-removal)
       - [Restoring saves after death](#restoring-saves-after-death)
   * __Narrowed gimmick access__
-      - [Cooking, crafting](#cooking--crafting)
-      - [Hard mode, ascension systems, etc](#hard-mode--ascension-systems--etc)
+      - [Cooking, crafting](#cooking-crafting)
+      - [Hard mode, ascension systems, etc](#hard-mode-ascension-systems-etc)
 
 ***
 ## Broad ideology points
 
 ## __Bring back X monster / player species / spell__
 * The standards for monsters and species have steadily risen over time as more lasting designs have been hammered out for hundreds of monsters and dozens of species over nearly two decades. The majority of removed monsters and replaced player species had anti-synergistic designs, overly complicated mechanics, or simply were completely vanilla and endured solely for flavour reasons than anything that stood out. If a new straightforward gimmick or two is decided upon for a monster as Crawl still needs plenty more of, or a new species that solves enduring god and player species concerns, then reusing the names / tiles / flavours of removed monsters / species may end up explaining and covering for this, but there's no particular reason to always choose such over other ideas.
-* While it took years for enough spells to be added in the wake of Positional Magic, most spell schools are at a point of being successfully differentiated from each other and many removed spells shared projectile and beam overlap. Other large areas covered elsewhere in this document include [holy spells](#holy-spell-school) and [Charms](#charms-return).
+* While it took years for enough spells to be added in the wake of Positional Magic, most spell schools are at a point of being successfully differentiated from each other and many removed spells shared projectile and beam overlap. Other large areas covered elsewhere in this document include [holy spells](#holy-magic-school) and [Charms](#charms-return).
 
 ## __I want X fantasy cliche__
 * Crawl tries to regularly vary its cliches, suiting the large number of different influences on a varied contributor and developer front over nearly two decades. We have death yaks, not dire wolves or dire bears; playable octopuses and plant-symbiotes and literal cats, not halflings or forest elves or catgirls; plus, the most standard introductory fighters include minotaurs and gargoyles. We may lean on traditional fantasy motifs as is useful for providing some immediately recognizable reference points (c.f. the continued presence of playable merfolk and half-demons and kobolds), but there isn't any reason to try to specifically go for such beyond whatever helps sell a total package of aptitudes, resistances, and gimmicks.
@@ -72,15 +72,20 @@ This list is incomplete, and may be updated or revised at any time.
 #### __Bringing back hunger__
 * The flavour of eating food didn’t really make up for the inherent busywork of inventory juggling in both food and chunks, while using it as a shared limitation and clock for so many different actions works out much worse than being able to finely adjusting each of those means separately.
 * 0.32's caches of food are meant to essentially solely serve as decoration, and don't interrupt this current state of affairs. Terrain-based flavour messages for uncommon terrain, as was added to 0.33's fountains alongside said caches of food, may be further explored to 
+#### __Centaurs' return__
+* Having multiple fast species encourage substantially more characters to exercise the severe tedium of kiting enemies on the edge of LOS (even for spellcasters if they can't reach 7 squares away). Spriggans being the only fast race reduces the prominence of this and has significant trade-offs of health and AC being lower than average so other monster threats can still threaten them (whether faster or capable of hitting them over several turns), while Centaurs had high defenses than default species (much less spriggans) between a higher HP apt and bardings. With Ranged Combat only getting stronger in the wake of the weapon types and ammo overhauls, it's extremely unlikely a species with no relevant-to-the-modern-day unique downsides would be added again.
+    * Some proportion of the playerbase may find tedious but obviously optimal tactics fun. This doesn't really prevent other players from feeling obliged and disappointed said strategy is forefronted in the first place, and kiting isn't even an obviously obscure tactic compared to many much more complicated topics that have brought up this quandry in the past (like traps).
+    * [Their iconic nature as deployed as an enemy in various fantasy works and in Crawl itself has no particular weight on whether we'd make them playable again](#i-want-x-fantasy-cliche).
 #### __Charms' return__
 * Prebuffing before combat, a staple in many other rpgs, was considered to be very tedious to keep up thousands of times over a game and overlapped heavily with different pieces of equipment. Costing MP to keep the buffs up permanently, a common suggestion, only works for hurting characters who rely on MP to deal damage, and doesn't really affect those who just pick up individual buffs themselves.
-* (Ally schools regularly softly serve as effective prebuffing schools, but ally gameplay is both popular and extremely fruitful in different options and themes of gameplay, so thus it still stands. Melee-centric characters who don't want to use allies can also learn Hexes and Translocations these days, which have far more agency, interest, and circumstance attached to them.)
+* (Ally schools regularly softly serve as effective prebuffing schools, but ally gameplay is both popular and extremely diverse in different options and themes of gameplay, so thus it still stands. Melee-centric characters who don't want to use allies can also learn Hexes and Translocations these days, which have far more agency, interest, and circumstance attached to them.)
 #### __Choosing Draconian colour__
-* Dr isn't meant to be eight separate subspecies, but to introduce variety and challenge in adapting to one's colour of scales.
+* Dr isn't meant to be eight separate subspecies, but to introduce variety and challenge in adapting to one's colour of scales. The only particularly obvious sticking point of getting an opposite-colour elementalist mostly just suggests more work should be done on cross-school spells as 0.32's Magnavolts did.
 * (_Addendum 1_: reverting back to 0.31 Draconian breath behaviour is extremely undesired, as breathing on every single last enemy past earlygame is tedious busywork compared to the interest of its current state as a renewable strong consumable.)
 * (_Addendum 2_: Choosing demonspawn mutations is also something that will never be done, on the same lines of emphasizing adaptation.)
 #### __Dwarven Halls' return__
 * Fantasy has been intertwined with Norse mythology since D&D based much of itself off of Tolkein's interest in such space. Outside of expanding various already-present monsters to have more accurate magical focuses (e.g. trolls), it's not actually adding particularly much to have a branch with, say, trolls and elves and giants and ghosts and dragons, when that's already most of the more generic branches. (Draugr and what-not would bleed into the many undead branches already present, also.)
+* Fortified defenses with automated traps and constructs is a thematic and mechanical space currently unexplored by branches of high priorities that need more attention brought to them first, in the Vaults and Tomb.
 * The dwarf and mobile construct glyphs in console are currently overfull due to the former sharing with gnolls, goblins, and boggarts as well as the latter sharing across the whole game and a variety of player spells. As such, there's no real space to expand on that angle either.
     * Deep dwarf monsters all needed extremely different ways to offset their lack of healing and mostly didn't function except for unborn and death knights, the latter of which survives as a fusion of the two unrelated to dwarves.
 #### __Commands for individual monsters__
@@ -148,7 +153,7 @@ This list is incomplete, and may be updated or revised at any time.
     * Adding it on top of most characters is extremely unlikely to work out overall- Crawl constantly drops items that nearly all don't actually look at the players' build, runs are meant to vary with item luck, and a large part of getting better at Crawl is adapting to what's provide outside of a given singular plan. Every character being able to convert enemies / floor items into any meaningful buffs would heavily flatten runs through continued access to those same uses of the same resources. (Meanwhile, as long as there's some useful randomization, gods already directly compete with one another to provide the most consistent power of any major character choice in the game.)
     * Outside of a god, enchant weapon / armour and brand weapon scrolls covers about the maximum Crawl is interested in approaching this space, and which covers reasonably straightforward notions of using them immediately for power or holding them for later, better equipment. For nearly all characters and runs, Crawl isn't an infinite sandbox or multiplayer sandbox as crafting otherwise tends to keep its value in.
 #### __Hard mode, ascension systems, etc__
-* This is what extended runes, species selection, delver, chaos knight, speedrunning and gem collection, playing deliberately into bad aptitudes, streaking, completionist wins of species / classes / gods, Descent Mode, and tournament banners all already cover even _before_ one could start directly arbitrarily scaling a game with 500 monsters and 27^28 starting combos. Aside from reworking extended, finishing up Descent, and possibly canonizing banners as achievements traceable in-game, messing with how people already repeatedly make the game harder for themselves or play the game over and over again is a deeply tenuous notion.
+* This is what extended runes, species selection, delver, chaos knight, speedrunning and gem collection, playing deliberately into bad aptitudes, streaking, completionist wins of species / classes / gods, Descent Mode, and tournament banners all already cover even _before_ one could start directly arbitrarily scaling a game with 500 monsters and 27^26 starting combos. Aside from reworking extended, finishing up Descent, and possibly canonizing banners as achievements traceable in-game, messing with how people already repeatedly make the game harder for themselves or play the game over and over again is a deeply tenuous notion.
 
 ***
 
