@@ -14,7 +14,7 @@ This list is incomplete, and may be updated or revised at any time.
       - [Bringing back the Dwarven Halls](#bringing-back-the-dwarven-halls)
       - [Bringing back Hive](#bringing-back-hive)
       - [Bringing back hunger](#bringing-back-hunger)
-      - [Bringing back Pakellas (Evocations-focused god concepts)](#bringing-back-pakellas--evocations-focused-god-concepts)
+      - [Bringing back Pakellas (Evocations-focused god concepts)](#bringing-back-pakellas-evocations-focused-god-concepts)
       - [Bringing back / adding more strictly-bad consumables](#bringing-back--adding-more-strictly-bad-consumables)
   * __Case-per-case concepts and gimmicks__
       - [Adding early acid spells to Alchemy](#adding-early-acid-spells-to-alchemy)
@@ -66,7 +66,7 @@ This list is incomplete, and may be updated or revised at any time.
 * Having multiple fast species encourage substantially more characters to exercise the severe tedium of kiting enemies on the edge of LOS (even for spellcasters if they can't reach 7 squares away). Spriggans being the only fast race reduces the prominence of this and has significant trade-offs of health and AC being lower than average so other monster threats can still threaten them (whether faster or capable of hitting them over several turns), while Centaurs had high defenses than default species (much less spriggans) between a higher HP apt and bardings. With Ranged Combat only getting stronger in the wake of the weapon types and ammo overhauls, it's extremely unlikely a species with no relevant-to-the-modern-day unique downsides would be added again.
     * Some proportion of the playerbase may find tedious but obviously optimal tactics fun. This doesn't really prevent other players from feeling obliged and disappointed said strategy is highlighted and emphasized in the first place, and kiting isn't even an obviously obscure tactic compared to many much more complicated topics that have brought up this quandry in the past (like traps).
     * [Their iconic nature as deployed as an enemy in various fantasy works and in Crawl itself has no particular weight on whether we'd make them playable again](#i-want-x-fantasy-cliche).
-    * (_Addendum_: The newer gimmicks and rebalancings for most other fast species besides spriggans are considered solid enough that it is additionally unlikely to give back tengu or felids any additional movespeed. Likewise, it is extremely unlikely we'd ever bring back the fast movement mutation.)
+    * (_Addendum_: The newer gimmicks and rebalancings for most other fast species besides spriggans are considered solid enough that it is additionally unlikely to give back tengu or felids any additional movespeed. Likewise, it is extremely unlikely we'd ever bring back the fast movement mutation, and regardless of whatever further talisman forms may be added, it is unlikely a form would both grant more movement speed and disable all other means of dealing damage at long range.)
 
 #### __Bringing back Charms__
 * Prebuffing before combat, a staple in many other rpgs, was considered to be very tedious to keep up thousands of times over a game and overlapped heavily with different pieces of equipment. Costing MP to keep the buffs up permanently, a common suggestion, only works for hurting characters who rely on MP to deal damage, and doesn't really affect those who just pick up individual buffs themselves.
