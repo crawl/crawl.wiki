@@ -5,6 +5,8 @@ Please note the edit date on this page. This is likely to become out of date, so
 Also note that any tile submissions to Crawl, unless specified otherwise, are licensed under the [Creative Commons Zero license](https://creativecommons.org/publicdomain/zero/1.0/) and enter the public domain.
 
 # Monsters
+* **Sky beasts**: Since they got completely different mechanics and the new mechanic is very lethal, they needed a visual tile difference. The current flipped tile's "swooping manta ray" appearance would nearly be there, but it should have the pectoral fins (the wing-ish parts) curved flapping upwards for a more easily parsed sihlouette, slightly bigger eyes, plus a tail that is less conventional or dark (sea-horse styling? giraffe styling? bird-of-paradise style feathers?).
+
 * **Mara**: The current tiger tile is a holdover in from being previously associated with exoticizing, inaccurate D&D-isms about raksahsas being tiger people. Preferrably, he'd be a green-skinned multi-armed demon with a tusked face and golden armour: references images include [[1]](https://upload.wikimedia.org/wikipedia/commons/e/e8/040_Calling_the_Earth_to_Witness_%289013210701%29.jpg) and [[2]](https://upload.wikimedia.org/wikipedia/commons/7/75/Battle_with_Mara.jpg).
     * (Mara could do with a buff anyway, so making the tile ready to dual-wield as the provided reference images prepares more than one weapon is fine and specifically desired.)
 
@@ -79,14 +81,14 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
 
 ### Entry and exit
 * **New exit portal graphics**: [A generic exit portal graphic](https://github.com/crawl/crawl/blob/master/crawl-ref/source/rltiles/dngn/gateways/portal.png) is shared between nearly half of the portals in the game. Having unique ones matching the entry features into the portals would help with selling one going elsewhere and cause less style clash. Currently, Bazaars, Troves, and the Arena relying on the standard swirling magic is fine, but Sewers, Ossuaries, Bailies, Desolation, and the Crucible all relying on the same lightblue swirl looks a bit off.
-* **Stone arch variants**: Tile variations on the arrival stone arches themed for those portals would also be usable for stone arches as decoration throughout the rest of the game, which would be usefully appreciated.
+* **Stone arch variants**: Tile variations on the arrival stone arches themed for each portal would also be usable for stone arches as decoration throughout the rest of the game, which would be usefully appreciated.
 
 ### Decor
 * **Caches of meat** could use additional tiles. They should integrate some of the flavour line contents in [database/decorlines.txt](https://github.com/crawl/crawl/blob/master/crawl-ref/source/dat/database/decorlines.txt) if at all possible.
 
 * **Granite statue variations**: Using [all 28 granite statue tiles](https://github.com/crawl/crawl/tree/master/crawl-ref/source/rltiles/dngn/statues) everywhere throughout the game makes each of them more easily dismissed as random noise due to their lack of theme-matching purpose. Getting more specifically tailored to themes for given brances would help eventually making "sets" of statue tiles used in sets of branches each with minorly varying palettes. "Dungeon", "Lair and lair branches", "Bailies + Elf + Vaults", "Depths and Zot", "Abyss + Pan + Hells" would be a reasonable division set with slight per-branch splitting, but it would need a few number of further tiles added.
     * Potential themes for such: snake statues, spider statues, shark statues, sheep statues, eye statues, elemental statues, swirling vortex statues, wretched star statues, moth statues....
-    * [8e166ad](https://github.com/crawl/crawl/commit/8e166ad1d299be8f02a2dfd8b0d6f2a1b7f89fab) has started this for Depths and Zot, but Zot definitely need more to work with.
+    * [8e166ad](https://github.com/crawl/crawl/commit/8e166ad1d299be8f02a2dfd8b0d6f2a1b7f89fab) has started this for Depths and Zot, but Zot definitely need more to work with. At minimum, something themed after lightning, klowns, or orbs of fire would be nice.
     * Wucad Mu's Monastery describes its statues as "strange and alien" to try and invoke its old eldritch divinations theme, and could also benefit from getting statue tiles of its own.
 
 * **Piles of debris variations**: More visual design and colour variety in both the destroyed walls and nearby rubble would help the feature fit with more wall tile sets. Ideally, try to match it up to some of the more obviously unstable and broken-down branches around the game, like Lair, Swamp, and Shoals.
