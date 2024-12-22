@@ -22,9 +22,13 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
 
 * **Two variants of Erolcha** for reflavouring plans: the current pre-Lair Branches one looking somewhat drunk and dishevelled, and a future-timeline professional version where she sobered up, changed outfits into more monk-like clothing, and works as a proper torturer for the Hells. To keep parity with console and differentiate from ogre mages, the technicolour choice of skin should probably be blue.
 
-* A sinuous, flowing, flying **skysquid**, with snaking curves rather than splitting splayed tentacles, flying the way skysharks fly.
+* A sinuous, flowing, flying **skysquid**, with an entire body in a snaking curves rather than splitting splayed tentacles, flying the way skysharks fly.
 
 * A Peri, both holy and fey, thin and feminine and possibly short. Reference images: [[1]](https://commons.wikimedia.org/wiki/File:Moreau_-_R%C3%AAve_d%27Orient_or_La_P%C3%A9ri_Dream_of_the_Orient_or_The_Peri,_lot-5094185.jpg), [[2]](https://commons.wikimedia.org/wiki/Category:Peri#/media/File:An_angel,_flying,_with_cup_and_wine_flask_(FGA_F1937.7).jpg), [[3]](https://commons.wikimedia.org/wiki/File:Pari_detail_from_Pari_holding_a_unique_animal._19th_cent._Rajput_style_Bhopal_museum_(cropped).JPG), [[4]](https://static.wikia.nocookie.net/megamitensei/images/f/f1/Peri.png/revision/latest/scale-to-width-down/1000?cb=20240416031532), [[5]](https://2e.aonprd.com/Images/Monsters/Peri.png)
+
+* A blue-skinned, red-horned, Oni Judicator of Zin, in decorated robes akin to the Buddhist Yama.
+
+* Mutated flesh mages, kobold and barachi editions.
 
 * Much looser conceits: a holy albatross (with a dramatically-large bent wingspan), a illusory dijiang (demonic), a newer and much fancier silver star.
 
@@ -39,7 +43,13 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
 
  * **Randart talismans**: All talismans currently lack differentiation between base types and artefact designs. Expanded decorative elaborations on current designs preserving their overall differentiating effects, with different palettes, would help with differentiating them fairly more.
      * _All_ talismans artefact tiles will be needed at once, to prevent people from missing a given talisman type having randarts in not having its own tile.
- * Future talisman designs may be worked on in future versions. Loose concepts: a low-tier reaching waterform talisman (an amphora?), a mid-tier talisman that allows one to become a walking tome (a bookmark?), a vampire-form talisman (maybe revamp the dragon-blood talisman away from the current one and modify the current one?).
+
+ * Future talisman designs may be worked on in future versions. Designs that may be explored, but have no guarantees for being put into the game, and which will also need randart designs:
+     * A split of beast talismans into a smaller quilled talisman and a larger werebeast talisman.
+     * A fanged spider-web talisman,
+     * A honeycomb talisman,
+     * A bookmark talisman,
+     * A new dragon talisman that is less gothic black-and-red blood, so the current one can be used for a gothic purpose.
 
 ### Evokers
 
@@ -59,10 +69,9 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
 
 ### Walls and floor
 
-* **Grass floor tile replacements**: The current ones are somewhat blurry and muddy. A replacement with more obvious distinguishable tufts of grass (but which still tiles properly against other tiles without being cutoff) would help further extend its usability throughout more of the game.
+* **Grass floor tile replacements**: The current ones are somewhat blurry and muddy. A replacement with more obvious distinguishable and tufts of grass (but which still tiles properly against other tiles without being cutoff) would help further extend its usability throughout more of the game.
 
-* **Elf and Zot stone wall tiles**: After different stone tiles have been introduced to most other branches in the game, the remaining branches lacking in distinct stone tiles somewhat stand out, especially for their very late appearances in most games. Following the ornamentation of rock walls for their respective branches with different angles and prominent stone effects to differentiate them from other tiles
-would probably be the best approach.
+* **Elf stone wall tiles**: After different stone tiles have been introduced to most other branches in the game, the remaining branches lacking in distinct stone tiles somewhat stand out, especially for their very late appearances in most games. Following the ornamentation of rock walls in Elf with reduced emphasis  around a standard inset or outset design to differentiate them from other tiles would probably be the best approach.
 
 * **Vaults metal walls**: The branch loses its wall differentiation from other branches after a certain depth, as metal has slowly leaked into the rest of the game over time. An alternative wall design that’s more elaborate (like [the current Vaults stone walls](https://github.com/crawl/crawl/blob/master/crawl-ref/source/rltiles/dngn/wall/vaults_stone08.png) versus [default stone walls](https://github.com/crawl/crawl/blob/master/crawl-ref/source/rltiles/dngn/wall/stone2_gray0.png)), yet in a different shade than said current stone, would help.
 
@@ -111,8 +120,6 @@ Clouds are mostly palette swaps of a few bases with a lot of overlap between the
 
 Dramatic and highly specific spells that would benefit from not using the generic blast effects most spells use by default. In descending prominence:
 
-   * **Translocation damage** (e.g. Iskenderun's Mystic Blast) differentiated from hexes effects (Most hexes applying to the player, Bolt of Devastation, Nullifying Breath)
-
    * **Partially-resistable spells** versus the base element effect: Flash Freeze, Chain Lightning
 
    * **Strong debuffing spells seen via wands and later on elsewhere**: Quicksilver Bolt (resembling actual grey liquid mercury, but with a prominent purple highlighting), Fastroot / Grasping Roots, Corrosive Bolt / Spit Acid
@@ -131,8 +138,7 @@ Dramatic and highly specific spells that would benefit from not using the generi
 
 * **Gell's Gavotte** has a placeholder tile at present.
 
-* **Generic monster spell icons**: A couple dozen monster spells are using old-style icons that bleed past the smaller box border- mostly dragon breaths and summon spells. One can use `?/s spell` in-game to list all of the spells. Many monster spells have duplicate icons, or use the generic paw 'monster spell' icon. Note that tiles that are [just question marks](https://github.com/crawl/crawl/blob/master/crawl-ref/source/rltiles/misc/error.png) are mostly spells not fully removed yet or player abilities that are incidentally implemented as spells, with neither state being visible in-game outside of this look-up.
-
+* **Generic monster spell icons**: A couple dozen monster spells are using old-style icons that bleed past the smaller box border- mostly dragon breaths and summon spells. One can use `?/s spell` in-game to list all of the spells. Many monster spells have duplicate icons, as well. Note that tiles that are [just question marks](https://github.com/crawl/crawl/blob/master/crawl-ref/source/rltiles/misc/error.png) are mostly spells not fully removed yet or player abilities that are incidentally implemented as spells, with neither state being visible in-game outside of this look-up.
 
 ### Invocations
 
