@@ -5,10 +5,11 @@ Please note the edit date on this page. This is likely to become out of date, so
 Also note that any tile submissions to Crawl, unless specified otherwise, are licensed under the [Creative Commons Zero license](https://creativecommons.org/publicdomain/zero/1.0/) and enter the public domain.
 
 # Monsters
-* **Sky beasts**: Since they got completely different mechanics and the new mechanic is very lethal, they needed a visual tile difference. The current flipped tile's "swooping manta ray" appearance would nearly be there, but it should have the pectoral fins (the wing-ish parts) curved flapping upwards for a more easily parsed sihlouette, slightly bigger eyes, plus a tail that is less conventional or dark (sea-horse styling? giraffe styling? bird-of-paradise style feathers?).
 
 * **Mara**: The current tiger tile is a holdover in from being previously associated with exoticizing, inaccurate D&D-isms about raksahsas being tiger people. Preferrably, he'd be a green-skinned multi-armed demon with a tusked face and golden armour: references images include [[1]](https://upload.wikimedia.org/wikipedia/commons/e/e8/040_Calling_the_Earth_to_Witness_%289013210701%29.jpg) and [[2]](https://upload.wikimedia.org/wikipedia/commons/7/75/Battle_with_Mara.jpg).
     * (Mara could do with a buff anyway, so making the tile ready to dual-wield as the provided reference images prepares more than one weapon is fine and specifically desired.)
+
+* **Xak'krixis** has a fine preliminary tile for illustrating that they're a formicid mage, but would benefit from a tile that is actually wearing robes and not nothing for body armour.
 
 * **Juggernaut simulacra and spectrals** are notably higher in danger and speed than the other form of giant-humanoid simulacra and spectrals, and should have their own unique tiles retaining the helmet- refer to the current [zombie juggernaut tile](https://github.com/crawl/crawl/blob/master/crawl-ref/source/rltiles/mon/undead/zombies/zombie_juggernaut.png) to see an example of doing such.
 
@@ -32,7 +33,7 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
 
 * Mutated flesh mages, kobold and barachi editions.
 
-* Much looser conceits: a holy albatross (with a dramatically-large bent wingspan), a illusory dijiang (demonic), a newer and much fancier silver star.
+* Much looser conceits: a holy albatross (with a dramatically-large bent wingspan), a illusory dijiang (demonic), a newer and much fancier silver star (that solely resembles a symbolic star and doesn't rely on attached angel parts).
 
 * The Fravashi tile is current a placeholder, though it contains the desired anatomy and colour schema as a useful reference point.
 
@@ -47,11 +48,12 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
      * _All_ talismans artefact tiles will be needed at once, to prevent people from missing a given talisman type having randarts in not having its own tile.
 
  * Future talisman designs may be worked on in future versions. Designs that may be explored, but have no guarantees for being put into the game, and which will also need randart designs:
-     * A split of beast talismans into a smaller quilled talisman and a larger werebeast talisman.
+     * A split of beast talismans into a smaller quilled talisman and a larger werebeast talisman,
      * A fanged spider-web talisman,
      * A honeycomb talisman,
      * A bookmark talisman,
-     * A new dragon talisman that is less gothic black-and-red blood, so the current one can be used for a gothic purpose.
+     * A [puzzlebox](https://en.wikipedia.org/wiki/Puzzle_box) talisman (not pyramid shaped!),
+     * A new dragon talisman that is less gothic black-and-red blood (and instead more golden and elemental), so the current one can be mildly adjusted for a more gothic purpose.
 
 ### Evokers
 
@@ -72,6 +74,7 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
 ### Walls and floor
 
 * **Grass floor tile replacements**: The current ones are somewhat blurry and muddy. A replacement with more obvious distinguishable and tufts of grass (but which still tiles properly against other tiles without being cutoff) would help further extend its usability throughout more of the game.
+    * Different types of grass- or at least an obvious split between the overgrown and the nicely trimmed- would also help.
 
 * **Elf stone wall tiles**: After different stone tiles have been introduced to most other branches in the game, the remaining branches lacking in distinct stone tiles somewhat stand out, especially for their very late appearances in most games. Following the ornamentation of rock walls in Elf with reduced emphasis  around a standard inset or outset design to differentiate them from other tiles would probably be the best approach.
 
@@ -97,7 +100,7 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
 
 * **Deep and shallow water variants**: With water used constantly throughout the game for various level differentiation purposes, animated themed variants would help sell the presence of such throughout the game, as is done for Shoals and occasionally leaned on for the green water in Sewers. Potential forms for this: purple-cyan faint magic sparkles for magic-studying locales, small chunks of ice for Ice Caves and Cocytus, and floating bones and skulls for undead and demonic branches.
 
-* **Demonic and withered plant variations**: Compared to other normal plants and bushes and fungi, the fact there’s only a single option available for either makes them notably less varied when either is deployed in larger quantities. Getting a few extra versions would help with vaults deploying them.
+* **Demonic plant variations**: Compared to other normal plants and bushes and fungi, the fact there’s only a single option available for these makes them notably less varied when either is deployed in larger quantities. Getting a few extra versions would help with vaults deploying them.
 
 * Future types of further reasonable potential decorations, to make the Dungeon more visually varied, branches more distinct from one another, and to sell given areas’ flavours of civilized dwellings versus ruined wilderness:
    * **Metal and stone hearths**: animated roaring flames held mostly inside walls that reasonably approximate other current stone and metal tiles
@@ -122,6 +125,8 @@ Clouds are mostly palette swaps of a few bases with a lot of overlap between the
 
 Dramatic and highly specific spells that would benefit from not using the generic blast effects most spells use by default. In descending prominence:
 
+   * Airstrike.
+
    * **Partially-resistable spells** versus the base element effect: Flash Freeze, Chain Lightning
 
    * **Strong debuffing spells seen via wands and later on elsewhere**: Quicksilver Bolt (resembling actual grey liquid mercury, but with a prominent purple highlighting), Fastroot / Grasping Roots, Corrosive Bolt / Spit Acid
@@ -141,6 +146,7 @@ Dramatic and highly specific spells that would benefit from not using the generi
 * **Gell's Gavotte** has a placeholder tile at present.
 
 * **Generic monster spell icons**: A couple dozen monster spells are using old-style icons that bleed past the smaller box border- mostly dragon breaths and summon spells. One can use `?/s spell` in-game to list all of the spells. Many monster spells have duplicate icons, as well. Note that tiles that are [just question marks](https://github.com/crawl/crawl/blob/master/crawl-ref/source/rltiles/misc/error.png) are mostly spells not fully removed yet or player abilities that are incidentally implemented as spells, with neither state being visible in-game outside of this look-up.
+    * Of particular value would be monster-only summon spells and dragon breath tiles, due to both relying heavily on tiles made before spells were made to specifically fit into the smaller framed box.
 
 ### Invocations
 
@@ -152,13 +158,13 @@ Dramatic and highly specific spells that would benefit from not using the generi
 A decent fraction of player mutations are missing tiles or are sharing placeholder ones. In-game, type `?/u mut` to list all of the mutations with their tiles (if any). Note that many may need multiple levels- it should be mentioned in the description itself, but one can also check [mutation-data.h](https://github.com/crawl/crawl/blob/master/crawl-ref/source/mutation-data.h) to confirm which mutations have which levels of spells.
 
 * **Hooves** currently lack three separate levels of mutation differentiation, and all still use [the same one tile](https://github.com/crawl/crawl/blob/master/crawl-ref/source/rltiles/gui/mutations/hooves_1.png).
-* **Player species innate traits** should prioritize the most popular ones (Minotaur headbutt, Mountain Dwarf runic magic and artefact enchanting, all Coglin traits, Octopode nimble swimmer and tentacles, Gnoll strong nose and distributed training), since they’ll be seen the most, and the most unconventional species (Barachi hop and daystalker, Armataur tails and rampage-regen, Formicid four-arms), since their flavour needs to be more obvious and established in demonstrable and visible fashions.
+* **Player species innate traits** should prioritize the most popular ones (Minotaur headbutt, Mountain Dwarf runic magic and artefact enchanting, all Coglin traits, Octopode nimble swimmer and tentacles, Gnoll strong nose and distributed training), since they’ll be seen the most, and the most unconventional species (Barachi daystalker, Armataur tails and rampage-regen, Formicid four-arms), since their flavour needs to be more obvious and established in demonstrable and visible fashions.
 * Remaining mutations that could do with tiles after that point:
 
-    * **Regular mutations**: Deformed body, frail, inability to drink after injury, inability to read after injury, repulsion field, screaming, stinger, sturdy frame, tentacle spike
-    * **Other innate traits**: divine attributes, double potion healing, drunken brawling, evasive flight, explore regen, extra vitality, floating, HP casting, in touch with death, innate caster, iron-fused scales, naga tail, slowness, speed, tough skin
+    * **Regular mutations**: Deformed body, frail, inability to drink after injury, inability to read after injury, repulsion field, stinger, sturdy frame, tentacle spike
+    * **Other innate traits**: divine attributes, double potion healing, drunken brawling, evasive flight, explore regen, floating, HP casting, in touch with death, innate caster, iron-fused scales, naga tail, slowness, speed, tough skin
     * **Demonspawn mutations**: augmentation, bedevilling, black mark, demonic touch, sanguine armour, spiny, weakness stinger
-    * **Ru sacrifices**: cowardly, disrupted magic, hated by all, missing a hand, mp-powered wands, no Conjurations magic, no Fire magic, reduced AC, reduced EV, unskilled
+    * **Ru sacrifices**: cowardly, disrupted magic, hated by all, no Conjurations magic, no Fire magic, reduced AC, reduced EV, unskilled
     * **Jiyva gifts**: jelly absorbing missiles, pseudopods, tendrils, translucent skin
 
 (Once most of the uses of the generic mutation icon get tiles, Evolution and Devolution can keep the generic appearance ones. Ghoul and Vampire mutations are not listed here due to the potential to change those species entirely.)
