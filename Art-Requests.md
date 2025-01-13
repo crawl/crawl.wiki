@@ -63,7 +63,7 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
 
 ### Unrands
 
-* The artefacts **the Robe of Folly** and **Gloves of the Gadgeteer** could use new floor tiles.
+* The artefacts **the Robe of Folly** and **Gloves of the Gadgeteer** could use new floor tiles. One or the other of **the Fencer's gloves** or **Delatra's gloves** could also do with being something other than a palette swap of one another.
 
 * Cigotvui's Embrace and Brilliance could use more appropriate player paper doll equipped tiles.
 
