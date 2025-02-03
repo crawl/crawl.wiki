@@ -25,6 +25,7 @@ CBRO | ubuntu 12.04 precise LTS |  gcc 4.7.3 | NO |
 LLD | ubuntu 16.04 xenial LTS |  gcc 5.5.0 | NO | 
 CWZ | ubuntu 14.04 trusty LTS |  gcc 5.4.1 | NO |
 CXC | debian (unknown) | gcc 6.3.0 | ✔ YES |
+CNC | [ubuntu 24.04 noble LTS](https://hub.docker.com/_/ubuntu) | gcc 13.2.0 | ✔ YES | No chroot, Containerized
 
 ## Scoring servers
 
