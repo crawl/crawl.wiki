@@ -31,7 +31,7 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
 
 * Mutated flesh mages, kobold and barachi editions.
 
-* Much looser conceits: a holy albatross (with a dramatically-large bent wingspan), a illusory dijiang (demonic), a newer and much fancier silver star (that solely resembles a symbolic star and doesn't rely on attached angel parts), a blizzard-cloaked valkyrie, clothes for demonspawn of Yredelemnul and Xom.
+* Much looser conceits: a dishevelled but joyful early Coglin forgewright unique, a holy albatross (with a dramatically-large bent wingspan), a sludge-coated lesser revenant, mobile multi-snake nurseries, a illusory dijiang (demonic), a newer and much fancier silver star (that solely resembles a symbolic star and doesn't rely on attached angel parts), a blizzard-cloaked valkyrie, clothes for demonspawn of Yredelemnul and Xom.
 
 * The Fravashi tile is current a placeholder, though it contains the desired anatomy and colour schema as a useful reference point.
 
@@ -47,11 +47,11 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
 
  * Future talisman designs may be worked on in future versions. Designs that may be explored, but have no guarantees for being put into the game, and which will also need randart designs:
      * A split of beast talismans into a smaller quilled talisman and a larger werebeast talisman,
+     * An inkwell talisman,
      * A fanged spider-web talisman,
-     * A frosted rabbit's foot talisman,
-     * A small magic reactor talisman,
+     * A tiny crystal head talisman,
      * A honeycomb talisman,
-     * A bookmark talisman,
+     * A small battlement talisman,
      * A [puzzlebox](https://en.wikipedia.org/wiki/Puzzle_box) talisman (not pyramid shaped!).
 
 ### Evokers
@@ -164,6 +164,6 @@ A decent fraction of player mutations are missing tiles or are sharing placehold
     * **Other innate traits**: double potion healing, drunken brawling, evasive flight, in touch with death, innate caster, iron-fused scales, naga tail, slowness, speed, tough skin
     * **Demonspawn mutations**: augmentation, bedevilling, black mark, demonic touch, sanguine armour, spiny, weakness stinger
     * **Ru sacrifices**: cowardly, disrupted magic, hated by all, no Conjurations magic, no Fire magic, reduced AC, reduced EV, unskilled
-    * **Jiyva gifts**: pseudopods, translucent skin
+    * **Jiyva gifts**: translucent skin
 
 (Once most of the uses of the generic mutation icon get tiles, Evolution and Devolution can keep the generic appearance ones. Ghoul and Vampire mutations are not listed here due to the potential to change those species entirely.)
