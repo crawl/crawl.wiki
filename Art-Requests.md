@@ -23,9 +23,11 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
 
 * **Two variants of Erolcha** for reflavouring plans: the current pre-Lair Branches one looking somewhat drunk and dishevelled, and a future-timeline professional version where she sobered up, changed outfits into more monk-like clothing, and works as a proper torturer for the Hells. To keep parity with console and differentiate from ogre mages, the technicolour choice of skin should probably be blue.
 
+* A bhuta vahana yanta, ancient Indian Buddhist relic-guarding robots, ideally emphasizing both legs and multiple arms for dual-wielding. References images: [[1]](https://arcanebeastsandcritters.wordpress.com/wp-content/uploads/2018/04/ab2001.jpg), [[2]](https://64.media.tumblr.com/54fa1277705104240c350ea622d60168/f42b83a866e1d6f6-cb/s1280x1920/a67aa056e59b7259b51b48fae6e5ca87d83f85b9.jpg), [[3]](https://cards.scryfall.io/art_crop/front/9/f/9f86e5fe-8723-4494-b4cc-b7ac3a047bd1.jpg?1576381808), [[4](https://cards.scryfall.io/art_crop/front/9/f/9f6956c1-36e2-4c9c-9f69-00b459f094d8.jpg?1576383292).
+
 * A sinuous, flowing, flying **skysquid**, with an entire body in a snaking curves rather than splitting splayed tentacles, flying the way skysharks fly.
 
-* A Peri, both holy and fey, thin and feminine and possibly short. Reference images: [[1]](https://commons.wikimedia.org/wiki/File:Moreau_-_R%C3%AAve_d%27Orient_or_La_P%C3%A9ri_Dream_of_the_Orient_or_The_Peri,_lot-5094185.jpg), [[2]](https://commons.wikimedia.org/wiki/Category:Peri#/media/File:An_angel,_flying,_with_cup_and_wine_flask_(FGA_F1937.7).jpg), [[3]](https://commons.wikimedia.org/wiki/File:Pari_detail_from_Pari_holding_a_unique_animal._19th_cent._Rajput_style_Bhopal_museum_(cropped).JPG), [[4]](https://static.wikia.nocookie.net/megamitensei/images/f/f1/Peri.png/revision/latest/scale-to-width-down/1000?cb=20240416031532), [[5]](https://2e.aonprd.com/Images/Monsters/Peri.png)
+* A Peri, both holy and fey, thin and feminine and short. Reference images: [[1]](https://commons.wikimedia.org/wiki/File:Moreau_-_R%C3%AAve_d%27Orient_or_La_P%C3%A9ri_Dream_of_the_Orient_or_The_Peri,_lot-5094185.jpg), [[2]](https://commons.wikimedia.org/wiki/Category:Peri#/media/File:An_angel,_flying,_with_cup_and_wine_flask_(FGA_F1937.7).jpg), [[3]](https://commons.wikimedia.org/wiki/File:Pari_detail_from_Pari_holding_a_unique_animal._19th_cent._Rajput_style_Bhopal_museum_(cropped).JPG), [[4]](https://static.wikia.nocookie.net/megamitensei/images/f/f1/Peri.png/revision/latest/scale-to-width-down/1000?cb=20240416031532), [[5]](https://2e.aonprd.com/Images/Monsters/Peri.png)
 
 * A blue-skinned, red-horned, Oni Judicator of Zin, in decorated robes akin to the Buddhist Yama.
 
@@ -145,7 +147,7 @@ Dramatic and highly specific spells that would benefit from not using the generi
 * **Gell's Gavotte** has a placeholder tile at present.
 
 * **Generic monster spell icons**: A couple dozen monster spells are using old-style icons that bleed past the smaller box border- mostly dragon breaths and summon spells. One can use `?/s spell` in-game to list all of the spells. Many monster spells have duplicate icons, as well. Note that tiles that are [just question marks](https://github.com/crawl/crawl/blob/master/crawl-ref/source/rltiles/misc/error.png) are mostly spells not fully removed yet or player abilities that are incidentally implemented as spells, with neither state being visible in-game outside of this look-up.
-    * Of particular value would be monster-only summon spells and dragon breath tiles, due to both relying heavily on tiles made before spells were made to specifically fit into the smaller framed box.
+    * The monster-only summon spells and dragon breath tiles are of especially higher priority due to both relying heavily on tiles made before spells were made to specifically fit into the smaller framed box.
 
 ### Invocations
 
