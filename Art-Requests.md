@@ -1,4 +1,4 @@
-A non-comprehensive list of tiles that we could use, either replacing current ones or newly existing. Submitting pull requests with them is the most appreciated means of submission so that they don't get lost. After that, Tavern threads will at least collect them in a semi-official place. Tiles submitted only via Reddit or the various Discords are liable to be easily lost and forgotten, though they may grab attention for pull requests or tavern threads.
+A non-comprehensive list of tiles that we could use, either replacing current ones or newly existing. Submitting pull requests with them is the most appreciated means of submission so that they don't get lost. After that, Tavern threads will at least collect them in a semi-official place. Tiles submitted only via Reddit or the various Discords are very liable to be easily lost and forgotten, as well as not recieve much feedback, though they may grab attention for pull requests or tavern threads.
 
 Please note the edit date on this page. This is likely to become out of date, so compare it to the state of the repo (in [rltiles](https://github.com/crawl/crawl/tree/master/crawl-ref/source/rltiles)) before going too wild.
 
@@ -14,6 +14,8 @@ Also note that any tile submissions to Crawl, unless specified otherwise, are li
 * **Spectral demons and demon simulacra**: These have no differentiation from the current humanoid spectre and simulacrum tiles, and a few steps of each for the three demon summoning tiers (plus winged variations for simulacra) would help with using Death Channel, Sculpt Simulacrum, and Yred in extended. Refer to the already-present humanoid spectral and simulacrum tiles for each, but with exaggerated horns and tiny / large wings to differentiate them.
 
 * **Wendigos**: them having having antlered deer heads is completely inaccurate, appropriation at best [(1)](https://thecreaturecodex.tumblr.com/post/696333813349072896/), and should be replaced with a frostbitten bloodied-ghoul style of head: reference images include [[1]](https://hellboy.fandom.com/wiki/Daryl_Tynon?file=Daryl.jpg). (It might be reasonable to just rename the monster entirely instead, though.)
+
+* **Nargun**: The current stone creature tile has very little to do with the actual folklore of the monster, which explicitly describes a flesh chest, arms, and hands.
 
 * Orcs could look slightly varied from each other with the 0.32 Beogh flavour overhaul indicating they come from all sorts of base species. New art for their heads and arms between each type indicating slightly different skin tones, the former presence of fins or scales or feathers, and so on would be appreciated (if understandably difficult).
 
@@ -33,28 +35,27 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
 
 * Mutated flesh mages, kobold and barachi editions.
 
-* Much looser conceits: a dishevelled but joyful early Coglin forgewright unique, a holy albatross (with a dramatically-large bent wingspan), a sludge-coated lesser revenant, mobile multi-snake nurseries, a illusory dijiang (demonic), a newer and much fancier silver star (that solely resembles a symbolic star and doesn't rely on attached angel parts), a blizzard-cloaked valkyrie, clothes for demonspawn of Yredelemnul and Xom.
+* Much looser conceits: a holy albatross (with a dramatically-large bent wingspan), a sludge-coated lesser revenant, mobile multi-snake nurseries, a illusory dijiang (demonic), a newer and much fancier silver star (that solely resembles a symbolic star and doesn't rely on attached angel parts), a blizzard-cloaked valkyrie, (monster) orbs of ice and negative energy, clothes for demonspawn of Yredelemnul and Xom.
 
 * The Fravashi tile is current a placeholder, though it contains the desired anatomy and colour schema as a useful reference point.
 
 # Items
 
 ### Armour
- * Troll leather randarts are identical to normal troll leather armour and could use differentiation.
+ * Troll leather randarts are still identical to normal troll leather armour and could use differentiation.
 
 ### Talismans
 
+ * The current quill talisman, spider talisman, honeycomb talisman, and riddle talisman tiles are placeholders. (The quill talisman should be two discrete balls of spines, the spider talisman should look more abstracted than a literal segmented spider, and the honeycomb talisman should have far more of a tile taken up by a honeycomb with more depth.)
+
  * **Randart talismans**: All talismans currently lack differentiation between base types and artefact designs. Expanded decorative elaborations on current designs preserving their overall differentiating effects, with different palettes, would help with differentiating them fairly more.
-     * _All_ talismans artefact tiles will be needed at once, to prevent people from missing a given talisman type having randarts in not having its own tile.
+     * _All_ talismans artefact tiles are needed to push such tiles at once, to prevent people from missing a given talisman type having randarts in not having its own tile.
 
  * Future talisman designs may be worked on in future versions. Designs that may be explored, but have no guarantees for being put into the game, and which will also need randart designs:
-     * A split of beast talismans into a smaller quilled talisman and a larger werebeast talisman,
-     * An inkwell talisman,
-     * A fanged spider-web talisman,
-     * A tiny crystal head talisman,
-     * A honeycomb talisman,
-     * A small battlement talisman,
-     * A [puzzlebox](https://en.wikipedia.org/wiki/Puzzle_box) talisman (not pyramid shaped!).
+     * A hand wrapped in an eel
+     * An abstracted small rose talisman
+     * A tiny crystal head talisman
+     * A reflective-glass turtle shell talisman.
 
 ### Evokers
 
@@ -81,6 +82,8 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
 
 * **Vaults metal walls**: The branch loses its wall differentiation from other branches after a certain depth, as metal has slowly leaked into the rest of the game over time. An alternative wall design that’s more elaborate (like [the current Vaults stone walls](https://github.com/crawl/crawl/blob/master/crawl-ref/source/rltiles/dngn/wall/vaults_stone08.png) versus [default stone walls](https://github.com/crawl/crawl/blob/master/crawl-ref/source/rltiles/dngn/wall/stone2_gray0.png)), yet in a different shade than said current stone, would help.
 
+* Gold-laced variants of the current Vaults floor for its harder vaults would help sell the branch containing actual discrete vaults.
+
 * The Wizard Laboratories Alistair's Party Mansion, Maxwell's Workshop, and Yara's Duelist Academy all lack distinct wall or floor tiles.
 
 ### Entry and exit
@@ -94,12 +97,13 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
     * Potential themes for such: snake statues, spider statues, shark statues, sheep statues, eye statues, elemental statues, swirling vortex statues, wretched star statues, moth statues....
     * [8e166ad](https://github.com/crawl/crawl/commit/8e166ad1d299be8f02a2dfd8b0d6f2a1b7f89fab) has started this for Depths and Zot, but Zot definitely need more to work with. At minimum, something themed after lightning, klowns, or orbs of fire would be nice.
     * Wucad Mu's Monastery describes its statues as "strange and alien" to try and invoke its old eldritch divinations theme, and could also benefit from getting statue tiles of its own.
+    * Variants for the gravestones of Necropolis to fit a small memorial statue on top of a placard (rather than the current plinths for larger staatues or full gravestones), based off of the populations of given branches (e.g. merfolk or naga or elves), would help out the branch.
 
 * **Piles of debris variations**: More visual design and colour variety in both the destroyed walls and nearby rubble would help the feature fit with more wall tile sets. Ideally, try to match it up to some of the more obviously unstable and broken-down branches around the game, like Lair, Swamp, and Shoals.
 
 * **Varieties of slimy rock wall**: Ones somewhat resembles cracked and heavily worn-down stone wall designs (akin to but not confusable with stone wall designs elsewhere), and with green ooze seeping out of the cracks, would help with giving Slime more visual variety throughout the branch.
 
-* **Deep and shallow water variants**: With water used constantly throughout the game for various level differentiation purposes, animated themed variants would help sell the presence of such throughout the game, as is done for Shoals and occasionally leaned on for the green water in Sewers. Potential forms for this: purple-cyan faint magic sparkles for magic-studying locales, small chunks of ice for Ice Caves and Cocytus, and floating bones and skulls for undead and demonic branches.
+* **Deep and shallow water variants**: With water used constantly throughout the game for various level differentiation purposes, animated themed variants would help sell the presence of such throughout the game, as is done for Shoals and Necropolis and occasionally reused from Sewers. Potential forms for this: purple-cyan faint magic sparkles for magic-studying locales, small chunks of ice for Ice Caves and Cocytus, and floating bones and skulls for undead and demonic branches.
 
 * **Demonic plant variations**: Compared to other normal plants and bushes and fungi, the fact there’s only a single option available for these makes them notably less varied when either is deployed in larger quantities. Getting a few extra versions would help with vaults deploying them.
 
@@ -168,4 +172,4 @@ A decent fraction of player mutations are missing tiles or are sharing placehold
     * **Ru sacrifices**: cowardly, disrupted magic, hated by all, no Conjurations magic, no Fire magic, reduced AC, reduced EV, unskilled
     * **Jiyva gifts**: translucent skin
 
-(Once most of the uses of the generic mutation icon get tiles, Evolution and Devolution can keep the generic appearance ones. Ghoul and Vampire mutations are not listed here due to the potential to change those species entirely.)
+(Once most of the uses of the generic mutation icon get tiles, Evolution and Devolution can keep the generic appearance ones.)
