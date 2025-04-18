@@ -41,18 +41,15 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
 
 # Items
 
-### Armour
- * Troll leather randarts are still identical to normal troll leather armour and could use differentiation.
-
 ### Talismans
 
- * The current quill talisman, spider talisman, honeycomb talisman, and riddle talisman tiles are placeholders. (The quill talisman should be two discrete balls of spines, the spider talisman should look more abstracted than a literal segmented spider, and the honeycomb talisman should have far more of a tile taken up by a honeycomb with more depth.)
+ * The current spider talisman and riddle talisman tiles are placeholders. (The spider talisman should look more abstracted than a literal segmented spider while still being made of spider parts, and the riddle talisman)
 
  * **Randart talismans**: All talismans currently lack differentiation between base types and artefact designs. Expanded decorative elaborations on current designs preserving their overall differentiating effects, with different palettes, would help with differentiating them fairly more.
-     * _All_ talismans artefact tiles are needed to push such tiles at once, to prevent people from missing a given talisman type having randarts in not having its own tile.
+     * _All_ talismans artefact tiles are needed to push such tiles at once, to prevent people from missing a given talisman type having randarts in not having its own tile. Current acceptable 
 
  * Future talisman designs may be worked on in future versions. Designs that may be explored, but have no guarantees for being put into the game, and which will also need randart designs:
-     * A hand wrapped in an eel
+     * A hand wrapped in and grasping an eel
      * An abstracted small rose talisman
      * A tiny crystal head talisman
      * A reflective-glass turtle shell talisman.
@@ -168,7 +165,7 @@ A decent fraction of player mutations are missing tiles or are sharing placehold
 
     * **Regular mutations**: Deformed body, frail, inability to drink after injury, inability to read after injury, repulsion field, stinger, sturdy frame, tentacle spike
     * **Other innate traits**: double potion healing, drunken brawling, evasive flight, in touch with death, innate caster, iron-fused scales, naga tail, slowness, speed, tough skin
-    * **Demonspawn mutations**: augmentation, bedevilling, black mark, demonic touch, sanguine armour, spiny, weakness stinger
+    * **Demonspawn mutations**: augmentation, bedevilling, black mark, demonic touch, sanguine armour, spiny
     * **Ru sacrifices**: cowardly, disrupted magic, hated by all, no Conjurations magic, no Fire magic, reduced AC, reduced EV, unskilled
     * **Jiyva gifts**: translucent skin
 
