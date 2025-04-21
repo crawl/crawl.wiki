@@ -35,7 +35,7 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
 
 * Mutated flesh mages, kobold and barachi editions.
 
-* Much looser conceits: a holy albatross (with a dramatically-large bent wingspan), a sludge-coated lesser revenant, mobile multi-snake nurseries, a illusory dijiang (demonic), a newer and much fancier silver star (that solely resembles a symbolic star and doesn't rely on attached angel parts), a blizzard-cloaked valkyrie, (monster) orbs of ice and negative energy, clothes for demonspawn of Yredelemnul and Xom.
+* Much looser conceits: a holy albatross (with a dramatically-large bent wingspan), a sludge-coated lesser revenant, mobile multi-snake nurseries, a illusory dijiang (demonic), a newer and much fancier silver star (that solely resembles a symbolic star and doesn't rely on attached angel parts), a blizzard-cloaked valkyrie, (monster) orbs of ice (and not items), likewise the same with orbs of negative energy, clothes for demonspawn of Yredelemnul and Xom.
 
 * The Fravashi tile is current a placeholder, though it contains the desired anatomy and colour schema as a useful reference point.
 
@@ -46,7 +46,7 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
  * The current spider talisman and riddle talisman tiles are placeholders. (The spider talisman should look more abstracted than a literal segmented spider while still being made of spider parts, and the riddle talisman)
 
  * **Randart talismans**: All talismans currently lack differentiation between base types and artefact designs. Expanded decorative elaborations on current designs preserving their overall differentiating effects, with different palettes, would help with differentiating them fairly more.
-     * _All_ talismans artefact tiles are needed to push such tiles at once, to prevent people from missing a given talisman type having randarts in not having its own tile. Current acceptable 
+     * _All_ talismans artefact tiles are needed to push such tiles at once, to prevent people from missing a given talisman type having randarts in not having its own tile. Current acceptable ones are sitting in the [rltiles/UNUSED/talismans](https://github.com/crawl/crawl/tree/master/crawl-ref/source/rltiles/UNUSED/talismans) folder; needed further ones include randart Quill, Inkwell, Scarab, Rimehorn, Medusa, Blade, Fortress, Wellspring, Granite, Dragon-coil, Sanguine, Hive, Riddle, and Death talismans.
 
  * Future talisman designs may be worked on in future versions. Designs that may be explored, but have no guarantees for being put into the game, and which will also need randart designs:
      * A hand wrapped in and grasping an eel
