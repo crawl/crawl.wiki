@@ -6,7 +6,7 @@ This wiki is used for managing various aspects related to the open-source game [
 
 ## [Guide and FAQ for contributing to crawl](https://github.com/crawl/crawl/blob/master/crawl-ref/docs/develop/contribution-process.md) ##
 
-## [[0.28 Development and Release plan]] ##
+## [[0.34 Development and Release plan]] ##
 
 ## Design Pages ##
 
