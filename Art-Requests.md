@@ -33,11 +33,15 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
 
 * A blue-skinned, red-horned, Oni Judicator of Zin, in decorated robes akin to the Buddhist Yama.
 
-* Mutated flesh mages, kobold and barachi editions.
+* A mire revenant for Swamp, dripping or coated from the bottom-up with mud and decaying plant matter, as if it just walked up from the bottom of the Swamp.
 
-* Much looser conceits: a holy albatross (with a dramatically-large bent wingspan), a sludge-coated lesser revenant, mobile multi-snake nurseries, a illusory dijiang (demonic), a newer and much fancier silver star (that solely resembles a symbolic star and doesn't rely on attached angel parts), a blizzard-cloaked valkyrie, (monster) orbs of ice (and not items), likewise the same with orbs of negative energy, clothes for demonspawn of Yredelemnul and Xom.
+* A paired set of tiles for a sludge elf wild witch that turns into a werewolf in ragged clothing.
+
+* Much looser conceits: a holy albatross (with a dramatically-large bent wingspan), an octopode assassin mostly of dark colours contrasted with eerie bioluminescent lights, mobile multi-snake nurseries, a illusory dijiang (demonic), a newer and much fancier silver star (that solely resembles a symbolic star and doesn't rely on attached angel parts), a blizzard-cloaked valkyrie, (monster) orbs of winter (and not items), likewise the same with orbs of entropy, clothes for demonspawn of Yredelemnul and Xom.
 
 * The Fravashi tile is current a placeholder, though it contains the desired anatomy and colour schema as a useful reference point.
+
+* The doom hound tile probably could do with not being half-phased-out and more notable as a large hound, as it was mostly just a reuse of spirit wolf tiles.
 
 # Items
 
