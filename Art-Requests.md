@@ -47,7 +47,7 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
 
 ### Talismans
 
- * The current spider talisman and riddle talisman tiles are placeholders. (The spider talisman should look more abstracted than a literal segmented spider while still being made of spider parts, and the riddle talisman)
+ * The current spider talisman and riddle talisman tiles are placeholders. (The spider talisman should look more abstracted than a literal segmented spider while still being made of spider parts, and the riddle talisman probably should keep the puzzlebox design.)
 
  * **Randart talismans**: All talismans currently lack differentiation between base types and artefact designs. Expanded decorative elaborations on current designs preserving their overall differentiating effects, with different palettes, would help with differentiating them fairly more.
      * _All_ talismans artefact tiles are needed to push such tiles at once, to prevent people from missing a given talisman type having randarts in not having its own tile. Current acceptable ones are sitting in the [rltiles/UNUSED/talismans](https://github.com/crawl/crawl/tree/master/crawl-ref/source/rltiles/UNUSED/talismans) folder; needed further ones include randart Quill, Inkwell, Scarab, Rimehorn, Medusa, Blade, Fortress, Wellspring, Granite, Dragon-coil, Sanguine, Hive, Riddle, and Death talismans.
@@ -59,8 +59,6 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
      * A reflective-glass turtle shell talisman.
 
 ### Evokers
-
-* The **Sack of Spiders** needs an inert version (or maybe an active version instead?) to contrast with [the current single sprite](https://github.com/crawl/crawl/blob/master/crawl-ref/source/rltiles/item/misc/misc_sack.png).
 
 * Possible future evokers for the future, with both inert and active versions: a non-rainbow sparkling sheep's bell, a magic coinpurse.
 
