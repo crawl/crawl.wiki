@@ -26,7 +26,7 @@ touch, following the contributor's guide linked above.
 This wiki is not for general chatter and editing is currently restrected to
 project members; the following other options exist:
 
-  * **[The Tavern](https://crawl.develz.org/tavern/index.php)** : DCSS official forums.
+  * **[The Tavern](https://tavern.dcss.io/)** : DCSS official forums.
   * **[DCSS subreddit](http://www.reddit.com/r/dcss/)** : a forum for players, where better posts tend to float to the top of each page
   * **#crawl on Libera.chat** : you can also find developers on **#crawl-dev**
   * Your favorite gaming forum! Start a new thread if necessary. :-)    
