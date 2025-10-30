@@ -2,7 +2,7 @@
 
 * **Sequell** Provides access to LearnDB, a user-contributed database of game knowledge as well as online game tracking and statistics
 * **Gretell** Monster information lookup for current and previous versions.
-* **Cheibriados** Git commit lookup.
+* **NotCheibriados** Git commit lookup.
 
 These bots are accessible via [Libera IRC](https://libera.chat/). Additionally, there are the relay bots **beem** for [WebTiles](http://crawl.develz.org/play.htm) chat, **Cerebot** for [Discord](https://discord.com), and **LomLobot** for [Twitch](https://www.twitch.tv) chat. The relay bots automatically pass your commands to the correct IRC knowledge bots and return the results.
 
