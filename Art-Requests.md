@@ -28,6 +28,8 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
 
 * **Two variants of Erolcha** for reflavouring plans: the current pre-Lair Branches one looking somewhat drunk and dishevelled, and a future-timeline professional version where she sobered up, changed outfits into more monk-like clothing, and works as a proper torturer for the Hells. To keep parity with console and differentiate from ogre mages, the technicolour choice of skin should probably be blue.
 
+* Four rotating frames of a rolling boulder-sized snowball for a Lair-based **arctic jackalope**.
+
 * A **bhuta vahana yanta**, ancient Indian Buddhist relic-guarding robots, ideally emphasizing both legs and multiple arms for dual-wielding. References images: [[1]](https://arcanebeastsandcritters.wordpress.com/wp-content/uploads/2018/04/ab2001.jpg), [[2]](https://64.media.tumblr.com/54fa1277705104240c350ea622d60168/f42b83a866e1d6f6-cb/s1280x1920/a67aa056e59b7259b51b48fae6e5ca87d83f85b9.jpg), [[3]](https://cards.scryfall.io/art_crop/front/9/f/9f86e5fe-8723-4494-b4cc-b7ac3a047bd1.jpg?1576381808), [[4]](https://cards.scryfall.io/art_crop/front/9/f/9f6956c1-36e2-4c9c-9f69-00b459f094d8.jpg?1576383292).
 
 * A sinuous, flowing, flying **skysquid**, with an entire body in a snaking curves rather than splitting splayed tentacles, flying the way skysharks fly.
@@ -58,7 +60,7 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
 
 ### Talismans
 
- * The current spider talisman and riddle talisman tiles are placeholders. (The spider talisman should look more abstracted than a literal segmented spider while still being made of spider parts, and the riddle talisman probably should keep the puzzlebox design.)
+ * The current spider talisman and riddle talisman tiles are placeholders. (The spider talisman should look more abstracted than a literal segmented spider while still being made of spider parts, and the riddle talisman can keep the puzzlebox design with a smoother style between its grid and the string loop.)
 
  * **Randart talismans**: All talismans currently lack differentiation between base types and artefact designs. Expanded decorative elaborations on current designs preserving their overall differentiating effects, with different palettes, would help with differentiating them fairly more.
      * _All_ talismans artefact tiles are needed to push such tiles at once, to prevent people from missing a given talisman type having randarts in not having its own tile. Current acceptable ones are sitting in the [rltiles/UNUSED/talismans](https://github.com/crawl/crawl/tree/master/crawl-ref/source/rltiles/UNUSED/talismans) folder; needed further ones include randart Quill, Inkwell, Scarab, Rimehorn, Medusa, Blade, Fortress, Wellspring, Granite, Dragon-Coil, Sanguine, Hive, Riddle, and Death talismans.
@@ -87,7 +89,9 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
 
 ### Walls and floor
 
-* The Wizard Laboratories Alistair's Party Mansion, Maxwell's Workshop, and Yara's Duelist Academy all lack distinct wall or floor tiles.
+* The Wizard Laboratories Alistair's Party Mansion and Yara's Duelist Academy both lack distinct wall or floor tiles.
+
+* More vault theme flooring in general would be appreciated. Simple arrangements that invoke given elements and magic schools could go a decent ways towards helping with game-wide vault flavour restraints.
 
 ### Entry and exit
 * **Stone arch variants**: Tile variations on the arrival stone arches themed for each portal would also be usable for stone arches as decoration throughout the rest of the game, which would be usefully appreciated.
@@ -99,7 +103,7 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
 
 * **Granite statue variations**: Using [all 28 granite statue tiles](https://github.com/crawl/crawl/tree/master/crawl-ref/source/rltiles/dngn/statues) everywhere throughout the game makes each of them more easily dismissed as random noise due to their lack of theme-matching purpose. Getting more specifically tailored to themes for given brances would help eventually making "sets" of statue tiles used in sets of branches each with minorly varying palettes. "Dungeon", "Lair and lair branches", "Bailies + Elf + Vaults", "Depths and Zot", "Abyss + Pan + Hells" would be a reasonable division set with slight per-branch splitting, but it would need a few number of further tiles added.
     * Potential themes for such: snake statues, spider statues, shark statues, sheep statues, eye statues, elemental statues, swirling vortex statues, wretched star statues, moth statues....
-    * [8e166ad](https://github.com/crawl/crawl/commit/8e166ad1d299be8f02a2dfd8b0d6f2a1b7f89fab) has started this for Depths and Zot, but Zot definitely need more to work with. At minimum, something themed after lightning, klowns, or the three orbs would be nice.
+    * [8e166ad](https://github.com/crawl/crawl/commit/8e166ad1d299be8f02a2dfd8b0d6f2a1b7f89fab) has started this for Depths and Zot, but Zot definitely need more to work with. At minimum, more statues themed after lightning, klowns, or the three orbs would be nice.
     * Wucad Mu's Monastery describes its statues as "strange and alien" to try and invoke its old eldritch divinations theme, and could also benefit from getting statue tiles of its own.
     * Variants for the gravestones of Necropolis to fit a small memorial statue on top of a placard (rather than the current plinths for larger statues or full gravestones), based off of the populations of given branches (e.g. merfolk or naga or elves), would help out the branch.
 
@@ -138,7 +142,9 @@ Dramatic and highly specific spells that would benefit from not using the generi
 
    * **Partially-resistable spells** versus the base element effect: Flash Freeze, Chain Lightning
 
-   * **Strong debuffing spells seen via wands and later on elsewhere**: Quicksilver Bolt (resembling actual grey liquid mercury, but with a prominent purple highlighting), Fastroot / Grasping Roots, Corrosive Bolt / Spit Acid
+   * **Full-screen flash replacements**: Drain Life, Singing Sword
+
+   * **Strong debuffing spells seen via wands and later on elsewhere**: Quicksilver Bolt (resembling actual grey liquid mercury, but with a prominent purple highlighting), Fastroot / Grasping Roots, Corrosive Bolt / Spit Acid / Acid Ball
 
    * **Important debuffs to not miss**: Vitrify
 
@@ -172,10 +178,10 @@ A decent fraction of player mutations are missing tiles or are sharing placehold
 * **Player species innate traits** should prioritize the most popular ones (Minotaur headbutt, Mountain Dwarf runic magic and artefact enchanting, all Coglin traits, Octopode nimble swimmer and tentacles, Gnoll strong nose and distributed training), since they’ll be seen the most, and the most unconventional species (Barachi daystalker, Armataur tails and rampage-regen, Formicid four-arms), since their flavour needs to be more obvious and established in demonstrable and visible fashions.
 * Remaining mutations that could do with tiles after that point:
 
-    * **Regular mutations**: Deformed body, frail, potion hoarding, scroll hoarding, repulsion field, stinger, sturdy frame, tentacle spike
-    * **Other innate traits**: double potion healing, drunken brawling, evasive flight, in touch with death, innate caster, iron-fused scales, naga tail, slowness, speed, tough skin
-    * **Demonspawn mutations**: augmentation, bedevilling, black mark, demonic touch, sanguine armour, spiny
-    * **Ru sacrifices**: cowardly, disrupted magic, hated by all, no Conjurations magic, no Fire magic, reduced AC, reduced EV, unskilled
+    * **Regular mutations**: Deformed body, frail, repulsion field, sturdy frame, tentacle spike
+    * **Other innate traits**: drunken brawling, evasive flight, innate caster, iron-fused scales, slowness, speed, tough skin
+    * **Demonspawn mutations**: augmentation, black mark, spiny
+    * **Ru sacrifices**: cowardly, disrupted magic, hated by all, no Conjurations magic, no Fire magic, potion hoarding, reduced AC, reduced EV, scroll hoarding, unskilled
     * **Jiyva gifts**: translucent skin
 
 (Once most of the uses of the generic mutation icon get tiles, Evolution and Devolution can keep the generic appearance ones.)
