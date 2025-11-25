@@ -28,7 +28,7 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
 
 * **Two variants of Erolcha** for reflavouring plans: the current pre-Lair Branches one looking somewhat drunk and dishevelled, and a future-timeline professional version where she sobered up, changed outfits into more monk-like clothing, and works as a proper torturer for the Hells. To keep parity with console and differentiate from ogre mages, the technicolour choice of skin should probably be blue.
 
-* Four rotating frames of a rolling boulder-sized snowball for a Lair-based **arctic jackalope**.
+* Four rotating frames of a rolling boulder-sized **snowball** for a Lair arctic jackalope.
 
 * A **bhuta vahana yanta**, ancient Indian Buddhist relic-guarding robots, ideally emphasizing both legs and multiple arms for dual-wielding. References images: [[1]](https://arcanebeastsandcritters.wordpress.com/wp-content/uploads/2018/04/ab2001.jpg), [[2]](https://64.media.tumblr.com/54fa1277705104240c350ea622d60168/f42b83a866e1d6f6-cb/s1280x1920/a67aa056e59b7259b51b48fae6e5ca87d83f85b9.jpg), [[3]](https://cards.scryfall.io/art_crop/front/9/f/9f86e5fe-8723-4494-b4cc-b7ac3a047bd1.jpg?1576381808), [[4]](https://cards.scryfall.io/art_crop/front/9/f/9f6956c1-36e2-4c9c-9f69-00b459f094d8.jpg?1576383292).
 
@@ -36,9 +36,9 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
 
 * A **mire revenant** for Swamp, dripping or coated from the bottom-up with mud and decaying plant matter, as if it just walked up from the bottom of the Swamp.
 
-* A paired set of tiles for a **sludge elf wild witch** that turns into a werewolf in ragged clothing.
+* A paired set of tiles for a **sludge elf wild witch** that turns into a **sludge elf werewolf** in ragged clothing.
 
-* Much looser conceits: an octopode assassin mostly of dark colours contrasted with eerie bioluminescent lights, an aqua form spriggan, a balbal unique for Lair, an arctic jackalope rolling boulder-sized snowballs, life cobs.
+* Much looser conceits: an octopode assassin mostly of dark colours contrasted with eerie bioluminescent lights, a balbal unique for Lair, a non-angelic life cob.
 
 ### Tile improvements
 
@@ -65,7 +65,7 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
  * **Randart talismans**: All talismans currently lack differentiation between base types and artefact designs. Expanded decorative elaborations on current designs preserving their overall differentiating effects, with different palettes, would help with differentiating them fairly more.
      * _All_ talismans artefact tiles are needed to push such tiles at once, to prevent people from missing a given talisman type having randarts in not having its own tile. Current acceptable ones are sitting in the [rltiles/UNUSED/talismans](https://github.com/crawl/crawl/tree/master/crawl-ref/source/rltiles/UNUSED/talismans) folder; needed further ones include randart Quill, Inkwell, Scarab, Rimehorn, Medusa, Blade, Fortress, Wellspring, Granite, Dragon-Coil, Sanguine, Hive, Riddle, and Death talismans.
 
- * Future talisman designs may be worked on in future versions. Designs that may be explored, but have no guarantees for being put into the game, and which will also need randart designs:
+ * Future talisman designs may be worked on in future versions. (Ideally, a lot of talisman designs here are more than representational, and have additional handles, jewels, eyes, or other-such attached bits). Designs that may be explored, but have no guarantees for being put into the game, and which will also need randart designs:
      * A hand wrapped in and grasping an eel
      * An abstracted small rose talisman
      * A tiny crystal head talisman
@@ -83,7 +83,7 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
 
 * Cigotvui's Embrace and Brilliance could use more appropriate player paper doll equipped tiles.
 
-* Future unrand designs and reworks: the Robe of Clouds could become a variant on steam dragon scales the way the faerie dragon scales are a variant on acid dragon scales to reduce the excess focus on robes in unrands.
+* Future unrand designs and reworks: a fenstrider witch's swamp dragon scales.
 
 # Dungeon features
 
@@ -162,8 +162,12 @@ If a rewrite of hex code is done to remove the generic blue zap of enchantments,
 
 * **Gell's Gavotte** has a placeholder tile at present.
 
+* **Eringya's Toxic Bog** (and fenstrider Hurl Sludge) could use non-recolour tiles for toxic bogs.
+
 * **Generic monster spell icons**: A couple dozen monster spells are using old-style icons that bleed past the smaller box border- mostly dragon breaths and summon spells. One can use `?/s spell` in-game to list all of the spells. Many monster spells have duplicate icons, as well. Note that tiles that are [just question marks](https://github.com/crawl/crawl/blob/master/crawl-ref/source/rltiles/misc/error.png) are mostly spells not fully removed yet or player abilities that are incidentally implemented as spells, with neither state being visible in-game outside of this look-up.
-    * The monster-only summon spells and dragon breath tiles are of especially higher priority due to both relying heavily on tiles made before spells were made to specifically fit into the smaller framed box.
+    * Summon spells: Summon Air Elementals, Summon Earth Elementals, Summon Fire Elementals, Summon Summon Drakes, Summon Spiders, Summon Scarabs, Summon Emperor Scorpions, and Summon Eyeballs.
+    * Breath spells: Steam Breath, Spit Acid, Cold Breath, Fire Breath, Miasma Breath, Quicksilver Bolt, Searinth Breath.
+    * Other spells: Blink Other, Haste Other.
 
 ### Invocations
 
@@ -178,9 +182,9 @@ A decent fraction of player mutations are missing tiles or are sharing placehold
 * **Player species innate traits** should prioritize the most popular ones (Minotaur headbutt, Mountain Dwarf runic magic and artefact enchanting, all Coglin traits, Octopode nimble swimmer and tentacles, Gnoll strong nose and distributed training), since they’ll be seen the most, and the most unconventional species (Barachi daystalker, Armataur tails and rampage-regen, Formicid four-arms), since their flavour needs to be more obvious and established in demonstrable and visible fashions.
 * Remaining mutations that could do with tiles after that point:
 
-    * **Regular mutations**: Deformed body, frail, repulsion field, sturdy frame, tentacle spike
+    * **Regular mutations**: Deformed body, frail, sturdy frame, tentacle spike. These are also very high priority!
     * **Other innate traits**: drunken brawling, evasive flight, innate caster, iron-fused scales, slowness, speed, tough skin
-    * **Demonspawn mutations**: augmentation, black mark, spiny
+    * **Demonspawn mutations**: augmentation, repulsion field, spiny.
     * **Ru sacrifices**: cowardly, disrupted magic, hated by all, no Conjurations magic, no Fire magic, potion hoarding, reduced AC, reduced EV, scroll hoarding, unskilled
     * **Jiyva gifts**: translucent skin
 
