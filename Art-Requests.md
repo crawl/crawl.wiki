@@ -10,6 +10,8 @@ Also note that any tile submissions to Crawl, unless specified otherwise, are li
 
 * Clothes for demonspawn of Yredelemnul and Xom.
 
+* A mobile brazen bull for Gehenna, bronzed and filled with its own bottom-lit flame. [[1]](https://upload.wikimedia.org/wikipedia/commons/9/9b/Hans_Burgkmair_Brazen_bull.jpg) [[2]](https://commons.wikimedia.org/wiki/File:Museo_de_la_tortura_(9686606822).jpg)
+
 * A newer and much fancier **silver star**, which solely resembles a symbolic star and doesn't rely on attached angel parts.
 
 * A **Peri**, both holy and fey, thin and feminine and short. Reference images: [[1]](https://commons.wikimedia.org/wiki/File:Moreau_-_R%C3%AAve_d%27Orient_or_La_P%C3%A9ri_Dream_of_the_Orient_or_The_Peri,_lot-5094185.jpg), [[2]](https://commons.wikimedia.org/wiki/Category:Peri#/media/File:An_angel,_flying,_with_cup_and_wine_flask_(FGA_F1937.7).jpg), [[3]](https://commons.wikimedia.org/wiki/File:Pari_detail_from_Pari_holding_a_unique_animal._19th_cent._Rajput_style_Bhopal_museum_(cropped).JPG), [[4]](https://static.wikia.nocookie.net/megamitensei/images/f/f1/Peri.png/revision/latest/scale-to-width-down/1000?cb=20240416031532), [[5]](https://2e.aonprd.com/Images/Monsters/Peri.png).
@@ -31,6 +33,8 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
 * Four rotating frames of a rolling boulder-sized **snowball** for a Lair arctic jackalope.
 
 * A sinuous, flowing, flying **skysquid**, with an entire body in a snaking curves rather than splitting splayed tentacles, flying the way skysharks fly.
+
+* A **hwacha** for a new yaktaur to forge and operate. [[1]](https://en.wikipedia.org/wiki/File:Hwacha2.jpg) [[2]](https://en.wikipedia.org/wiki/File:%EC%A0%84%EC%9F%81%EC%97%AD%EC%82%AC%EC%8B%A41_172_%EC%B4%9D%ED%86%B5%EA%B8%B0%ED%99%94%EC%B0%A8.jpg)
 
 * A **mire revenant** for Swamp, dripping or coated from the bottom-up with mud and decaying plant matter, as if it just walked up from the bottom of the Swamp.
 
