@@ -30,8 +30,6 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
 
 * Four rotating frames of a rolling boulder-sized **snowball** for a Lair arctic jackalope.
 
-* A **bhuta vahana yanta**, ancient Indian Buddhist relic-guarding robots, ideally emphasizing both legs and multiple arms for dual-wielding. References images: [[1]](https://arcanebeastsandcritters.wordpress.com/wp-content/uploads/2018/04/ab2001.jpg), [[2]](https://64.media.tumblr.com/54fa1277705104240c350ea622d60168/f42b83a866e1d6f6-cb/s1280x1920/a67aa056e59b7259b51b48fae6e5ca87d83f85b9.jpg), [[3]](https://cards.scryfall.io/art_crop/front/9/f/9f86e5fe-8723-4494-b4cc-b7ac3a047bd1.jpg?1576381808), [[4]](https://cards.scryfall.io/art_crop/front/9/f/9f6956c1-36e2-4c9c-9f69-00b459f094d8.jpg?1576383292).
-
 * A sinuous, flowing, flying **skysquid**, with an entire body in a snaking curves rather than splitting splayed tentacles, flying the way skysharks fly.
 
 * A **mire revenant** for Swamp, dripping or coated from the bottom-up with mud and decaying plant matter, as if it just walked up from the bottom of the Swamp.
@@ -66,14 +64,13 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
      * _All_ talismans artefact tiles are needed to push such tiles at once, to prevent people from missing a given talisman type having randarts in not having its own tile. Current acceptable ones are sitting in the [rltiles/UNUSED/talismans](https://github.com/crawl/crawl/tree/master/crawl-ref/source/rltiles/UNUSED/talismans) folder; needed further ones include randart Quill, Inkwell, Scarab, Rimehorn, Medusa, Blade, Fortress, Wellspring, Granite, Dragon-Coil, Sanguine, Hive, Riddle, and Death talismans.
 
  * Future talisman designs may be worked on in future versions. (Ideally, a lot of talisman designs here are more than representational, and have additional handles, jewels, eyes, or other-such attached bits). Designs that may be explored, but have no guarantees for being put into the game, and which will also need randart designs:
-     * A hand wrapped in and grasping an eel
      * An abstracted small rose talisman
      * A tiny crystal head talisman
      * A reflective-glass turtle shell talisman.
 
 ### Evokers
 
-* Possible future evokers for the future, with both inert and active versions: a non-rainbow sparkling sheep's bell, a magic coinpurse.
+* Possible future evokers for the future, with both inert and active versions: an enchanted drinking gourd.
 
 ### Unrands
 
@@ -135,6 +132,11 @@ Clouds are mostly palette swaps of a few bases with a lot of overlap between the
    * The multiple types of coloured smoke from scrolls of fog and Xom's smoke are missing density tiles or variation tiles, also.
 
 ### Spells
+
+#### Components
+   * A catapult launching skulls as a Forgecraft / Necromancy spell.
+
+#### Effects
 
 Dramatic and highly specific spells that would benefit from not using the generic blast effects most spells use by default. In descending prominence:
 
