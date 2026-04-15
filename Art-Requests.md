@@ -10,33 +10,32 @@ Also note that any tile submissions to Crawl, unless specified otherwise, are li
 
 * Clothes for demonspawn of Yredelemnul and Xom.
 
-* A mobile brazen bull for Gehenna, bronzed and filled with its own bottom-lit flame. [[1]](https://upload.wikimedia.org/wikipedia/commons/9/9b/Hans_Burgkmair_Brazen_bull.jpg) [[2]](https://commons.wikimedia.org/wiki/File:Museo_de_la_tortura_(9686606822).jpg)
-
 * A newer and much fancier **silver star**, which solely resembles a symbolic star and doesn't rely on attached angel parts.
 
-* A **Peri**, both holy and fey, thin and feminine and short. Reference images: [[1]](https://commons.wikimedia.org/wiki/File:Moreau_-_R%C3%AAve_d%27Orient_or_La_P%C3%A9ri_Dream_of_the_Orient_or_The_Peri,_lot-5094185.jpg), [[2]](https://commons.wikimedia.org/wiki/Category:Peri#/media/File:An_angel,_flying,_with_cup_and_wine_flask_(FGA_F1937.7).jpg), [[3]](https://commons.wikimedia.org/wiki/File:Pari_detail_from_Pari_holding_a_unique_animal._19th_cent._Rajput_style_Bhopal_museum_(cropped).JPG), [[4]](https://static.wikia.nocookie.net/megamitensei/images/f/f1/Peri.png/revision/latest/scale-to-width-down/1000?cb=20240416031532), [[5]](https://2e.aonprd.com/Images/Monsters/Peri.png).
+* A **Peri**, both holy and fey, thin and feminine and short. Reference images: [[1]](https://commons.wikimedia.org/wiki/File:Moreau_-_R%C3%AAve_d%27Orient_or_La_P%C3%A9ri_Dream_of_the_Orient_or_The_Peri,_lot-5094185.jpg), [[2]](https://commons.wikimedia.org/wiki/File:An_angel,_flying,_with_cup_and_wine_flask_(FGA_F1937.7).jpg), [[3]](https://commons.wikimedia.org/wiki/File:Pari_detail_from_Pari_holding_a_unique_animal._19th_cent._Rajput_style_Bhopal_museum_(cropped).JPG), [[4]](https://megatenwiki.com/images/6/60/SH1_Peri_Artwork.png).
 
-* A **valkyrie** in a thunderous blizzard dress, with a winged spear and winged helmet instead of the winged-humanoid format Crawl's angels and daevas already illustrate. 
+* A **valkyrie** in a thunderous blizzard dress, with a winged spear and winged helmet instead of the winged-humanoid format Crawl's angels and daevas already illustrate. Reference images:  [[1]](https://commons.wikimedia.org/wiki/File:Edward_Robert_Hughes_-_The_Valkyrie%27s_Vigil.jpg).
 
 * An **Oni Judicator of Zin**, blue-skinned and red-horned, in decorated robes akin to the Buddhist or Hindu Yama. Reference images: [[1]](commons.wikimedia.org/wiki/File:The_deity_Yama_with_fangs_and_holding_a_daṇḍa_(a_rod).jpg), [[2]](https://commons.wikimedia.org/wiki/File:Triptych_print_(BM_2008,3037.20109_2).jpg).
 
 * **Seraphim of Elyvilon and Zin**, with the current one being designated to The Shining One. While they should preserve the six-winged tall-tile conceit the current one has, the former can de-emphasize or outright omit the humanoid lower-half as the artistic tradition deploys ([[1]](https://en.wikipedia.org/wiki/File:Seraphim_-_Petites_Heures_de_Jean_de_Berry.jpg), [[2]](https://en.wikipedia.org/wiki/File:Giotto_-_Legend_of_St_Francis_-_-19-_-_Stigmatization_of_St_Francis.jpg)).
 
-* Much looser conceits: a illusory dijiang (demonic), a modernized version of shedu ([[1]](https://en.wikipedia.org/wiki/Lamassu#/media/File:Human-headed_Winged_Bulls_Gate_-_Louvre.jpg), [[2]](https://commons.wikimedia.org/wiki/File:LammasuChicago.jpg)).
+* Much looser conceits: a illusory demonic dijiang ([[1]](https://abookofcreatures.com/wp-content/uploads/2015/04/dijiang.jpg), [[2]](https://upload.wikimedia.org/wikipedia/commons/0/02/Hundun.JPG)).
 
 ### Other future monsters
 
 Most of these have no inherent guarantee to exist, but have a reasonable chance of being done, and if the tiles are quite good they may live for a while in rltiles' unused and player folders.
 
 * **Two variants of Erolcha** for reflavouring plans: the current pre-Lair Branches one looking somewhat drunk and dishevelled, and a future-timeline professional version where she sobered up, changed outfits into more monk-like clothing, and works as a proper torturer for the Hells. To keep parity with console and differentiate from ogre mages, the technicolour choice of skin should probably be blue.
+    * A [[PR with a solid first tile]](https://github.com/crawl/crawl/pull/4096) exists for the current Erolcha, but needs the other one to compliment it.
 
-* Four rotating frames of a rolling boulder-sized **snowball** for a Lair arctic jackalope.
+* An arctic hare of a jackalope.
 
 * A sinuous, flowing, flying **skysquid**, with an entire body in a snaking curves rather than splitting splayed tentacles, flying the way skysharks fly.
 
 * A **hwacha** for a new yaktaur to forge and operate. [[1]](https://en.wikipedia.org/wiki/File:Hwacha2.jpg) [[2]](https://en.wikipedia.org/wiki/File:%EC%A0%84%EC%9F%81%EC%97%AD%EC%82%AC%EC%8B%A41_172_%EC%B4%9D%ED%86%B5%EA%B8%B0%ED%99%94%EC%B0%A8.jpg)
 
-* A **mire revenant** for Swamp, dripping or coated from the bottom-up with mud and decaying plant matter, as if it just walked up from the bottom of the Swamp.
+* A **mire revenant** for Swamp, dripping or coated from the bottom-up with mud and decaying plant matter, as if it just walked up from the bottom of the Swamp. As with most of our player-species monsters, this should modify [[the current revenant monster tile]](https://github.com/crawl/crawl/blob/master/crawl-ref/source/rltiles/mon/undead/revenant_soulmonger.png), replacing the backing ghost flames.
 
 * A paired set of tiles for a **sludge elf wild witch** that turns into a **sludge elf werewolf** in ragged clothing.
 
@@ -44,9 +43,9 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
 
 ### Tile improvements
 
-* **Spectral juggernauts** are notably higher in danger and speed than the other form of giant-humanoid spectrals, and should have their own unique tiles retaining the helmet- refer to the current [zombie juggernaut tile](https://github.com/crawl/crawl/blob/master/crawl-ref/source/rltiles/mon/undead/zombies/zombie_juggernaut.png) to see an example of doing such.
-
-* **Spectral demons and demon simulacra**: These have no differentiation from the current humanoid spectre and simulacrum tiles, and a few steps of each for the three demon summoning tiers (plus winged variations for simulacra) would help with using Death Channel, Sculpt Simulacrum, and Yred in extended. Refer to the already-present humanoid spectral and simulacrum tiles for each, but with exaggerated horns and tiny / large wings to differentiate them.
+* **Additional simulacra**
+ * **Constricting snakes**: These need to be differentiable from other snake simulacra.
+ * **Demon simulacra**: These have no differentiation from the current humanoid spectre and simulacrum tiles, and a few steps of each for the three demon summoning tiers with and without winged variations for simulacra would be preferred. Refer to the already-present humanoid spectral and simulacrum tiles for each, but with exaggerated horns and tiny / large wings to differentiate them.
 
 * **Wendigos**: them having having antlered deer heads is completely inaccurate, appropriation at best [(1)](https://thecreaturecodex.tumblr.com/post/696333813349072896/), and should be replaced with a frostbitten bloodied-ghoul style of head: reference images include [[1]](https://hellboy.fandom.com/wiki/Daryl_Tynon?file=Daryl.jpg). (It might be reasonable to just rename the monster entirely instead, though.)
 
@@ -84,7 +83,7 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
 
 * Cigotvui's Embrace and Brilliance could use more appropriate player paper doll equipped tiles.
 
-* Future unrand designs and reworks: a fenstrider witch's swamp dragon scales.
+* Future unrand designs and reworks: a Forgecraft enhancer hammer.
 
 # Dungeon features
 
@@ -106,7 +105,7 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
     * Potential themes for such: snake statues, spider statues, shark statues, sheep statues, eye statues, elemental statues, swirling vortex statues, wretched star statues, moth statues....
     * [8e166ad](https://github.com/crawl/crawl/commit/8e166ad1d299be8f02a2dfd8b0d6f2a1b7f89fab) has started this for Depths and Zot, but Zot definitely need more to work with. At minimum, more statues themed after lightning, klowns, or the three orbs would be nice.
     * Wucad Mu's Monastery describes its statues as "strange and alien" to try and invoke its old eldritch divinations theme, and could also benefit from getting statue tiles of its own.
-    * Variants for the gravestones of Necropolis to fit a small memorial statue on top of a placard (rather than the current plinths for larger statues or full gravestones), based off of the populations of given branches (e.g. merfolk or naga or elves), would help out the branch.
+    * Variants for the gravestones of Necropolis to fit a small memorial statue on top of a placard (rather than the current plinths for larger statues or full gravestones), based off of the populations of given branches (e.g. merfolk or naga or elves), would help out the portal.
 
 * **Piles of debris variations**: More visual design and colour variety in both the destroyed walls and nearby rubble would help the feature fit with more wall tile sets. Ideally, such would try to match it up to some of the more obviously unstable and broken-down branches around the game, like Lair, Swamp, and Shoals.
 
@@ -168,8 +167,6 @@ If a rewrite of hex code is done to remove the generic blue zap of enchantments,
 
 * **Gell's Gavotte** has a placeholder tile at present.
 
-* **Eringya's Toxic Bog** (and fenstrider Hurl Sludge) could use non-recolour tiles for toxic bogs.
-
 * **Generic monster spell icons**: A couple dozen monster spells are using old-style icons that bleed past the smaller box border- mostly dragon breaths and summon spells. One can use `?/s spell` in-game to list all of the spells. Many monster spells have duplicate icons, as well. Note that tiles that are [just question marks](https://github.com/crawl/crawl/blob/master/crawl-ref/source/rltiles/misc/error.png) are mostly spells not fully removed yet or player abilities that are incidentally implemented as spells, with neither state being visible in-game outside of this look-up.
     * Summon spells: Summon Air Elementals, Summon Earth Elementals, Summon Fire Elementals, Summon Summon Drakes, Summon Spiders, Summon Scarabs, Summon Emperor Scorpions, and Summon Eyeballs.
     * Breath spells: Steam Breath, Spit Acid, Cold Breath, Fire Breath, Miasma Breath, Quicksilver Bolt, Searinth Breath.
@@ -190,7 +187,7 @@ A decent fraction of player mutations are missing tiles or are sharing placehold
 
     * **Regular mutations**: Deformed body, frail, sturdy frame, tentacle spike. These are also very high priority!
     * **Other innate traits**: drunken brawling, evasive flight, innate caster, iron-fused scales, slowness, speed, tough skin
-    * **Demonspawn mutations**: augmentation, repulsion field, spiny.
+    * **Demonspawn mutations**: augmentation, repulsion field, spiny
     * **Ru sacrifices**: cowardly, disrupted magic, hated by all, no Conjurations magic, no Fire magic, potion hoarding, reduced AC, reduced EV, scroll hoarding, unskilled
     * **Jiyva gifts**: translucent skin
 
