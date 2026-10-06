@@ -39,7 +39,7 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
 
 * A paired set of tiles for a **sludge elf wild witch** that turns into a **sludge elf werewolf** in ragged clothing.
 
-* Much looser conceits: an octopode assassin mostly of dark colours contrasted with eerie bioluminescent lights, a balbal unique for Lair, a non-angelic life cob.
+* Much looser conceits: a balbal unique for Lair, a non-angelic life cob.
 
 ### Tile improvements
 
@@ -65,11 +65,6 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
 
  * **Randart talismans**: All talismans currently lack differentiation between base types and artefact designs. Expanded decorative elaborations on current designs preserving their overall differentiating effects, with different palettes, would help with differentiating them fairly more.
      * _All_ talismans artefact tiles are needed to push such tiles at once, to prevent people from missing a given talisman type having randarts in not having its own tile. Current acceptable ones are sitting in the [rltiles/UNUSED/talismans](https://github.com/crawl/crawl/tree/master/crawl-ref/source/rltiles/UNUSED/talismans) folder; needed further ones include randart Quill, Inkwell, Scarab, Rimehorn, Medusa, Blade, Fortress, Wellspring, Granite, Dragon-Coil, Sanguine, Hive, Riddle, and Death talismans.
-
- * Future talisman designs may be worked on in future versions. (Ideally, a lot of talisman designs here are more than representational, and have additional handles, jewels, eyes, or other-such attached bits). Designs that may be explored, but have no guarantees for being put into the game, and which will also need randart designs:
-     * An abstracted small rose talisman
-     * A tiny crystal head talisman
-     * A reflective-glass turtle shell talisman.
 
 ### Evokers
 
@@ -147,8 +142,6 @@ Dramatic and highly specific spells that would benefit from not using the generi
 
    * **Partially-resistable spells** versus the base element effect: Flash Freeze, Chain Lightning
 
-   * **Full-screen flash replacements**: Drain Life, Singing Sword
-
    * **Strong debuffing spells seen via wands and later on elsewhere**: Quicksilver Bolt (resembling actual grey liquid mercury, but with a prominent purple highlighting), Fastroot / Grasping Roots, Corrosive Bolt / Spit Acid / Acid Ball
 
    * **Important debuffs to not miss**: Vitrify
@@ -168,8 +161,8 @@ If a rewrite of hex code is done to remove the generic blue zap of enchantments,
 * **Gell's Gavotte** has a placeholder tile at present.
 
 * **Generic monster spell icons**: A couple dozen monster spells are using old-style icons that bleed past the smaller box border- mostly dragon breaths and summon spells. One can use `?/s spell` in-game to list all of the spells. Many monster spells have duplicate icons, as well. Note that tiles that are [just question marks](https://github.com/crawl/crawl/blob/master/crawl-ref/source/rltiles/misc/error.png) are mostly spells not fully removed yet or player abilities that are incidentally implemented as spells, with neither state being visible in-game outside of this look-up.
-    * Summon spells: Summon Air Elementals, Summon Earth Elementals, Summon Fire Elementals, Summon Summon Drakes, Summon Spiders, Summon Scarabs, Summon Emperor Scorpions, and Summon Eyeballs.
-    * Breath spells: Steam Breath, Spit Acid, Cold Breath, Fire Breath, Miasma Breath, Quicksilver Bolt, Searinth Breath.
+    * Summon spells: Summon Air Elementals, Summon Earth Elementals, Summon Fire Elementals, Summon Spiders, and Summon Emperor Scorpions.
+    * Breath spells: Steam Breath, Spit Acid, Miasma Breath, Searing Breath.
     * Other spells: Blink Other, Haste Other.
 
 ### Invocations
@@ -181,8 +174,7 @@ If a rewrite of hex code is done to remove the generic blue zap of enchantments,
 
 A decent fraction of player mutations are missing tiles or are sharing placeholder ones. In-game, type `?/u mut` to list all of the mutations with their tiles (if any). Note that many may need multiple levels- it should be mentioned in the description itself, but one can also check [mutation-data.h](https://github.com/crawl/crawl/blob/master/crawl-ref/source/mutation-data.h) to confirm which mutations have which levels of spells.
 
-* **Hooves** currently lack three separate levels of mutation differentiation, and all still use [the same one tile](https://github.com/crawl/crawl/blob/master/crawl-ref/source/rltiles/gui/mutations/hooves_1.png).
-* **Player species innate traits** should prioritize the most popular ones (Minotaur headbutt, Mountain Dwarf runic magic and artefact enchanting, all Coglin traits, Octopode nimble swimmer and tentacles, Gnoll strong nose and distributed training), since they’ll be seen the most, and the most unconventional species (Barachi daystalker, Armataur tails and rampage-regen, Formicid four-arms), since their flavour needs to be more obvious and established in demonstrable and visible fashions.
+* **Player species innate traits** should prioritize the most popular ones (Mountain Dwarf runic magic and artefact enchanting, all Coglin traits, Octopode nimble swimmer and tentacles, Gnoll strong nose and distributed training), since they’ll be seen the most, and the most unconventional species (Barachi daystalker, Armataur tails and rampage-regen, Formicid four-arms), since their flavour needs to be more obvious and established in demonstrable and visible fashions.
 * Remaining mutations that could do with tiles after that point:
 
     * **Regular mutations**: Deformed body, frail, sturdy frame, tentacle spike. These are also very high priority!
