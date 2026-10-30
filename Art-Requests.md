@@ -43,9 +43,9 @@ Most of these have no inherent guarantee to exist, but have a reasonable chance 
 
 ### Tile improvements
 
-* **Additional simulacra**
- * **Constricting snakes**: These need to be differentiable from other snake simulacra.
- * **Demon simulacra**: These have no differentiation from the current humanoid spectre and simulacrum tiles, and a few steps of each for the three demon summoning tiers with and without winged variations for simulacra would be preferred. Refer to the already-present humanoid spectral and simulacrum tiles for each, but with exaggerated horns and tiny / large wings to differentiate them.
+* **Additional simulacra**:
+  * **Constricting snakes**: These need to be differentiable from other snake simulacra.
+  * **Demon simulacra**: These have no differentiation from the current humanoid spectre and simulacrum tiles, and a few steps of each for the three demon summoning tiers with and without winged variations for simulacra would be preferred. Refer to the already-present humanoid spectral and simulacrum tiles for each, but with exaggerated horns and tiny / large wings to differentiate them.
 
 * **Wendigos**: them having having antlered deer heads is completely inaccurate, appropriation at best [(1)](https://thecreaturecodex.tumblr.com/post/696333813349072896/), and should be replaced with a frostbitten bloodied-ghoul style of head: reference images include [[1]](https://hellboy.fandom.com/wiki/Daryl_Tynon?file=Daryl.jpg). (It might be reasonable to just rename the monster entirely instead, though.)
 
@@ -140,7 +140,7 @@ Dramatic and highly specific spells that would benefit from not using the generi
 
    * Grave Claw, with the new bloodprinces emphasizing it.
 
-   * **Partially-resistable spells** versus the base element effect: Flash Freeze, Chain Lightning
+   * **Partially-resistable spells** versus the base element effect: Flash Freeze
 
    * **Strong debuffing spells seen via wands and later on elsewhere**: Quicksilver Bolt (resembling actual grey liquid mercury, but with a prominent purple highlighting), Fastroot / Grasping Roots, Corrosive Bolt / Spit Acid / Acid Ball
 
@@ -174,7 +174,7 @@ If a rewrite of hex code is done to remove the generic blue zap of enchantments,
 
 A decent fraction of player mutations are missing tiles or are sharing placeholder ones. In-game, type `?/u mut` to list all of the mutations with their tiles (if any). Note that many may need multiple levels- it should be mentioned in the description itself, but one can also check [mutation-data.h](https://github.com/crawl/crawl/blob/master/crawl-ref/source/mutation-data.h) to confirm which mutations have which levels of spells.
 
-* **Player species innate traits** should prioritize the most popular ones (Mountain Dwarf runic magic and artefact enchanting, all Coglin traits, Octopode nimble swimmer and tentacles, Gnoll strong nose and distributed training), since they’ll be seen the most, and the most unconventional species (Barachi daystalker, Armataur tails and rampage-regen, Formicid four-arms), since their flavour needs to be more obvious and established in demonstrable and visible fashions.
+* **Player species innate traits** should prioritize the most popular ones (all Coglin traits, Octopode nimble swimmer and tentacles, Gnoll treasure sense and distributed training), since they’ll be seen the most, and the most unconventional species (Barachi daystalker, Formicid four-arms), since their flavour needs to be more obvious and established in demonstrable and visible fashions.
 * Remaining mutations that could do with tiles after that point:
 
     * **Regular mutations**: Deformed body, frail, sturdy frame, tentacle spike. These are also very high priority!
